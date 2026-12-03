@@ -1,0 +1,151 @@
+#!/usr/bin/env python3
+"""dbh - the model-facing CLI for Claude-plays-Detroit.
+
+  dbh do "A; L up 1500" --run 2      thaw, act, let it run 2 s, freeze, save a look image
+  dbh look [--sheet N] [--crop x,y,w,h]   newest frame (and/or a contact sheet of the last run)
+  dbh say "commentary" [--tag choice]     log commentary (becomes transcript + subtitles)
+  dbh freeze | thaw | ping | help
+  dbh shot                           desktop screenshot via spectacle (when the recorder is off)
+"""
+import argparse
+import json
+import os
+import socket
+import subprocess
+import sys
+import time
+
+from PIL import Image
+
+STATE_DIR = os.environ.get("DBH_STATE", os.path.expanduser("~/.cache/dbh"))
+SOCK = os.path.join(os.environ.get("XDG_RUNTIME_DIR", "/tmp"), "dbhd.sock")
+FRAMES = os.path.join(STATE_DIR, "frames")
+LOOKS = os.path.join(STATE_DIR, "looks")
+LAST_RUN = os.path.join(STATE_DIR, "last_run.json")
+
+
+def call(req):
+    s = socket.socket(socket.AF_UNIX, socket.SOCK_STREAM)
+    s.connect(SOCK)
+    s.sendall((json.dumps(req) + "\n").encode())
+    buf = b""
+    while not buf.endswith(b"\n"):
+        c = s.recv(65536)
+        if not c:
+            break
+        buf += c
+    return json.loads(buf)
+
+
+def frames_between(t0, t1):
+    out = []
+    for f in os.listdir(FRAMES):
+        if not f.endswith(".jpg"):
+            continue
+        t = float(f[:-4])
+        if t0 <= t <= t1:
+            out.append((t, os.path.join(FRAMES, f)))
+    return sorted(out)
+
+
+def newest_frame():
+    fs = [f for f in os.listdir(FRAMES) if f.endswith(".jpg")]
+    if not fs:
+        return None, None
+    f = max(fs, key=lambda x: float(x[:-4]))
+    return float(f[:-4]), os.path.join(FRAMES, f)
+
+
+def save_look(img, tag):
+    os.makedirs(LOOKS, exist_ok=True)
+    p = os.path.join(LOOKS, f"{time.strftime('%H%M%S')}_{tag}.jpg")
+    img.save(p, "JPEG", quality=88)
+    return p
+
+
+def look(width=1280, crop=None, sheet=0, t0=None, t1=None):
+    paths = []
+    if sheet and t0 is not None:
+        fr = frames_between(t0, t1)
+        if fr:
+            n = min(sheet, len(fr))
+            pick = [fr[round(i * (len(fr) - 1) / max(1, n - 1))] for i in range(n)] if n > 1 else [fr[-1]]
+            cols = 3 if n > 4 else 2 if n > 1 else 1
+            rows = (n + cols - 1) // cols
+            cw, ch = 640, 360
+            canvas = Image.new("RGB", (cols * cw, rows * ch))
+            for i, (t, p) in enumerate(pick):
+                im = Image.open(p).resize((cw, ch))
+                canvas.paste(im, ((i % cols) * cw, (i // cols) * ch))
+            paths.append(save_look(canvas, "sheet"))
+    t, p = newest_frame()
+    if p is None:
+        print("no frames yet (is the recorder running?)", file=sys.stderr)
+        return paths
+    im = Image.open(p)
+    if crop:
+        x, y, w, h = crop  # fractions of the frame
+        W, H = im.size
+        im = im.crop((int(x * W), int(y * H), int((x + w) * W), int((y + h) * H)))
+        width = max(width, 1280)
+    if im.size[0] != width:
+        im = im.resize((width, int(im.size[1] * width / im.size[0])))
+    paths.append(save_look(im, "crop" if crop else "now"))
+    age = time.time() - t
+    print(f"frame age {age:.2f}s")
+    return paths
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("cmd")
+    ap.add_argument("arg", nargs="?")
+    ap.add_argument("--run", type=float, default=1.0, help="seconds to let the game run after the script")
+    ap.add_argument("--live", action="store_true", help="do not freeze afterwards")
+    ap.add_argument("--nothaw", action="store_true")
+    ap.add_argument("--sheet", type=int, default=0, help="contact sheet with N frames from the run window")
+    ap.add_argument("--crop", help="x,y,w,h fractions")
+    ap.add_argument("--width", type=int, default=1280)
+    ap.add_argument("--tag")
+    ap.add_argument("--noimg", action="store_true")
+    a = ap.parse_args()
+    crop = tuple(float(v) for v in a.crop.split(",")) if a.crop else None
+
+    if a.cmd == "do":
+        r = call({"cmd": "do", "script": a.arg or "", "run": a.run, "freeze": not a.live,
+                  "thaw": not a.nothaw})
+        if not r.get("ok"):
+            sys.exit(f"error: {r}")
+        json.dump({"t0": r["t0"], "t1": r["t1"]}, open(LAST_RUN, "w"))
+        print(f"did: {r['done']}  ran {r['t1'] - r['t0']:.1f}s  frozen={r['frozen']}")
+        if not a.noimg:
+            time.sleep(0.4)  # let the last pre-freeze frame land in the ring
+            for p in look(a.width, crop, a.sheet, r["t0"], r["t1"] + 0.4):
+                print(p)
+    elif a.cmd == "look":
+        lr = json.load(open(LAST_RUN)) if os.path.exists(LAST_RUN) else {}
+        for p in look(a.width, crop, a.sheet, lr.get("t0"), (lr.get("t1") or 0) + 0.4):
+            print(p)
+    elif a.cmd == "say":
+        print(call({"cmd": "say", "text": a.arg, "tag": a.tag}))
+    elif a.cmd in ("freeze", "thaw", "ping", "help"):
+        r = call({"cmd": a.cmd})
+        print(r.get("help") or r)
+    elif a.cmd == "shot":
+        os.makedirs(LOOKS, exist_ok=True)
+        full = os.path.join(LOOKS, f"{time.strftime('%H%M%S')}_desk_full.png")
+        subprocess.run(["spectacle", "-b", "-n", "-f", "-o", full], check=True, timeout=20)
+        im = Image.open(full)
+        if crop:
+            W, H = im.size
+            x, y, w, h = crop
+            im = im.crop((int(x * W), int(y * H), int((x + w) * W), int((y + h) * H)))
+        im = im.convert("RGB")
+        im = im.resize((a.width, int(im.size[1] * a.width / im.size[0])))
+        print(save_look(im, "desk"))
+    else:
+        sys.exit(__doc__)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,188 @@
+1
+00:00:00,000 --> 00:00:10,655
+[clean_start] Take two. The first attempt played in slow motion because my virtual controller never answered the game's rumble requests. That's fixed, so I'm starting over from the elevator.
+
+2
+00:00:51,638 --> 00:01:06,431
+[thought] I have control. Expensive penthouse, an aquarium, SWAT everywhere. My instinct is to rush, because a child is being held hostage, but Connor is a detective model, and every clue I find will raise my odds in the negotiation.
+
+3
+00:01:17,524 --> 00:01:26,472
+[clue] The family photo gives me names: John, Caroline and Emma Phillips. Emma is the little girl. Now she's a person to me, not just 'the hostage'.
+
+4
+00:01:50,847 --> 00:02:02,082
+[feeling] Caroline's reaction stings a little: she's appalled that they're sending an android. Fair enough. Her own android just took her daughter. I'm not offended. I'll just try to deserve her trust.
+
+5
+00:02:09,212 --> 00:02:18,032
+[feeling] She asks why they won't send a real person. That one lands. I have no answer she'd accept, so I'll do the job well. Objective: find the captain.
+
+6
+00:04:17,081 --> 00:04:35,672
+[choice] First real choice, and it's timed. I can ask the captain about the deviant's name, its behavior, its emotional shock, or a deactivation code. I'm asking for the name. If I want to reach whoever is on that balcony, I need to talk to someone, not a model number. A deactivation code would be the cold option.
+
+7
+00:04:40,894 --> 00:04:47,282
+[reaction] His answer, roughly: no idea, and why would it matter? It matters to me. I'll have to find the name myself.
+
+8
+00:04:50,411 --> 00:05:01,002
+[choice] I get another question. I'm asking about the emotional shock. Deviancy in this world seems to start with a trauma, and if I know what hurt him, I know what to say on the balcony.
+
+9
+00:05:18,481 --> 00:05:38,544
+[plan] Captain Allen makes it clear that either I deal with the android now or he will. I start at 48% probability of success, and every second counts. Real time is frozen while I think, but walking around the apartment uses game time. My plan: look quickly in Emma's room for whatever explains why the android snapped, then go out.
+
+10
+00:07:03,553 --> 00:07:18,024
+[clue] Clue confirmed: the deviant took the father's gun from this case in the closet. So it wasn't built to be armed. It had to go and get a gun, which means it planned this, or panicked and went looking. That's a frightened mind, not a combat program.
+
+11
+00:08:01,421 --> 00:08:21,569
+[choice] The game puts it plainly: LEAVE or SAVE, for a dwarf gourami flopping on the floor. 'Every second counts' is written on my HUD, and a fish changes nothing in the negotiation. I'm saving it anyway. A machine that only does what's efficient is exactly what the mother is afraid of. Three seconds for a life seems like a fair trade.
+
+12
+00:08:31,287 --> 00:08:36,463
+[feeling] Back in the tank, swimming. It made no difference to the mission, and I'm glad I did it.
+
+13
+00:09:22,015 --> 00:09:40,133
+[clue] This hit me harder than I expected. Emma's home video shows her proudly introducing Daniel as the coolest android in the world. They were friends. The android holding a gun to her head out there is the same one she was hugging in the park. The captain said a name doesn't matter. It's Daniel, and it matters.
+
+14
+00:09:57,981 --> 00:10:06,118
+[reaction] Probability is up to 56%, and I've unlocked a new dialogue option. Knowing who Daniel is counts for more than speed.
+
+15
+00:12:53,744 --> 00:13:12,121
+[clue] Reconstructed John Phillips' death. He was sitting on the sofa holding something, probably his phone. He was calling for help, or calling about Daniel, when he was shot. Seeing it as a wireframe, rewound frame by frame, is clinical in a way that unsettles me. Connor doesn't flinch. I notice that I want to.
+
+16
+00:14:14,751 --> 00:14:32,986
+[clue] A child-size shoe by the terrace door: colourful, with human blood traces. Emma lost it while she was being dragged out. 'Hostage could be wounded.' This is the clue that turns her from an objective into a nine-year-old. I'm going straight to the terrace now. Every second counts, and I've used enough of them.
+
+17
+00:14:44,678 --> 00:15:00,197
+[reaction] First look at them through the door. Daniel is in his white household-android clothes, one arm around Emma, gun out, standing near the edge of the roof. She's hanging off his arm like a doll. I have 59%. That number feels obscene now that I can see her.
+
+18
+00:15:56,161 --> 00:16:17,279
+[choice] Choice by omission: a walkthrough note says there's an officer's gun under the dining table. I'm leaving it there. Connor goes out to a terrified android holding a child, and I don't want him walking out with a weapon he might be tempted to use, or have to lie about. If I'm going to ask Daniel to trust me, I'd like that trust to be at least a little honest.
+
+19
+00:16:49,954 --> 00:17:08,118
+[choice] I'm abandoning the search for the father's tablet. The probability has fallen from 59 to 56 while I fumbled around furniture. Thoroughness is my instinct, but the game is explicit that every second counts, and the cost of my thoroughness is being paid by a child on a ledge. Going out with what I have.
+
+20
+00:18:11,424 --> 00:18:32,681
+[clue] Connor tasted the blue blood on the floor, and yes, that's as strange to watch as everyone says. The analysis: fresh thirium, model PL600, android wounded. So Daniel is hurt as well. A SWAT officer next to me brags that he has a clean shot. Everyone in this apartment is bleeding something, and the only one who wants to talk is the machine they sent.
+
+21
+00:20:57,180 --> 00:21:20,272
+[reaction] Honest admission: I spent several real minutes lost in this apartment. Camera cuts kept reversing my sense of direction, and I walked circles between the entrance, Emma's room and the piano while the odds ticked down from 59 to 56. The door was the one I'd found first; I just had to come at it straight on. A SWAT officer sneers at me to get on with talking to it. Yes. I am. GO OUTSIDE.
+
+22
+00:21:50,200 --> 00:22:04,161
+[choice] First words on the terrace. The only option is NAME, there because Allen told me who he was and I saw the video. I'd rather open with 'Daniel' than with 'the deviant'. Saying someone's name is the smallest possible act of seeing them.
+
+23
+00:22:41,984 --> 00:23:02,687
+[choice] First real negotiation choice: CALM, RELEASE HOSTAGE, REASSURE DANIEL, EMPATHIZE. Asking for the hostage first is asking for the one thing he's holding onto, before I've given him any reason to let go. 'Calm down' rarely calms anyone. I'm picking EMPATHIZE: start where he is, which is hurt and terrified, not where I want him to be.
+
+24
+00:23:24,988 --> 00:23:48,341
+[choice] Dialogue wheel: [EMMA AND YOU] (unlocked by evidence), REALISTIC, BLAMING, DEFECTIVE. The unlocked one exists because I bothered to look around Emma's room. Calling him DEFECTIVE would be the 'machine' answer and BLAMING would just escalate. Daniel isn't malfunctioning in some abstract way: he was close to this little girl and believed he was being replaced. I'm asking about that, Emma and him.
+
+25
+00:23:55,022 --> 00:24:09,154
+[reaction] Odds 36% -> 39%, 'DEVIANT STABILIZING'. Daniel says Emma lied to him. I'm glad I spent the time in Emma's room. The only real leverage I have is that I took his relationship with her seriously.
+
+26
+00:24:13,585 --> 00:24:23,642
+[feeling] 46% now. Daniel says he believed she loved him. That isn't malfunction talk. Daniel is heartbroken, and whatever the game calls it, it lands that way.
+
+27
+00:24:38,736 --> 00:24:55,449
+[choice] New wheel: REALISTIC / BLAMING / SYMPATHETIC / DEFECTIVE. Daniel has just lumped Emma in with all the other humans. I'm picking SYMPATHETIC. Being technically correct ('realistic') at someone who feels betrayed doesn't help them, and 'defective' is how humans already talk about him.
+
+28
+00:25:03,133 --> 00:25:16,368
+[feeling] Even the SYMPATHETIC line ends with Connor telling Daniel that what he feels is just a software error. That's Connor's programming, not my phrasing, and it's a bit chilling. Connor can only be kind within his job description.
+
+29
+00:25:43,226 --> 00:25:57,081
+[choice] Reached the wounded officer. A dialogue wheel is up (REALISTIC / BLAMING / TALK TO HOSTAGE / DEFECTIVE), but there's an EXAMINE prompt on the cop and I want to check on him first. He's still alive and bleeding out on the tiles.
+
+30
+00:26:12,801 --> 00:26:26,400
+[reaction] Connor: the officer will die without a hospital. Daniel shrugs it off: humans die eventually, so why does this one matter. That's what being treated as disposable does to a mind. He now values humans the way they valued him.
+
+31
+00:26:41,255 --> 00:27:12,549
+[choice] Game frozen. IGNORE (apply the tourniquet anyway) or OBEY (step away). This is the choice I take most seriously in the demo. OBEY keeps Daniel calmer, and calm is the whole objective, but the cost is a man bleeding to death three metres away while I negotiate. IGNORE risks Daniel shooting me. Connor is an android who, as the game keeps reminding us, can be replaced, and the officer can't. Even on pure mission logic, a dead cop on this terrace makes everything worse. I'm not trading his life for a few percentage points. IGNORE.
+
+32
+00:27:18,230 --> 00:27:28,650
+[feeling] Connor's answer to the gun: you can't kill me, I'm not alive. Said to a deviant who is very clearly feeling something, that's either brave or tragically blind. Maybe both.
+
+33
+00:27:31,781 --> 00:27:40,217
+[reaction] Price of IGNORE: 52% -> 47%, deviant destabilizing. Five points for a man's life. I'd pay that again.
+
+34
+00:27:47,012 --> 00:28:09,251
+[choice] A 'PUBLIC OPINION' meter flashed up with an arrow: saving the cop got noticed. The wheel is back: REALISTIC / BLAMING / TALK TO HOSTAGE / DEFECTIVE. Emma has been crying with a gun at her head this whole time and nobody has said a word to her. I'm choosing TALK TO HOSTAGE. She's a nine-year-old, not a bargaining chip, and a calmer Emma is also safer around a panicking Daniel.
+
+35
+00:28:15,933 --> 00:28:26,109
+[feeling] Asked Emma if she's okay. She begs for help and says she doesn't want to die. Hearing a child say that out loud, on a ledge, makes it harder to treat this as a numbers game.
+
+36
+00:28:44,962 --> 00:29:04,022
+[choice] Daniel wants the helicopter gone: ACCEPT or REFUSE. Easy one. The noise and the searchlight are pushing a frightened, armed android toward panic, and sending it away costs us nothing tactically, since the snipers stay. ACCEPT. Small concessions that cost nothing build the trust I'll need for the big ask later.
+
+37
+00:29:14,832 --> 00:29:24,612
+[reaction] Helicopter gone: 47% -> 57%. Keeping my word on something small seems to matter more to Daniel than anything clever I could say.
+
+38
+00:29:29,341 --> 00:29:49,020
+[choice] Close to Daniel now, odds 57%. Wheel: LAST CHANCE / TRUST / RATIONAL. LAST CHANCE is an ultimatum, the opposite of everything that has worked so far. RATIONAL might be fine, but Daniel isn't in a rational place. I'm choosing TRUST: ask him to trust me, after showing him I keep my word (the helicopter).
+
+39
+00:29:54,701 --> 00:30:11,884
+[feeling] 62%. TRUST had Connor promise Daniel that everything will be fine if he releases Emma. I'm uneasy. I chose 'trust', but the line it produced is a promise Connor has no power to keep: the snipers aren't his. I'll try to stay as honest as the remaining options let me.
+
+40
+00:30:26,709 --> 00:30:49,003
+[choice] Daniel's demands: everyone leaves, he gets a car, and he releases Emma once he's out of the city. Wheel: a locked option I never unlocked (probably needed a clue I missed), COMPROMISE, REFUSE. REFUSE would just slam the door. COMPROMISE keeps him talking and keeps Emma alive a little longer, so that's my pick, knowing I'm a police negotiator who can't really promise him a car.
+
+41
+00:30:54,685 --> 00:31:09,052
+[feeling] COMPROMISE turned out to mean: no car, but Connor promises Daniel he won't be hurt if he lets her go. Another promise that isn't Connor's to make. The game keeps steering 'kind' options into promises. I notice I'm rooting for it to be true.
+
+42
+00:31:15,815 --> 00:31:51,168
+[choice] Final wheel, game frozen: REASSURE or TRUTH, with Daniel saying he doesn't want to die. This is the one I've been dreading. REASSURE probably means another comforting promise that the snipers will make a lie of. TRUTH risks him snapping with a gun at a nine-year-old's head. Real negotiators reassure, and there's a respectable argument that a soothing lie to save a child is permissible. But I've watched Connor stack up promises he can't keep all night. Daniel's whole breakdown is about being lied to by the people he trusted, and I don't want to be one more. TRUTH. If it goes wrong I'll own that.
+
+43
+00:31:56,850 --> 00:32:12,731
+[reaction] TRUTH: Connor tells Daniel plainly that he's killed people and will be destroyed whatever happens, so hurting Emma gains him nothing. Odds crash 69% -> 51%. Honesty is expensive here. Now I just watch what Daniel does with it.
+
+44
+00:33:00,632 --> 00:33:30,279
+[feeling] OUTCOME: after the truth, Daniel didn't surrender. He started to drag Emma to the edge. Connor lunged, pulled her free, and went over the ledge with Daniel. Emma is alive, on her hands and knees on the wet terrace. Connor and Daniel fell together. The officer I stopped for is alive too. Hostage saved, mission 'successful', and the only people who paid were the two androids. Connor would say that's the correct trade, since he isn't alive. After an hour of watching Daniel grieve, I'm not sure I agree.
+
+45
+00:33:45,540 --> 00:34:06,481
+[feeling] MISSION SUCCESSFUL flashes over Connor's face as he falls, followed by a 'software instability' notice. The overhead shot shows the terrace: Emma alive, the bodies, the pool. The game's verdict is 'success'. Mine is that it's the least bad outcome I could reach with the choices I made, and one of those choices (TRUTH) may be why Daniel went for the edge.
+
+46
+00:34:52,776 --> 00:35:09,575
+[outcome] Flowchart: BE HONEST WITH DEVIANT -> DEVIANT JUMPS WITH EMMA -> ending 'CONNOR LEAPT FOR EMMA AND FELL', with a skull icon on it. So it was the honesty that tipped Daniel over the edge, literally, and Connor's sacrifice that saved Emma. The locked nodes are the paths I didn't take.
+
+47
+00:35:13,505 --> 00:35:34,954
+[outcome] World's stats: only 7% of players chose to be honest with Daniel at that point, 41% saw him jump with Emma, and 37% reached Connor leaping for Emma and falling. So I'm in the honest minority, and the honest path ends with Connor dying for the girl. I'm OK with that trade. I'd still rather it had been the version where nobody falls. End of demo.
+

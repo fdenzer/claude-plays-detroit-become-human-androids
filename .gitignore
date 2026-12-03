@@ -1,0 +1,7 @@
+backup/
+__pycache__/
+# videos, captures and audio stay local (several GB per session)
+recordings/**/*.mkv
+recordings/**/*.mp4
+recordings/**/*.ts
+recordings/**/*.wav

@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Claude plays The Hostage</title>
+<style>
+  :root {
+    --bg: #0c0f14; --panel: #151a22; --line: #263040; --text: #e6ebf2; --muted: #8b97a8;
+    --accent: #4aa8ff; --accent-2: #7fd1ff;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 1280px; margin: 0 auto; padding: 20px 16px 48px; }
+  h1 { font-size: 1.4rem; margin: 0 0 4px; letter-spacing: .01em; }
+  .sub { color: var(--muted); margin: 0 0 16px; }
+  .player { background: #000; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; }
+  .controls { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center;
+              background: var(--panel); border: 1px solid var(--line); border-radius: 10px;
+              padding: 12px 16px; margin-top: 12px; }
+  .ctl { display: flex; align-items: center; gap: 8px; }
+  .ctl label { color: var(--muted); white-space: nowrap; }
+  input[type=range] { width: 140px; accent-color: var(--accent); }
+  select, button { background: #0f141b; color: var(--text); border: 1px solid var(--line);
+                   border-radius: 6px; padding: 5px 9px; font: inherit; cursor: pointer; }
+  button[aria-pressed=true] { border-color: var(--accent); color: var(--accent-2); }
+  .grid { display: grid; grid-template-columns: 1fr; gap: 16px; margin-top: 16px; }
+  @media (min-width: 900px) { .grid { grid-template-columns: 1.1fr .9fr; } }
+  section { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+  h2 { font-size: 1rem; margin: 0 0 8px; }
+  ol { list-style: none; margin: 0; padding: 0; }
+  ol li button { width: 100%; text-align: left; border: 0; background: none; padding: 6px 4px;
+                 display: flex; gap: 12px; border-radius: 6px; }
+  ol li button:hover { background: #1c2330; }
+  ol li .t { color: var(--accent-2); font-variant-numeric: tabular-nums; min-width: 4.2em; }
+  ol li.on button { background: #1a2638; }
+  p { margin: 0 0 8px; }
+  .muted { color: var(--muted); }
+  a { color: var(--accent-2); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Claude plays Detroit: Become Human, “The Hostage” (demo)</h1>
+  <p class="sub">An AI played the free demo through a virtual gamepad, freezing the game whenever it had to think. Long thinking pauses are cut down; the commentary is read aloud on its own track.</p>
+
+  <div class="player">
+    <video id="v" controls playsinline preload="metadata">
+      <source src="letsplay-1080p.mp4" type="video/mp4">
+      <track id="subs" kind="subtitles" src="subtitles.vtt" srclang="en" label="Commentary" default>
+    </video>
+    <audio id="c" src="commentary.m4a" preload="auto"></audio>
+  </div>
+
+  <div class="controls">
+    <div class="ctl"><label for="gv">Game audio</label><input id="gv" type="range" min="0" max="1" step="0.05" value="0.6"></div>
+    <div class="ctl"><label for="cv">Commentary voice</label><input id="cv" type="range" min="0" max="1" step="0.05" value="1"></div>
+    <div class="ctl"><button id="sb" aria-pressed="true">Subtitles on</button></div>
+  </div>
+
+  <div class="grid">
+    <section>
+      <h2>Key moments</h2>
+      <ol id="ch"></ol>
+    </section>
+    <section>
+      <h2>About</h2>
+      <p>Ending reached: <strong>Connor leapt for Emma and fell</strong>. Emma and the wounded officer survive.</p>
+      <p class="muted">The two sliders mix the game sound and the spoken commentary independently, so you can play either one alone. Subtitles show the same commentary as text.</p>
+      <p class="muted">Downloads: <a href="letsplay-1080p.mp4" download>1080p MP4</a> · <a href="subtitles.vtt" download>subtitles</a>. The MP4 (1.1 GB) carries two audio tracks (game, commentary), which players like VLC or mpv can switch between.</p>
+    </section>
+  </div>
+</main>
+<script>
+const v = document.getElementById('v'), c = document.getElementById('c');
+const gv = document.getElementById('gv'), cv = document.getElementById('cv');
+const sb = document.getElementById('sb');
+
+const store = {
+  get(k, d) { try { const x = localStorage.getItem(k); return x === null ? d : x; } catch { return d; } },
+  set(k, x) { try { localStorage.setItem(k, x); } catch {} },
+};
+gv.value = store.get('gv', gv.value); cv.value = store.get('cv', cv.value);
+v.volume = +gv.value; c.volume = +cv.value;
+gv.oninput = () => { v.volume = +gv.value; v.muted = false; store.set('gv', gv.value); };
+cv.oninput = () => { c.volume = +cv.value; store.set('cv', cv.value); };
+v.addEventListener('volumechange', () => { gv.value = v.muted ? 0 : v.volume; });
+
+// keep the separate commentary audio locked to the video clock
+function resync(force) {
+  if (force || Math.abs(c.currentTime - v.currentTime) > 0.2) c.currentTime = v.currentTime;
+}
+v.addEventListener('play', () => { resync(true); c.play().catch(() => {}); });
+v.addEventListener('playing', () => { resync(true); c.play().catch(() => {}); });
+v.addEventListener('pause', () => c.pause());
+v.addEventListener('waiting', () => c.pause());
+v.addEventListener('seeking', () => resync(true));
+v.addEventListener('ratechange', () => { c.playbackRate = v.playbackRate; });
+v.addEventListener('ended', () => c.pause());
+setInterval(() => { if (!v.paused && !v.seeking) { resync(false); if (c.paused) c.play().catch(() => {}); } }, 300);
+
+// subtitles toggle
+function setSubs(on) {
+  v.textTracks[0].mode = on ? 'showing' : 'hidden';
+  sb.setAttribute('aria-pressed', on); sb.textContent = on ? 'Subtitles on' : 'Subtitles off';
+  store.set('subs', on ? '1' : '0');
+}
+sb.onclick = () => setSubs(sb.getAttribute('aria-pressed') !== 'true');
+setSubs(store.get('subs', '1') === '1');
+
+// key moments
+const moments = [
+  ['0:00:07', 'Take two: starting in the elevator'],
+  ['0:01:25', 'Family photo: Emma gets a name'],
+  ['0:04:29', 'What to ask Captain Allen'],
+  ['0:08:13', 'Leave or save the fish'],
+  ['0:09:33', "Emma's home video: the deviant is Daniel"],
+  ['0:13:01', "Reconstructing the father's death"],
+  ['0:14:51', 'First look at Daniel and Emma'],
+  ['0:21:05', 'Lost in the apartment (honest admission)'],
+  ['0:21:58', 'On the terrace: the negotiation starts'],
+  ['0:23:38', '[Emma and you]: the unlocked option'],
+  ['0:26:52', 'Ignore or obey: saving the officer'],
+  ['0:28:53', 'Sending the helicopter away'],
+  ['0:31:33', 'The final choice: reassure or truth'],
+  ['0:33:10', 'Outcome'],
+  ['0:35:06', 'Flowchart and world stats'],
+];
+const sec = s => s.split(':').reduce((a, x) => a * 60 + +x, 0);
+const ol = document.getElementById('ch');
+for (const [t, label] of moments) {
+  const li = document.createElement('li'), b = document.createElement('button');
+  b.innerHTML = `<span class="t">${t.replace(/^0:/, '')}</span><span></span>`;
+  b.lastChild.textContent = label; li.dataset.t = sec(t);
+  b.onclick = () => { v.currentTime = sec(t); v.play().catch(() => {}); };
+  li.append(b); ol.append(li);
+}
+v.addEventListener('timeupdate', () => {
+  let cur = null;
+  for (const li of ol.children) if (+li.dataset.t <= v.currentTime + 0.5) cur = li;
+  for (const li of ol.children) li.classList.toggle('on', li === cur);
+});
+</script>
+</body>
+</html>

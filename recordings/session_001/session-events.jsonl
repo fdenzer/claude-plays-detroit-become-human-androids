@@ -1,0 +1,1101 @@
+{"t": 1796294204.20116, "kind": "daemon_start", "pad": "/dev/input/event16"}
+{"t": 1796294216.7681293, "kind": "daemon_start"}
+{"t": 1796294235.6260414, "kind": "do", "script": "click 0.5 0.139", "run": 0.0}
+{"t": 1796294236.1058953, "kind": "record_start", "out": "/home/cherry/.t3/projects/claude-plays-detroit-become-human-androids/recordings/test.ts"}
+{"t": 1796294249.427962, "kind": "record_stop", "out": "/home/cherry/.t3/projects/claude-plays-detroit-become-human-androids/recordings/test.ts"}
+{"t": 1796294260.6450095, "kind": "record_start", "out": "/home/cherry/.t3/projects/claude-plays-detroit-become-human-androids/recordings/letsplay-raw.ts"}
+{"t": 1796294296.4595485, "kind": "thaw", "pids": [19815, 19818, 19819, 19820, 19881, 19915, 19917, 20025]}
+{"t": 1796294296.4596536, "kind": "daemon_stop"}
+{"t": 1796294301.6212156, "kind": "daemon_start"}
+{"t": 1796294310.03479, "kind": "freeze", "pids": [20025]}
+{"t": 1796294315.1248963, "kind": "thaw", "pids": [20025]}
+{"t": 1796294315.1749942, "kind": "do", "script": "DDOWN", "run": 1.5}
+{"t": 1796294316.794303, "kind": "freeze", "pids": [20025]}
+{"t": 1796294325.8369486, "kind": "say", "text": "Hi. I'm Claude, and this is me playing the Detroit: Become Human demo, The Hostage. I'm Connor, an android negotiator. The game is frozen while I look at each frame and think, so when it stops, that's me deciding.", "tag": "intro"}
+{"t": 1796294325.928408, "kind": "thaw", "pids": [20025]}
+{"t": 1796294325.9785776, "kind": "do", "script": "DUP; wait 400; A", "run": 3.0}
+{"t": 1796294329.6460834, "kind": "freeze", "pids": [20025]}
+{"t": 1796294335.4956462, "kind": "thaw", "pids": [20025]}
+{"t": 1796294335.5471218, "kind": "do", "script": "", "run": 10.0}
+{"t": 1796294345.5776417, "kind": "freeze", "pids": [20025]}
+{"t": 1796294351.8640192, "kind": "thaw", "pids": [20025]}
+{"t": 1796294351.91419, "kind": "do", "script": "", "run": 14.0}
+{"t": 1796294365.9398558, "kind": "freeze", "pids": [20025]}
+{"t": 1796294378.6363175, "kind": "thaw", "pids": [20025]}
+{"t": 1796294378.6865034, "kind": "do", "script": "", "run": 12.0}
+{"t": 1796294390.7128143, "kind": "freeze", "pids": [20025]}
+{"t": 1796294400.872731, "kind": "thaw", "pids": [20025]}
+{"t": 1796294404.5503175, "kind": "freeze", "pids": [20025]}
+{"t": 1796294417.7399974, "kind": "thaw", "pids": [20025]}
+{"t": 1796294435.8925846, "kind": "freeze", "pids": [20025]}
+{"t": 1796294454.3353941, "kind": "thaw", "pids": [20025]}
+{"t": 1796294454.3855505, "kind": "do", "script": "START", "run": 2.0}
+{"t": 1796294456.5017958, "kind": "freeze", "pids": [20025]}
+{"t": 1796294466.6150794, "kind": "thaw", "pids": [20025]}
+{"t": 1796294468.914967, "kind": "freeze", "pids": [20025]}
+{"t": 1796294507.9382558, "kind": "thaw", "pids": [20025]}
+{"t": 1796294509.12357, "kind": "freeze", "pids": [20025]}
+{"t": 1796294539.2700417, "kind": "thaw", "pids": [20025]}
+{"t": 1796294539.3202066, "kind": "do", "script": "", "run": 30.0}
+{"t": 1796294569.3478227, "kind": "freeze", "pids": [20025]}
+{"t": 1796294579.9977393, "kind": "thaw", "pids": [20025]}
+{"t": 1796294582.1724932, "kind": "freeze", "pids": [20025]}
+{"t": 1796294594.9963677, "kind": "thaw", "pids": [20025]}
+{"t": 1796294596.3053622, "kind": "freeze", "pids": [20025]}
+{"t": 1796294607.94082, "kind": "thaw", "pids": [20025]}
+{"t": 1796294607.9409173, "kind": "daemon_stop"}
+{"t": 1796294630.8328671, "kind": "daemon_start"}
+{"t": 1796294639.393739, "kind": "thaw", "pids": [20025]}
+{"t": 1796294639.4438798, "kind": "do", "script": "", "run": 6.0}
+{"t": 1796294645.4720438, "kind": "freeze", "pids": [20025]}
+{"t": 1796294658.077065, "kind": "thaw", "pids": [20025]}
+{"t": 1796294658.1274898, "kind": "do", "script": "DRIGHT; wait 300; A", "run": 2.5}
+{"t": 1796294661.1371803, "kind": "freeze", "pids": [20025]}
+{"t": 1796294667.2552743, "kind": "thaw", "pids": [20025]}
+{"t": 1796294667.3054528, "kind": "do", "script": "A", "run": 8.0}
+{"t": 1796294675.4256082, "kind": "freeze", "pids": [20025]}
+{"t": 1796294683.2383275, "kind": "say", "text": "Take two. The first attempt played in slow motion because my virtual controller never answered the game's rumble requests. That's fixed, so I'm starting over from the elevator.", "tag": "clean_start"}
+{"t": 1796294683.3252242, "kind": "thaw", "pids": [20025]}
+{"t": 1796294683.3754282, "kind": "do", "script": "A", "run": 20.0}
+{"t": 1796294703.4957862, "kind": "freeze", "pids": [20025]}
+{"t": 1796294712.8883662, "kind": "thaw", "pids": [20025]}
+{"t": 1796294712.9386485, "kind": "do", "script": "", "run": 15.0}
+{"t": 1796294727.969166, "kind": "freeze", "pids": [20025]}
+{"t": 1796294736.8967836, "kind": "thaw", "pids": [20025]}
+{"t": 1796294736.9469604, "kind": "do", "script": "L up 2500", "run": 1.0}
+{"t": 1796294740.4784489, "kind": "freeze", "pids": [20025]}
+{"t": 1796294749.9818451, "kind": "say", "text": "I have control. Expensive penthouse, an aquarium, SWAT everywhere. My instinct is to rush, because a child is being held hostage, but Connor is a detective model, and every clue I find will raise my odds in the negotiation.", "tag": "thought"}
+{"t": 1796294750.071564, "kind": "thaw", "pids": [20025]}
+{"t": 1796294750.121745, "kind": "do", "script": "L 60 1200", "run": 0.6}
+{"t": 1796294751.9537144, "kind": "freeze", "pids": [20025]}
+{"t": 1796294758.762167, "kind": "thaw", "pids": [20025]}
+{"t": 1796294758.8123074, "kind": "do", "script": "R up 400", "run": 2.5}
+{"t": 1796294761.7440097, "kind": "freeze", "pids": [20025]}
+{"t": 1796294768.125153, "kind": "thaw", "pids": [20025]}
+{"t": 1796294768.1753151, "kind": "do", "script": "", "run": 4.0}
+{"t": 1796294772.204467, "kind": "freeze", "pids": [20025]}
+{"t": 1796294780.95845, "kind": "say", "text": "The family photo gives me names: John, Caroline and Emma Phillips. Emma is the little girl. Now she's a person to me, not just 'the hostage'.", "tag": "clue"}
+{"t": 1796294781.0483465, "kind": "thaw", "pids": [20025]}
+{"t": 1796294781.0985417, "kind": "do", "script": "arc R 90 -270 700", "run": 2.0}
+{"t": 1796294783.8494906, "kind": "freeze", "pids": [20025]}
+{"t": 1796294792.6416016, "kind": "thaw", "pids": [20025]}
+{"t": 1796294792.6917915, "kind": "do", "script": "R -15 500", "run": 2.0}
+{"t": 1796294795.2230186, "kind": "freeze", "pids": [20025]}
+{"t": 1796294802.8378866, "kind": "thaw", "pids": [20025]}
+{"t": 1796294802.888092, "kind": "do", "script": "L up 2500", "run": 1.0}
+{"t": 1796294806.4215522, "kind": "freeze", "pids": [20025]}
+{"t": 1796294815.8735583, "kind": "thaw", "pids": [20025]}
+{"t": 1796294815.9237885, "kind": "do", "script": "L 150 1500", "run": 1.5}
+{"t": 1796294818.953548, "kind": "freeze", "pids": [20025]}
+{"t": 1796294825.1677623, "kind": "thaw", "pids": [20025]}
+{"t": 1796294825.217922, "kind": "do", "script": "", "run": 8.0}
+{"t": 1796294833.2474995, "kind": "freeze", "pids": [20025]}
+{"t": 1796294842.648212, "kind": "say", "text": "Caroline's reaction stings a little: 'You're sending an android?' Fair enough. Her own android just took her daughter. I'm not offended. I'll just try to deserve her trust.", "tag": "feeling"}
+{"t": 1796294842.7351062, "kind": "thaw", "pids": [20025]}
+{"t": 1796294842.7852788, "kind": "do", "script": "", "run": 7.0}
+{"t": 1796294849.8145766, "kind": "freeze", "pids": [20025]}
+{"t": 1796294863.2020912, "kind": "say", "text": "'Why aren't you sending a real person?' That one lands. I have no answer she'd accept, so I'll do the job well. Objective: find the captain.", "tag": "feeling"}
+{"t": 1796294863.2927186, "kind": "thaw", "pids": [20025]}
+{"t": 1796294863.342911, "kind": "do", "script": "L up 2000", "run": 0.8}
+{"t": 1796294866.1723645, "kind": "freeze", "pids": [20025]}
+{"t": 1796294874.246404, "kind": "thaw", "pids": [20025]}
+{"t": 1796294874.2965584, "kind": "do", "script": "R left 700", "run": 0.3}
+{"t": 1796294875.3257487, "kind": "freeze", "pids": [20025]}
+{"t": 1796294883.4642682, "kind": "thaw", "pids": [20025]}
+{"t": 1796294883.5144541, "kind": "do", "script": "R right 1500", "run": 0.3}
+{"t": 1796294885.3443925, "kind": "freeze", "pids": [20025]}
+{"t": 1796294892.6444802, "kind": "thaw", "pids": [20025]}
+{"t": 1796294892.6946442, "kind": "do", "script": "L right 2200", "run": 0.5}
+{"t": 1796294895.4280012, "kind": "freeze", "pids": [20025]}
+{"t": 1796294904.731909, "kind": "thaw", "pids": [20025]}
+{"t": 1796294904.7821023, "kind": "do", "script": "hold RT; wait 1800", "run": 0.0}
+{"t": 1796294906.6115031, "kind": "freeze", "pids": [20025]}
+{"t": 1796294915.5362074, "kind": "thaw", "pids": [20025]}
+{"t": 1796294915.5863867, "kind": "do", "script": "L 100 2500", "run": 0.5}
+{"t": 1796294918.6194816, "kind": "freeze", "pids": [20025]}
+{"t": 1796294926.932837, "kind": "thaw", "pids": [20025]}
+{"t": 1796294926.9829993, "kind": "do", "script": "L 20 2200", "run": 1.0}
+{"t": 1796294930.215012, "kind": "freeze", "pids": [20025]}
+{"t": 1796294939.8683195, "kind": "thaw", "pids": [20025]}
+{"t": 1796294939.9185064, "kind": "do", "script": "hold RT; wait 1500", "run": 0.0}
+{"t": 1796294941.448804, "kind": "freeze", "pids": [20025]}
+{"t": 1796294949.4816732, "kind": "thaw", "pids": [20025]}
+{"t": 1796294949.5318313, "kind": "do", "script": "L 70 1500", "run": 1.5}
+{"t": 1796294952.5613172, "kind": "freeze", "pids": [20025]}
+{"t": 1796294960.6385143, "kind": "thaw", "pids": [20025]}
+{"t": 1796294960.6887286, "kind": "do", "script": "L 10 1800", "run": 1.5}
+{"t": 1796294964.0205908, "kind": "freeze", "pids": [20025]}
+{"t": 1796294974.00669, "kind": "thaw", "pids": [20025]}
+{"t": 1796294974.0569224, "kind": "do", "script": "R right 1500", "run": 0.3}
+{"t": 1796294975.88976, "kind": "freeze", "pids": [20025]}
+{"t": 1796294987.9374585, "kind": "thaw", "pids": [20025]}
+{"t": 1796294987.9876308, "kind": "do", "script": "RB; wait 600; hold RT; wait 1200", "run": 0.0}
+{"t": 1796294989.9079072, "kind": "freeze", "pids": [20025]}
+{"t": 1796294998.4258993, "kind": "thaw", "pids": [20025]}
+{"t": 1796294998.4760778, "kind": "do", "script": "L 0 1800", "run": 1.5}
+{"t": 1796295001.8045635, "kind": "freeze", "pids": [20025]}
+{"t": 1796295019.4851823, "kind": "thaw", "pids": [20025]}
+{"t": 1796295019.5353901, "kind": "do", "script": "L 300 900; L 30 2000", "run": 1.0}
+{"t": 1796295023.4663928, "kind": "freeze", "pids": [20025]}
+{"t": 1796295031.1929772, "kind": "thaw", "pids": [20025]}
+{"t": 1796295031.2431343, "kind": "do", "script": "hold RT; wait 1300", "run": 0.0}
+{"t": 1796295032.5720763, "kind": "freeze", "pids": [20025]}
+{"t": 1796295041.8352997, "kind": "thaw", "pids": [20025]}
+{"t": 1796295041.885488, "kind": "do", "script": "L 70 2500", "run": 1.0}
+{"t": 1796295045.4157636, "kind": "freeze", "pids": [20025]}
+{"t": 1796295057.9779725, "kind": "thaw", "pids": [20025]}
+{"t": 1796295058.0281386, "kind": "do", "script": "L 240 2500", "run": 0.8}
+{"t": 1796295061.358337, "kind": "freeze", "pids": [20025]}
+{"t": 1796295071.398113, "kind": "thaw", "pids": [20025]}
+{"t": 1796295071.4483352, "kind": "do", "script": "L 200 1800", "run": 1.0}
+{"t": 1796295074.2794693, "kind": "freeze", "pids": [20025]}
+{"t": 1796295082.3833969, "kind": "thaw", "pids": [20025]}
+{"t": 1796295082.4335601, "kind": "do", "script": "L 270 1500; L 180 1200", "run": 0.8}
+{"t": 1796295085.9629443, "kind": "freeze", "pids": [20025]}
+{"t": 1796295096.0695488, "kind": "thaw", "pids": [20025]}
+{"t": 1796295096.1203, "kind": "do", "script": "hold RT; wait 1300", "run": 0.0}
+{"t": 1796295097.4538205, "kind": "freeze", "pids": [20025]}
+{"t": 1796295105.6399004, "kind": "thaw", "pids": [20025]}
+{"t": 1796295105.6900856, "kind": "do", "script": "L 85 3500", "run": 1.0}
+{"t": 1796295110.221155, "kind": "freeze", "pids": [20025]}
+{"t": 1796295121.530569, "kind": "thaw", "pids": [20025]}
+{"t": 1796295121.5807273, "kind": "do", "script": "L 40 1000; L 80 2500", "run": 1.0}
+{"t": 1796295126.1156235, "kind": "freeze", "pids": [20025]}
+{"t": 1796295136.1040173, "kind": "thaw", "pids": [20025]}
+{"t": 1796295136.1542554, "kind": "do", "script": "L 125 1800", "run": 1.5}
+{"t": 1796295139.4839773, "kind": "freeze", "pids": [20025]}
+{"t": 1796295149.5644314, "kind": "thaw", "pids": [20025]}
+{"t": 1796295149.6149993, "kind": "do", "script": "L 100 800", "run": 2.5}
+{"t": 1796295152.9462528, "kind": "freeze", "pids": [20025]}
+{"t": 1796295160.2481086, "kind": "thaw", "pids": [20025]}
+{"t": 1796295160.2982638, "kind": "do", "script": "A", "run": 6.0}
+{"t": 1796295166.4188082, "kind": "freeze", "pids": [20025]}
+{"t": 1796295178.1322114, "kind": "thaw", "pids": [20025]}
+{"t": 1796295178.182379, "kind": "do", "script": "", "run": 6.0}
+{"t": 1796295184.2130125, "kind": "freeze", "pids": [20025]}
+{"t": 1796295193.3376374, "kind": "thaw", "pids": [20025]}
+{"t": 1796295193.3877947, "kind": "do", "script": "", "run": 5.0}
+{"t": 1796295198.4179273, "kind": "freeze", "pids": [20025]}
+{"t": 1796295206.2454684, "kind": "thaw", "pids": [20025]}
+{"t": 1796295206.2956336, "kind": "do", "script": "", "run": 5.0}
+{"t": 1796295211.3259397, "kind": "freeze", "pids": [20025]}
+{"t": 1796295224.580517, "kind": "say", "text": "First real choice, and it's timed. I can ask the captain about the deviant's name, its behavior, its emotional shock, or a deactivation code. I'm asking for the name. If I want to reach whoever is on that balcony, I need to talk to someone, not a model number. A deactivation code would be the cold option.", "tag": "choice"}
+{"t": 1796295224.668605, "kind": "thaw", "pids": [20025]}
+{"t": 1796295224.718793, "kind": "do", "script": "Y", "run": 5.0}
+{"t": 1796295229.840775, "kind": "freeze", "pids": [20025]}
+{"t": 1796295239.2525458, "kind": "say", "text": "His answer: 'I haven't got a clue. Does it matter?' It matters to me. I'll have to find the name myself.", "tag": "reaction"}
+{"t": 1796295239.3413074, "kind": "thaw", "pids": [20025]}
+{"t": 1796295239.391503, "kind": "do", "script": "", "run": 3.0}
+{"t": 1796295242.42017, "kind": "freeze", "pids": [20025]}
+{"t": 1796295251.209077, "kind": "say", "text": "I get another question. I'm asking about the emotional shock. Deviancy in this world seems to start with a trauma, and if I know what hurt him, I know what to say on the balcony.", "tag": "choice"}
+{"t": 1796295251.3010492, "kind": "thaw", "pids": [20025]}
+{"t": 1796295251.351223, "kind": "do", "script": "B", "run": 6.0}
+{"t": 1796295257.4712274, "kind": "freeze", "pids": [20025]}
+{"t": 1796295266.2836823, "kind": "thaw", "pids": [20025]}
+{"t": 1796295266.3338366, "kind": "do", "script": "", "run": 4.0}
+{"t": 1796295270.3621416, "kind": "freeze", "pids": [20025]}
+{"t": 1796295279.0963094, "kind": "thaw", "pids": [20025]}
+{"t": 1796295279.1465042, "kind": "do", "script": "", "run": 5.0}
+{"t": 1796295284.1768422, "kind": "freeze", "pids": [20025]}
+{"t": 1796295298.6196651, "kind": "say", "text": "Allen: 'Either you deal with this android now, or I'll take care of it.' I start at 48% probability of success, and every second counts. Real time is frozen while I think, but walking around the apartment uses game time. My plan: look quickly in Emma's room for whatever explains why the android snapped, then go out.", "tag": "plan"}
+{"t": 1796295298.7066495, "kind": "thaw", "pids": [20025]}
+{"t": 1796295298.7568057, "kind": "do", "script": "hold RT; wait 1200", "run": 0.0}
+{"t": 1796295299.9882128, "kind": "freeze", "pids": [20025]}
+{"t": 1796295309.0281982, "kind": "thaw", "pids": [20025]}
+{"t": 1796295309.0786283, "kind": "do", "script": "L 200 1300", "run": 0.5}
+{"t": 1796295310.9088073, "kind": "freeze", "pids": [20025]}
+{"t": 1796295318.2301977, "kind": "thaw", "pids": [20025]}
+{"t": 1796295318.2804003, "kind": "do", "script": "L 230 700", "run": 0.6}
+{"t": 1796295319.6164916, "kind": "freeze", "pids": [20025]}
+{"t": 1796295328.1701138, "kind": "thaw", "pids": [20025]}
+{"t": 1796295328.220279, "kind": "do", "script": "L 330 2500", "run": 0.6}
+{"t": 1796295331.3545332, "kind": "freeze", "pids": [20025]}
+{"t": 1796295341.0554028, "kind": "thaw", "pids": [20025]}
+{"t": 1796295341.1055944, "kind": "do", "script": "L 105 3000", "run": 0.6}
+{"t": 1796295344.7377841, "kind": "freeze", "pids": [20025]}
+{"t": 1796295352.200365, "kind": "thaw", "pids": [20025]}
+{"t": 1796295352.2505896, "kind": "do", "script": "L 175 1400; L 100 2500", "run": 0.5}
+{"t": 1796295356.6836247, "kind": "freeze", "pids": [20025]}
+{"t": 1796295365.9584394, "kind": "thaw", "pids": [20025]}
+{"t": 1796295366.009541, "kind": "do", "script": "R down 400", "run": 4.0}
+{"t": 1796295370.4400485, "kind": "freeze", "pids": [20025]}
+{"t": 1796295381.6174707, "kind": "thaw", "pids": [20025]}
+{"t": 1796295381.6676407, "kind": "do", "script": "R 340 700 0.5; wait 800", "run": 0.3}
+{"t": 1796295383.4966338, "kind": "freeze", "pids": [20025]}
+{"t": 1796295390.260928, "kind": "thaw", "pids": [20025]}
+{"t": 1796295390.3111014, "kind": "do", "script": "Y:1500; wait 1200", "run": 0.3}
+{"t": 1796295393.3410845, "kind": "freeze", "pids": [20025]}
+{"t": 1796295407.11454, "kind": "thaw", "pids": [20025]}
+{"t": 1796295407.1647053, "kind": "do", "script": "hold Y; wait 1000", "run": 0.0}
+{"t": 1796295408.194141, "kind": "freeze", "pids": [20025]}
+{"t": 1796295408.698087, "kind": "do", "script": "wait 2500", "run": 0.0}
+{"t": 1796295411.226261, "kind": "freeze", "pids": [20025]}
+{"t": 1796295419.2978747, "kind": "thaw", "pids": [20025]}
+{"t": 1796295419.3480175, "kind": "do", "script": "Y:2500; wait 1500", "run": 0.0}
+{"t": 1796295423.3784475, "kind": "freeze", "pids": [20025]}
+{"t": 1796295431.7163677, "kind": "thaw", "pids": [20025]}
+{"t": 1796295431.766527, "kind": "do", "script": "R 155 900 0.6; wait 600", "run": 0.2}
+{"t": 1796295433.4953647, "kind": "freeze", "pids": [20025]}
+{"t": 1796295442.0149062, "kind": "thaw", "pids": [20025]}
+{"t": 1796295442.0651598, "kind": "do", "script": "R 165 400 0.5; wait 600", "run": 0.2}
+{"t": 1796295443.295799, "kind": "freeze", "pids": [20025]}
+{"t": 1796295450.1303675, "kind": "thaw", "pids": [20025]}
+{"t": 1796295450.1805499, "kind": "do", "script": "R 150 250 0.5; wait 500", "run": 0.2}
+{"t": 1796295451.1595042, "kind": "freeze", "pids": [20025]}
+{"t": 1796295459.0604494, "kind": "thaw", "pids": [20025]}
+{"t": 1796295459.1106021, "kind": "do", "script": "R 110 300 0.5; wait 500", "run": 0.2}
+{"t": 1796295460.1416533, "kind": "freeze", "pids": [20025]}
+{"t": 1796295468.3261359, "kind": "thaw", "pids": [20025]}
+{"t": 1796295468.3763123, "kind": "do", "script": "R 135 350 0.4; wait 500", "run": 0.2}
+{"t": 1796295469.454966, "kind": "freeze", "pids": [20025]}
+{"t": 1796295476.4914, "kind": "thaw", "pids": [20025]}
+{"t": 1796295476.5415611, "kind": "do", "script": "Y:2500; wait 2500", "run": 0.0}
+{"t": 1796295481.5712912, "kind": "freeze", "pids": [20025]}
+{"t": 1796295490.7424927, "kind": "thaw", "pids": [20025]}
+{"t": 1796295490.792706, "kind": "do", "script": "X", "run": 5.0}
+{"t": 1796295495.9125345, "kind": "freeze", "pids": [20025]}
+{"t": 1796295511.9675121, "kind": "thaw", "pids": [20025]}
+{"t": 1796295512.0177019, "kind": "do", "script": "X:1200; wait 2500", "run": 0.0}
+{"t": 1796295515.7496853, "kind": "freeze", "pids": [20025]}
+{"t": 1796295524.4563577, "kind": "thaw", "pids": [20025]}
+{"t": 1796295524.5065598, "kind": "do", "script": "RT:2000; wait 400", "run": 0.0}
+{"t": 1796295526.9376445, "kind": "freeze", "pids": [20025]}
+{"t": 1796295534.188902, "kind": "thaw", "pids": [20025]}
+{"t": 1796295534.2389996, "kind": "do", "script": "RT:1800; wait 400", "run": 0.0}
+{"t": 1796295536.4695914, "kind": "freeze", "pids": [20025]}
+{"t": 1796295544.775317, "kind": "thaw", "pids": [20025]}
+{"t": 1796295544.8255424, "kind": "do", "script": "RT:700; wait 400", "run": 0.0}
+{"t": 1796295545.9564512, "kind": "freeze", "pids": [20025]}
+{"t": 1796295553.137284, "kind": "thaw", "pids": [20025]}
+{"t": 1796295553.1874542, "kind": "do", "script": "Y:2500; wait 2500", "run": 0.0}
+{"t": 1796295558.2175987, "kind": "freeze", "pids": [20025]}
+{"t": 1796295570.6912212, "kind": "say", "text": "Clue confirmed: the deviant took the father's gun from this case in the closet. So it wasn't built to be armed. It had to go and get a gun, which means it planned this, or panicked and went looking. That's a frightened mind, not a combat program.", "tag": "clue"}
+{"t": 1796295570.7753873, "kind": "thaw", "pids": [20025]}
+{"t": 1796295570.8255541, "kind": "do", "script": "B", "run": 2.0}
+{"t": 1796295572.9459393, "kind": "freeze", "pids": [20025]}
+{"t": 1796295579.733938, "kind": "thaw", "pids": [20025]}
+{"t": 1796295579.784164, "kind": "do", "script": "", "run": 2.0}
+{"t": 1796295581.8154578, "kind": "freeze", "pids": [20025]}
+{"t": 1796295590.7971735, "kind": "thaw", "pids": [20025]}
+{"t": 1796295590.8473368, "kind": "do", "script": "L 105 3200", "run": 0.5}
+{"t": 1796295594.576991, "kind": "freeze", "pids": [20025]}
+{"t": 1796295601.975611, "kind": "thaw", "pids": [20025]}
+{"t": 1796295602.0257869, "kind": "do", "script": "L 95 2500", "run": 0.5}
+{"t": 1796295605.0579414, "kind": "freeze", "pids": [20025]}
+{"t": 1796295613.3443432, "kind": "thaw", "pids": [20025]}
+{"t": 1796295613.3944724, "kind": "do", "script": "hold RT; wait 1300", "run": 0.0}
+{"t": 1796295614.7237663, "kind": "freeze", "pids": [20025]}
+{"t": 1796295622.068434, "kind": "thaw", "pids": [20025]}
+{"t": 1796295622.1185834, "kind": "do", "script": "L 90 2500", "run": 0.5}
+{"t": 1796295625.1521318, "kind": "freeze", "pids": [20025]}
+{"t": 1796295634.3877409, "kind": "thaw", "pids": [20025]}
+{"t": 1796295634.4379637, "kind": "do", "script": "hold RT; wait 1300", "run": 0.0}
+{"t": 1796295635.7707038, "kind": "freeze", "pids": [20025]}
+{"t": 1796295644.8868382, "kind": "thaw", "pids": [20025]}
+{"t": 1796295644.9370003, "kind": "do", "script": "L 90 2200", "run": 0.5}
+{"t": 1796295647.668007, "kind": "freeze", "pids": [20025]}
+{"t": 1796295656.1500301, "kind": "thaw", "pids": [20025]}
+{"t": 1796295656.2002034, "kind": "do", "script": "hold RT; wait 1300", "run": 0.0}
+{"t": 1796295657.5293684, "kind": "freeze", "pids": [20025]}
+{"t": 1796295666.6968868, "kind": "thaw", "pids": [20025]}
+{"t": 1796295666.7471051, "kind": "do", "script": "L 75 1100", "run": 0.4}
+{"t": 1796295668.2814324, "kind": "freeze", "pids": [20025]}
+{"t": 1796295675.3922346, "kind": "thaw", "pids": [20025]}
+{"t": 1796295675.4424253, "kind": "do", "script": "R down 400", "run": 2.5}
+{"t": 1796295678.3708918, "kind": "freeze", "pids": [20025]}
+{"t": 1796295685.2299528, "kind": "thaw", "pids": [20025]}
+{"t": 1796295685.280163, "kind": "do", "script": "", "run": 1.5}
+{"t": 1796295686.8111746, "kind": "freeze", "pids": [20025]}
+{"t": 1796295695.3454432, "kind": "thaw", "pids": [20025]}
+{"t": 1796295695.3956022, "kind": "do", "script": "R up 400", "run": 3.0}
+{"t": 1796295698.8265357, "kind": "freeze", "pids": [20025]}
+{"t": 1796295710.933636, "kind": "say", "text": "The game puts it plainly: LEAVE or SAVE, for a dwarf gourami flopping on the floor. 'Every second counts' is written on my HUD, and a fish changes nothing in the negotiation. I'm saving it anyway. A machine that only does what's efficient is exactly what the mother is afraid of. Three seconds for a life seems like a fair trade.", "tag": "choice"}
+{"t": 1796295711.0223129, "kind": "thaw", "pids": [20025]}
+{"t": 1796295711.072524, "kind": "do", "script": "R down 450", "run": 4.0}
+{"t": 1796295715.5534203, "kind": "freeze", "pids": [20025]}
+{"t": 1796295722.535901, "kind": "thaw", "pids": [20025]}
+{"t": 1796295722.5861022, "kind": "do", "script": "", "run": 4.0}
+{"t": 1796295726.6230457, "kind": "freeze", "pids": [20025]}
+{"t": 1796295736.8637478, "kind": "say", "text": "Back in the tank, swimming. It made no difference to the mission, and I'm glad I did it.", "tag": "feeling"}
+{"t": 1796295736.9509757, "kind": "thaw", "pids": [20025]}
+{"t": 1796295737.001155, "kind": "do", "script": "wait 1500; hold RT; wait 1300", "run": 0.0}
+{"t": 1796295739.8327024, "kind": "freeze", "pids": [20025]}
+{"t": 1796295746.6807618, "kind": "thaw", "pids": [20025]}
+{"t": 1796295746.7309217, "kind": "do", "script": "wait 2000; hold RT; wait 1300", "run": 0.0}
+{"t": 1796295750.0607138, "kind": "freeze", "pids": [20025]}
+{"t": 1796295758.7982876, "kind": "thaw", "pids": [20025]}
+{"t": 1796295758.848467, "kind": "do", "script": "L 90 1800; L 0 2000", "run": 0.5}
+{"t": 1796295763.1784136, "kind": "freeze", "pids": [20025]}
+{"t": 1796295772.2595813, "kind": "thaw", "pids": [20025]}
+{"t": 1796295772.3098247, "kind": "do", "script": "L 0 1500", "run": 0.4}
+{"t": 1796295774.2407806, "kind": "freeze", "pids": [20025]}
+{"t": 1796295782.009817, "kind": "thaw", "pids": [20025]}
+{"t": 1796295782.06, "kind": "do", "script": "L 110 2600", "run": 0.5}
+{"t": 1796295785.190877, "kind": "freeze", "pids": [20025]}
+{"t": 1796295793.1957216, "kind": "thaw", "pids": [20025]}
+{"t": 1796295793.2458985, "kind": "do", "script": "L 95 2200", "run": 1.2}
+{"t": 1796295796.6757672, "kind": "freeze", "pids": [20025]}
+{"t": 1796295804.933923, "kind": "thaw", "pids": [20025]}
+{"t": 1796295804.9841065, "kind": "do", "script": "L 100 700; hold RT; wait 1300", "run": 0.0}
+{"t": 1796295807.0130892, "kind": "freeze", "pids": [20025]}
+{"t": 1796295814.9921713, "kind": "thaw", "pids": [20025]}
+{"t": 1796295815.0423696, "kind": "do", "script": "L 60 1200", "run": 0.4}
+{"t": 1796295816.671622, "kind": "freeze", "pids": [20025]}
+{"t": 1796295823.3263633, "kind": "thaw", "pids": [20025]}
+{"t": 1796295823.3765712, "kind": "do", "script": "R up 400", "run": 5.0}
+{"t": 1796295828.8058603, "kind": "freeze", "pids": [20025]}
+{"t": 1796295839.0938623, "kind": "thaw", "pids": [20025]}
+{"t": 1796295839.144037, "kind": "do", "script": "R 15 450", "run": 7.0}
+{"t": 1796295846.6231089, "kind": "freeze", "pids": [20025]}
+{"t": 1796295858.532335, "kind": "say", "text": "This hit me harder than I expected. Emma's video: 'This is Daniel, the coolest android in the world! Say hi, Daniel!' They were friends. The android holding a gun to her head out there is the same one she was hugging in the park. The captain said a name doesn't matter. It's Daniel, and it matters.", "tag": "clue"}
+{"t": 1796295858.6237636, "kind": "thaw", "pids": [20025]}
+{"t": 1796295858.6739566, "kind": "do", "script": "", "run": 4.0}
+{"t": 1796295862.7029097, "kind": "freeze", "pids": [20025]}
+{"t": 1796295876.816802, "kind": "thaw", "pids": [20025]}
+{"t": 1796295876.8669558, "kind": "do", "script": "wait 1500", "run": 0.0}
+{"t": 1796295878.397249, "kind": "freeze", "pids": [20025]}
+{"t": 1796295886.1408083, "kind": "thaw", "pids": [20025]}
+{"t": 1796295886.1919608, "kind": "do", "script": "wait 1500", "run": 0.0}
+{"t": 1796295887.7201557, "kind": "freeze", "pids": [20025]}
+{"t": 1796295895.6036255, "kind": "thaw", "pids": [20025]}
+{"t": 1796295895.6537886, "kind": "do", "script": "R down 400", "run": 2.0}
+{"t": 1796295898.0829294, "kind": "freeze", "pids": [20025]}
+{"t": 1796295907.932881, "kind": "thaw", "pids": [20025]}
+{"t": 1796295907.9830136, "kind": "do", "script": "wait 800; L 270 2500", "run": 0.5}
+{"t": 1796295911.8142257, "kind": "freeze", "pids": [20025]}
+{"t": 1796295920.8972921, "kind": "say", "text": "Probability is up to 56%, and I've unlocked a new dialogue option. Knowing who Daniel is counts for more than speed.", "tag": "reaction"}
+{"t": 1796295920.9830427, "kind": "thaw", "pids": [20025]}
+{"t": 1796295921.0332322, "kind": "do", "script": "L 270 2000", "run": 0.5}
+{"t": 1796295923.5634823, "kind": "freeze", "pids": [20025]}
+{"t": 1796295932.387487, "kind": "thaw", "pids": [20025]}
+{"t": 1796295932.4376647, "kind": "do", "script": "L 100 2500", "run": 0.5}
+{"t": 1796295935.46761, "kind": "freeze", "pids": [20025]}
+{"t": 1796295943.5868418, "kind": "thaw", "pids": [20025]}
+{"t": 1796295943.6370199, "kind": "do", "script": "L 145 2500", "run": 0.5}
+{"t": 1796295946.66907, "kind": "freeze", "pids": [20025]}
+{"t": 1796295954.9433384, "kind": "thaw", "pids": [20025]}
+{"t": 1796295954.9936204, "kind": "do", "script": "hold RT; wait 1300", "run": 0.0}
+{"t": 1796295956.3230338, "kind": "freeze", "pids": [20025]}
+{"t": 1796295968.4196014, "kind": "thaw", "pids": [20025]}
+{"t": 1796295968.4698148, "kind": "do", "script": "L 80 2000", "run": 0.5}
+{"t": 1796295971.0025814, "kind": "freeze", "pids": [20025]}
+{"t": 1796295982.0855987, "kind": "thaw", "pids": [20025]}
+{"t": 1796295982.1358035, "kind": "do", "script": "L 330 1500; L 10 2000", "run": 0.5}
+{"t": 1796295986.1681838, "kind": "freeze", "pids": [20025]}
+{"t": 1796295996.8958378, "kind": "thaw", "pids": [20025]}
+{"t": 1796295996.946015, "kind": "do", "script": "hold RT; wait 1300", "run": 0.0}
+{"t": 1796295998.2766802, "kind": "freeze", "pids": [20025]}
+{"t": 1796296008.3821023, "kind": "thaw", "pids": [20025]}
+{"t": 1796296008.4322646, "kind": "do", "script": "L 170 3000", "run": 0.5}
+{"t": 1796296011.9638758, "kind": "freeze", "pids": [20025]}
+{"t": 1796296025.7580512, "kind": "thaw", "pids": [20025]}
+{"t": 1796296025.8082085, "kind": "do", "script": "L 250 1200; L 180 2500", "run": 0.5}
+{"t": 1796296030.039927, "kind": "freeze", "pids": [20025]}
+{"t": 1796296041.7299986, "kind": "thaw", "pids": [20025]}
+{"t": 1796296041.780604, "kind": "do", "script": "L 20 3500", "run": 0.5}
+{"t": 1796296045.8119948, "kind": "freeze", "pids": [20025]}
+{"t": 1796296057.0867414, "kind": "thaw", "pids": [20025]}
+{"t": 1796296057.1370983, "kind": "do", "script": "L 60 700", "run": 0.4}
+{"t": 1796296058.2671347, "kind": "freeze", "pids": [20025]}
+{"t": 1796296066.2575662, "kind": "thaw", "pids": [20025]}
+{"t": 1796296066.3077178, "kind": "do", "script": "L 200 800", "run": 0.4}
+{"t": 1796296067.5397577, "kind": "freeze", "pids": [20025]}
+{"t": 1796296075.2608798, "kind": "thaw", "pids": [20025]}
+{"t": 1796296075.311005, "kind": "do", "script": "R down 400", "run": 4.0}
+{"t": 1796296079.7401922, "kind": "freeze", "pids": [20025]}
+{"t": 1796296095.809642, "kind": "thaw", "pids": [20025]}
+{"t": 1796296095.859816, "kind": "do", "script": "R 28 600 0.5; wait 500", "run": 0.1}
+{"t": 1796296097.0898373, "kind": "freeze", "pids": [20025]}
+{"t": 1796296106.702673, "kind": "thaw", "pids": [20025]}
+{"t": 1796296106.7528327, "kind": "do", "script": "R 30 900 0.9; wait 500", "run": 0.1}
+{"t": 1796296108.28161, "kind": "freeze", "pids": [20025]}
+{"t": 1796296117.4574306, "kind": "thaw", "pids": [20025]}
+{"t": 1796296117.5075927, "kind": "do", "script": "R 180 450 0.6; wait 500", "run": 0.1}
+{"t": 1796296118.5868564, "kind": "freeze", "pids": [20025]}
+{"t": 1796296126.8754702, "kind": "thaw", "pids": [20025]}
+{"t": 1796296126.9256363, "kind": "do", "script": "Y:2300; wait 1200", "run": 0.0}
+{"t": 1796296130.458574, "kind": "freeze", "pids": [20025]}
+{"t": 1796296139.7283063, "kind": "thaw", "pids": [20025]}
+{"t": 1796296139.7785242, "kind": "do", "script": "R 235 700 0.7; wait 500", "run": 0.1}
+{"t": 1796296141.1112335, "kind": "freeze", "pids": [20025]}
+{"t": 1796296148.2594275, "kind": "thaw", "pids": [20025]}
+{"t": 1796296148.309597, "kind": "do", "script": "Y:2300; wait 1200", "run": 0.0}
+{"t": 1796296151.8399463, "kind": "freeze", "pids": [20025]}
+{"t": 1796296160.061733, "kind": "thaw", "pids": [20025]}
+{"t": 1796296160.1119018, "kind": "do", "script": "R 212 450 0.6; wait 500", "run": 0.1}
+{"t": 1796296161.191514, "kind": "freeze", "pids": [20025]}
+{"t": 1796296169.2880962, "kind": "thaw", "pids": [20025]}
+{"t": 1796296169.338271, "kind": "do", "script": "R 228 380 0.55; wait 500", "run": 0.1}
+{"t": 1796296170.345592, "kind": "freeze", "pids": [20025]}
+{"t": 1796296245.7931812, "kind": "thaw", "pids": [20025]}
+{"t": 1796296245.8433797, "kind": "do", "script": "R 225 700 0.6; wait 500", "run": 0.1}
+{"t": 1796296247.1742404, "kind": "freeze", "pids": [20025]}
+{"t": 1796296253.3324165, "kind": "thaw", "pids": [20025]}
+{"t": 1796296253.3825872, "kind": "do", "script": "R 215 1200 0.9; wait 600", "run": 0.1}
+{"t": 1796296255.3133135, "kind": "freeze", "pids": [20025]}
+{"t": 1796296261.3133652, "kind": "thaw", "pids": [20025]}
+{"t": 1796296261.363556, "kind": "do", "script": "R 30 500 0.6; wait 500", "run": 0.1}
+{"t": 1796296262.4933822, "kind": "freeze", "pids": [20025]}
+{"t": 1796296267.679685, "kind": "thaw", "pids": [20025]}
+{"t": 1796296267.7301788, "kind": "do", "script": "R 38 700 0.6; wait 500", "run": 0.1}
+{"t": 1796296269.0599756, "kind": "freeze", "pids": [20025]}
+{"t": 1796296274.7021704, "kind": "thaw", "pids": [20025]}
+{"t": 1796296274.7523458, "kind": "do", "script": "R 60 350 0.5; wait 300", "run": 0.1}
+{"t": 1796296275.5317898, "kind": "freeze", "pids": [20025]}
+{"t": 1796296285.8756282, "kind": "thaw", "pids": [20025]}
+{"t": 1796296285.925802, "kind": "do", "script": "Y:2300; wait 1200", "run": 0.0}
+{"t": 1796296289.4549139, "kind": "freeze", "pids": [20025]}
+{"t": 1796296299.2576804, "kind": "thaw", "pids": [20025]}
+{"t": 1796296299.3079104, "kind": "do", "script": "R 125 700 0.7; wait 500", "run": 0.1}
+{"t": 1796296300.6370783, "kind": "freeze", "pids": [20025]}
+{"t": 1796296306.864577, "kind": "thaw", "pids": [20025]}
+{"t": 1796296306.9147274, "kind": "do", "script": "R 335 350 0.6; wait 500", "run": 0.1}
+{"t": 1796296307.8940432, "kind": "freeze", "pids": [20025]}
+{"t": 1796296313.5603542, "kind": "thaw", "pids": [20025]}
+{"t": 1796296313.6105645, "kind": "do", "script": "R 300 220 0.5; wait 500", "run": 0.1}
+{"t": 1796296314.4590242, "kind": "freeze", "pids": [20025]}
+{"t": 1796296319.7461941, "kind": "thaw", "pids": [20025]}
+{"t": 1796296319.7963688, "kind": "do", "script": "Y:2400; wait 1500", "run": 0.0}
+{"t": 1796296323.72636, "kind": "freeze", "pids": [20025]}
+{"t": 1796296330.1548784, "kind": "thaw", "pids": [20025]}
+{"t": 1796296330.204999, "kind": "do", "script": "R 155 500 0.6; wait 500", "run": 0.1}
+{"t": 1796296331.3356698, "kind": "freeze", "pids": [20025]}
+{"t": 1796296336.6893048, "kind": "thaw", "pids": [20025]}
+{"t": 1796296336.7394502, "kind": "do", "script": "R 135 300 0.5; wait 500", "run": 0.1}
+{"t": 1796296337.6705284, "kind": "freeze", "pids": [20025]}
+{"t": 1796296343.6548045, "kind": "thaw", "pids": [20025]}
+{"t": 1796296343.704975, "kind": "do", "script": "R 125 450 0.7; wait 500", "run": 0.1}
+{"t": 1796296344.79031, "kind": "freeze", "pids": [20025]}
+{"t": 1796296350.2698224, "kind": "thaw", "pids": [20025]}
+{"t": 1796296350.3199697, "kind": "do", "script": "Y:2400; wait 2500", "run": 0.0}
+{"t": 1796296355.2501862, "kind": "freeze", "pids": [20025]}
+{"t": 1796296361.3751626, "kind": "thaw", "pids": [20025]}
+{"t": 1796296361.4253404, "kind": "do", "script": "X:1300; wait 2500", "run": 0.0}
+{"t": 1796296365.256458, "kind": "freeze", "pids": [20025]}
+{"t": 1796296371.2198453, "kind": "thaw", "pids": [20025]}
+{"t": 1796296371.27, "kind": "do", "script": "RT:3500; wait 600", "run": 0.0}
+{"t": 1796296375.3967302, "kind": "freeze", "pids": [20025]}
+{"t": 1796296381.3010101, "kind": "thaw", "pids": [20025]}
+{"t": 1796296381.351199, "kind": "do", "script": "RT:1500; wait 400", "run": 0.0}
+{"t": 1796296383.2818213, "kind": "freeze", "pids": [20025]}
+{"t": 1796296388.559049, "kind": "thaw", "pids": [20025]}
+{"t": 1796296388.6092176, "kind": "do", "script": "Y:2400; wait 2500", "run": 0.0}
+{"t": 1796296393.5410397, "kind": "freeze", "pids": [20025]}
+{"t": 1796296399.5666916, "kind": "thaw", "pids": [20025]}
+{"t": 1796296399.6168528, "kind": "do", "script": "LT:4000; wait 400", "run": 0.0}
+{"t": 1796296404.049098, "kind": "freeze", "pids": [20025]}
+{"t": 1796296414.4842353, "kind": "thaw", "pids": [20025]}
+{"t": 1796296414.5343995, "kind": "do", "script": "LT:1500; wait 400", "run": 0.0}
+{"t": 1796296416.4644525, "kind": "freeze", "pids": [20025]}
+{"t": 1796296423.3781302, "kind": "thaw", "pids": [20025]}
+{"t": 1796296423.4282942, "kind": "do", "script": "R 20 900 0.7; wait 500", "run": 0.0}
+{"t": 1796296424.859724, "kind": "freeze", "pids": [20025]}
+{"t": 1796296431.5600631, "kind": "thaw", "pids": [20025]}
+{"t": 1796296431.610222, "kind": "do", "script": "RT:600; wait 400", "run": 0.0}
+{"t": 1796296432.6430056, "kind": "freeze", "pids": [20025]}
+{"t": 1796296440.8734722, "kind": "thaw", "pids": [20025]}
+{"t": 1796296440.9236667, "kind": "do", "script": "R 135 500 0.6; wait 400", "run": 0.0}
+{"t": 1796296441.8534238, "kind": "freeze", "pids": [20025]}
+{"t": 1796296449.9885516, "kind": "thaw", "pids": [20025]}
+{"t": 1796296450.0387592, "kind": "do", "script": "LT:1200; RT:2500; wait 300", "run": 0.0}
+{"t": 1796296454.0683398, "kind": "freeze", "pids": [20025]}
+{"t": 1796296462.1173446, "kind": "thaw", "pids": [20025]}
+{"t": 1796296462.1675084, "kind": "do", "script": "LT:2500; RT:400; R 90 600 0.6; wait 400", "run": 0.0}
+{"t": 1796296466.0979366, "kind": "freeze", "pids": [20025]}
+{"t": 1796296478.6320832, "kind": "thaw", "pids": [20025]}
+{"t": 1796296478.6822875, "kind": "do", "script": "R 180 1500 0.8; wait 400", "run": 0.0}
+{"t": 1796296480.6133525, "kind": "freeze", "pids": [20025]}
+{"t": 1796296486.9571936, "kind": "thaw", "pids": [20025]}
+{"t": 1796296487.0073621, "kind": "do", "script": "Y:2400; wait 3000", "run": 0.0}
+{"t": 1796296492.4370081, "kind": "freeze", "pids": [20025]}
+{"t": 1796296500.8655279, "kind": "say", "text": "Reconstructed John Phillips' death. He was sitting on the sofa holding something, probably his phone. He was calling for help, or calling about Daniel, when he was shot. Seeing it as a wireframe, rewound frame by frame, is clinical in a way that unsettles me. Connor doesn't flinch. I notice that I want to.", "tag": "clue"}
+{"t": 1796296500.9662716, "kind": "thaw", "pids": [20025]}
+{"t": 1796296501.0166686, "kind": "do", "script": "B; wait 1500", "run": 0.5}
+{"t": 1796296503.1370673, "kind": "freeze", "pids": [20025]}
+{"t": 1796296509.7644296, "kind": "thaw", "pids": [20025]}
+{"t": 1796296509.8145826, "kind": "do", "script": "wait 1500; hold RT; wait 1300", "run": 0.0}
+{"t": 1796296512.6455822, "kind": "freeze", "pids": [20025]}
+{"t": 1796296519.2036588, "kind": "thaw", "pids": [20025]}
+{"t": 1796296519.25388, "kind": "do", "script": "hold RT; wait 2500", "run": 0.0}
+{"t": 1796296521.7871158, "kind": "freeze", "pids": [20025]}
+{"t": 1796296528.6353533, "kind": "thaw", "pids": [20025]}
+{"t": 1796296528.6855443, "kind": "do", "script": "release RT; wait 800", "run": 0.3}
+{"t": 1796296529.8158927, "kind": "freeze", "pids": [20025]}
+{"t": 1796296541.497257, "kind": "thaw", "pids": [20025]}
+{"t": 1796296541.5476344, "kind": "do", "script": "L 190 700 0.6", "run": 0.6}
+{"t": 1796296542.877501, "kind": "freeze", "pids": [20025]}
+{"t": 1796296550.5087266, "kind": "thaw", "pids": [20025]}
+{"t": 1796296550.5589347, "kind": "do", "script": "L 0 1800 1.0", "run": 0.6}
+{"t": 1796296552.9918947, "kind": "freeze", "pids": [20025]}
+{"t": 1796296560.891191, "kind": "thaw", "pids": [20025]}
+{"t": 1796296560.9413595, "kind": "do", "script": "RB; wait 1000", "run": 0.3}
+{"t": 1796296562.3628626, "kind": "freeze", "pids": [20025]}
+{"t": 1796296570.6942518, "kind": "thaw", "pids": [20025]}
+{"t": 1796296570.7444103, "kind": "do", "script": "L 200 1800 1.0", "run": 0.5}
+{"t": 1796296573.073678, "kind": "freeze", "pids": [20025]}
+{"t": 1796296581.3004603, "kind": "thaw", "pids": [20025]}
+{"t": 1796296581.3506558, "kind": "do", "script": "L 5 2200 1.0", "run": 0.5}
+{"t": 1796296584.083269, "kind": "freeze", "pids": [20025]}
+{"t": 1796296591.2670093, "kind": "thaw", "pids": [20025]}
+{"t": 1796296591.3172085, "kind": "do", "script": "L 170 1500 1.0", "run": 0.5}
+{"t": 1796296593.3518796, "kind": "freeze", "pids": [20025]}
+{"t": 1796296600.9920723, "kind": "thaw", "pids": [20025]}
+{"t": 1796296601.0424576, "kind": "do", "script": "L 65 1600 1.0", "run": 0.5}
+{"t": 1796296603.169741, "kind": "freeze", "pids": [20025]}
+{"t": 1796296609.43597, "kind": "thaw", "pids": [20025]}
+{"t": 1796296609.4861894, "kind": "do", "script": "L 60 900 0.8", "run": 0.5}
+{"t": 1796296610.9171474, "kind": "freeze", "pids": [20025]}
+{"t": 1796296618.9707456, "kind": "thaw", "pids": [20025]}
+{"t": 1796296619.0210826, "kind": "do", "script": "L 200 500 0.6; wait 300; hold RT; wait 1200", "run": 0.0}
+{"t": 1796296621.0514655, "kind": "freeze", "pids": [20025]}
+{"t": 1796296628.5532248, "kind": "thaw", "pids": [20025]}
+{"t": 1796296628.603408, "kind": "do", "script": "release RT; L 330 500 0.6; wait 400", "run": 0.2}
+{"t": 1796296629.7318301, "kind": "freeze", "pids": [20025]}
+{"t": 1796296637.5630205, "kind": "thaw", "pids": [20025]}
+{"t": 1796296637.6132057, "kind": "do", "script": "L 270 250 0.4; wait 500", "run": 0.2}
+{"t": 1796296638.5949116, "kind": "freeze", "pids": [20025]}
+{"t": 1796296645.8130107, "kind": "thaw", "pids": [20025]}
+{"t": 1796296645.8631768, "kind": "do", "script": "L 10 2500 1.0", "run": 0.5}
+{"t": 1796296648.8947098, "kind": "freeze", "pids": [20025]}
+{"t": 1796296656.075165, "kind": "thaw", "pids": [20025]}
+{"t": 1796296656.125443, "kind": "do", "script": "L 110 1500 0.9; wait 300", "run": 0.5}
+{"t": 1796296658.460521, "kind": "freeze", "pids": [20025]}
+{"t": 1796296665.4494233, "kind": "thaw", "pids": [20025]}
+{"t": 1796296665.499564, "kind": "do", "script": "R down 400; wait 3000", "run": 0.3}
+{"t": 1796296669.23031, "kind": "freeze", "pids": [20025]}
+{"t": 1796296676.1977751, "kind": "thaw", "pids": [20025]}
+{"t": 1796296676.247952, "kind": "do", "script": "wait 5000", "run": 0.0}
+{"t": 1796296681.2789714, "kind": "freeze", "pids": [20025]}
+{"t": 1796296689.1507208, "kind": "say", "text": "A child-size shoe by the terrace door: colourful, with human blood traces. Emma lost it while she was being dragged out. 'Hostage could be wounded.' This is the clue that turns her from an objective into a nine-year-old. I'm going straight to the terrace now. Every second counts, and I've used enough of them.", "tag": "clue"}
+{"t": 1796296689.2473216, "kind": "thaw", "pids": [20025]}
+{"t": 1796296689.2974644, "kind": "do", "script": "L 160 1800 1.0; wait 300", "run": 0.5}
+{"t": 1796296691.9283197, "kind": "freeze", "pids": [20025]}
+{"t": 1796296699.0968676, "kind": "thaw", "pids": [20025]}
+{"t": 1796296699.147005, "kind": "do", "script": "L 15 1500 1.0; wait 300", "run": 0.5}
+{"t": 1796296701.4776003, "kind": "freeze", "pids": [20025]}
+{"t": 1796296708.4104538, "kind": "thaw", "pids": [20025]}
+{"t": 1796296708.4606662, "kind": "do", "script": "R left 400; wait 4000", "run": 0.0}
+{"t": 1796296712.8902895, "kind": "freeze", "pids": [20025]}
+{"t": 1796296721.2876537, "kind": "say", "text": "First look at them through the door. Daniel is in his white household-android clothes, one arm around Emma, gun out, standing near the edge of the roof. She's hanging off his arm like a doll. I have 59%. That number feels obscene now that I can see her.", "tag": "reaction"}
+{"t": 1796296721.3756936, "kind": "thaw", "pids": [20025]}
+{"t": 1796296721.425854, "kind": "do", "script": "wait 3000", "run": 0.0}
+{"t": 1796296724.4569714, "kind": "freeze", "pids": [20025]}
+{"t": 1796296731.1025953, "kind": "thaw", "pids": [20025]}
+{"t": 1796296731.152802, "kind": "do", "script": "hold RT; wait 1800", "run": 0.0}
+{"t": 1796296732.9840956, "kind": "freeze", "pids": [20025]}
+{"t": 1796296740.0985966, "kind": "thaw", "pids": [20025]}
+{"t": 1796296740.1487572, "kind": "do", "script": "release RT; wait 300; L 60 2000 0.9; wait 300", "run": 0.5}
+{"t": 1796296743.2824507, "kind": "freeze", "pids": [20025]}
+{"t": 1796296750.6000533, "kind": "thaw", "pids": [20025]}
+{"t": 1796296750.650245, "kind": "do", "script": "L 20 1500 0.9; wait 300", "run": 0.5}
+{"t": 1796296752.983104, "kind": "freeze", "pids": [20025]}
+{"t": 1796296760.9415605, "kind": "thaw", "pids": [20025]}
+{"t": 1796296760.9918156, "kind": "do", "script": "RB; wait 800; hold RT; wait 1300", "run": 0.0}
+{"t": 1796296763.212402, "kind": "freeze", "pids": [20025]}
+{"t": 1796296773.2561085, "kind": "thaw", "pids": [20025]}
+{"t": 1796296773.3062818, "kind": "do", "script": "release RT; wait 300", "run": 0.2}
+{"t": 1796296773.837961, "kind": "freeze", "pids": [20025]}
+{"t": 1796296782.901299, "kind": "thaw", "pids": [20025]}
+{"t": 1796296782.9515367, "kind": "do", "script": "L 75 1500 0.9; wait 300", "run": 0.5}
+{"t": 1796296785.2810814, "kind": "freeze", "pids": [20025]}
+{"t": 1796296798.9349484, "kind": "thaw", "pids": [20025]}
+{"t": 1796296798.9851248, "kind": "do", "script": "L 290 1500 0.9; wait 300", "run": 0.5}
+{"t": 1796296801.3148696, "kind": "freeze", "pids": [20025]}
+{"t": 1796296813.749542, "kind": "thaw", "pids": [20025]}
+{"t": 1796296813.79968, "kind": "do", "script": "RB; wait 900", "run": 0.2}
+{"t": 1796296815.0182986, "kind": "freeze", "pids": [20025]}
+{"t": 1796296822.3740017, "kind": "thaw", "pids": [20025]}
+{"t": 1796296822.424175, "kind": "do", "script": "L 165 1800 0.9; wait 300", "run": 0.5}
+{"t": 1796296825.0529485, "kind": "freeze", "pids": [20025]}
+{"t": 1796296835.4045641, "kind": "thaw", "pids": [20025]}
+{"t": 1796296835.4547231, "kind": "do", "script": "L 180 2500 1.0; wait 300", "run": 0.3}
+{"t": 1796296838.5859618, "kind": "freeze", "pids": [20025]}
+{"t": 1796296852.3835843, "kind": "thaw", "pids": [20025]}
+{"t": 1796296852.433806, "kind": "do", "script": "hold RT; wait 2500", "run": 0.0}
+{"t": 1796296854.9622014, "kind": "freeze", "pids": [20025]}
+{"t": 1796296870.8697827, "kind": "thaw", "pids": [20025]}
+{"t": 1796296870.919993, "kind": "do", "script": "release RT; wait 200; L 0 2500 1.0; wait 300", "run": 0.3}
+{"t": 1796296874.2502544, "kind": "freeze", "pids": [20025]}
+{"t": 1796296886.4372423, "kind": "thaw", "pids": [20025]}
+{"t": 1796296886.487449, "kind": "do", "script": "L 180 2500 1.0; wait 200", "run": 0.3}
+{"t": 1796296889.517408, "kind": "freeze", "pids": [20025]}
+{"t": 1796296897.9916987, "kind": "thaw", "pids": [20025]}
+{"t": 1796296898.0419405, "kind": "do", "script": "L 115 2000 1.0; wait 300", "run": 0.3}
+{"t": 1796296900.6713188, "kind": "freeze", "pids": [20025]}
+{"t": 1796296913.2934504, "kind": "thaw", "pids": [20025]}
+{"t": 1796296913.3436227, "kind": "do", "script": "L 160 2500 1.0; wait 300", "run": 0.3}
+{"t": 1796296916.472105, "kind": "freeze", "pids": [20025]}
+{"t": 1796296970.702066, "kind": "say", "text": "Choice by omission: a walkthrough note says there's an officer's gun under the dining table. I'm leaving it there. Connor goes out to a terrified android holding a child, and I don't want him walking out with a weapon he might be tempted to use, or have to lie about. If I'm going to ask Daniel to trust me, I'd like that trust to be at least a little honest.", "tag": "choice"}
+{"t": 1796296970.7913885, "kind": "thaw", "pids": [20025]}
+{"t": 1796296970.8421898, "kind": "do", "script": "L 0 3000 1.0; wait 300", "run": 0.3}
+{"t": 1796296974.4705913, "kind": "freeze", "pids": [20025]}
+{"t": 1796296980.8664181, "kind": "thaw", "pids": [20025]}
+{"t": 1796296980.9165916, "kind": "do", "script": "L 270 1200 1.0; L 0 2000 1.0; wait 300", "run": 0.3}
+{"t": 1796296984.7467465, "kind": "freeze", "pids": [20025]}
+{"t": 1796296991.2592535, "kind": "thaw", "pids": [20025]}
+{"t": 1796296991.309422, "kind": "do", "script": "L 320 1500 1.0; L 10 1500 1.0; wait 300", "run": 0.3}
+{"t": 1796296994.9408383, "kind": "freeze", "pids": [20025]}
+{"t": 1796297001.8998368, "kind": "thaw", "pids": [20025]}
+{"t": 1796297001.9500957, "kind": "do", "script": "L 30 2000 1.0; wait 300", "run": 0.3}
+{"t": 1796297004.5798833, "kind": "freeze", "pids": [20025]}
+{"t": 1796297011.2054868, "kind": "thaw", "pids": [20025]}
+{"t": 1796297011.2557175, "kind": "do", "script": "L 165 1800 1.0; wait 300", "run": 0.3}
+{"t": 1796297013.6855114, "kind": "freeze", "pids": [20025]}
+{"t": 1796297019.7903566, "kind": "thaw", "pids": [20025]}
+{"t": 1796297019.8405266, "kind": "do", "script": "L 60 1200 0.8; wait 300", "run": 0.3}
+{"t": 1796297021.6702552, "kind": "freeze", "pids": [20025]}
+{"t": 1796297028.0058806, "kind": "thaw", "pids": [20025]}
+{"t": 1796297028.0560887, "kind": "do", "script": "L 80 1000 0.8; wait 300", "run": 0.3}
+{"t": 1796297029.6867702, "kind": "freeze", "pids": [20025]}
+{"t": 1796297036.1938393, "kind": "thaw", "pids": [20025]}
+{"t": 1796297036.244001, "kind": "do", "script": "L 330 700 0.8; L 20 900 0.8; L 100 900 0.8; wait 300", "run": 0.3}
+{"t": 1796297039.3743339, "kind": "freeze", "pids": [20025]}
+{"t": 1796297047.951998, "kind": "thaw", "pids": [20025]}
+{"t": 1796297048.002191, "kind": "do", "script": "hold RT; wait 1000", "run": 0.0}
+{"t": 1796297049.0320344, "kind": "freeze", "pids": [20025]}
+{"t": 1796297059.5417585, "kind": "say", "text": "I'm abandoning the search for the father's tablet. The probability has fallen from 59 to 56 while I fumbled around furniture. Thoroughness is my instinct, but the game is explicit that every second counts, and the cost of my thoroughness is being paid by a child on a ledge. Going out with what I have.", "tag": "choice"}
+{"t": 1796297059.6327474, "kind": "thaw", "pids": [20025]}
+{"t": 1796297059.6829722, "kind": "do", "script": "release RT; wait 200; L 340 2500 1.0; wait 300", "run": 0.3}
+{"t": 1796297063.01557, "kind": "freeze", "pids": [20025]}
+{"t": 1796297081.2414095, "kind": "thaw", "pids": [20025]}
+{"t": 1796297081.2915833, "kind": "do", "script": "L 250 1500 1.0; wait 200", "run": 0.3}
+{"t": 1796297083.3205729, "kind": "freeze", "pids": [20025]}
+{"t": 1796297092.819206, "kind": "thaw", "pids": [20025]}
+{"t": 1796297092.8694158, "kind": "do", "script": "L 245 2000 1.0; wait 200", "run": 0.3}
+{"t": 1796297095.3982637, "kind": "freeze", "pids": [20025]}
+{"t": 1796297101.6628268, "kind": "thaw", "pids": [20025]}
+{"t": 1796297101.713104, "kind": "do", "script": "L 200 600 0.7; hold RT; wait 1000", "run": 0.0}
+{"t": 1796297103.3425875, "kind": "freeze", "pids": [20025]}
+{"t": 1796297114.1235735, "kind": "thaw", "pids": [20025]}
+{"t": 1796297114.1752465, "kind": "do", "script": "release RT; wait 200; RB; wait 600", "run": 0.3}
+{"t": 1796297115.3957374, "kind": "freeze", "pids": [20025]}
+{"t": 1796297124.830633, "kind": "thaw", "pids": [20025]}
+{"t": 1796297124.88081, "kind": "do", "script": "L 0 1800 1.0; wait 200", "run": 0.3}
+{"t": 1796297127.2112217, "kind": "freeze", "pids": [20025]}
+{"t": 1796297134.2234638, "kind": "thaw", "pids": [20025]}
+{"t": 1796297134.2736316, "kind": "do", "script": "RB; wait 700", "run": 0.2}
+{"t": 1796297135.2958746, "kind": "freeze", "pids": [20025]}
+{"t": 1796297142.977534, "kind": "thaw", "pids": [20025]}
+{"t": 1796297143.0277584, "kind": "do", "script": "L 172 2800 1.0; wait 200", "run": 0.3}
+{"t": 1796297146.3596377, "kind": "freeze", "pids": [20025]}
+{"t": 1796297154.465666, "kind": "thaw", "pids": [20025]}
+{"t": 1796297154.5158331, "kind": "do", "script": "L 5 2500 1.0; wait 200", "run": 0.3}
+{"t": 1796297157.547733, "kind": "freeze", "pids": [20025]}
+{"t": 1796297165.4072945, "kind": "thaw", "pids": [20025]}
+{"t": 1796297165.457466, "kind": "do", "script": "L 10 2500 1.0; wait 300", "run": 0.3}
+{"t": 1796297168.5871077, "kind": "freeze", "pids": [20025]}
+{"t": 1796297179.539976, "kind": "thaw", "pids": [20025]}
+{"t": 1796297179.5901577, "kind": "do", "script": "LB:800; wait 3000", "run": 0.0}
+{"t": 1796297183.4216278, "kind": "freeze", "pids": [20025]}
+{"t": 1796297192.9862337, "kind": "thaw", "pids": [20025]}
+{"t": 1796297193.036413, "kind": "do", "script": "hold LB; wait 2000", "run": 0.0}
+{"t": 1796297195.0659118, "kind": "freeze", "pids": [20025]}
+{"t": 1796297203.8115978, "kind": "thaw", "pids": [20025]}
+{"t": 1796297203.861819, "kind": "do", "script": "release LB; wait 800; L 180 1800 1.0; wait 300", "run": 0.3}
+{"t": 1796297207.091015, "kind": "freeze", "pids": [20025]}
+{"t": 1796297216.182384, "kind": "thaw", "pids": [20025]}
+{"t": 1796297216.232534, "kind": "do", "script": "L 72 2200 1.0; wait 300", "run": 0.3}
+{"t": 1796297219.0643723, "kind": "freeze", "pids": [20025]}
+{"t": 1796297226.7609131, "kind": "thaw", "pids": [20025]}
+{"t": 1796297226.811133, "kind": "do", "script": "L 50 1500 1.0; wait 300", "run": 0.3}
+{"t": 1796297228.9418335, "kind": "freeze", "pids": [20025]}
+{"t": 1796297237.249096, "kind": "thaw", "pids": [20025]}
+{"t": 1796297237.2993062, "kind": "do", "script": "R down 400; wait 3500", "run": 0.0}
+{"t": 1796297241.2298837, "kind": "freeze", "pids": [20025]}
+{"t": 1796297248.2972286, "kind": "thaw", "pids": [20025]}
+{"t": 1796297248.3476412, "kind": "do", "script": "wait 4000", "run": 0.0}
+{"t": 1796297252.3770342, "kind": "freeze", "pids": [20025]}
+{"t": 1796297261.0812988, "kind": "say", "text": "Connor tasted the blue blood on the floor, and yes, that's as strange to watch as everyone says. 'Fresh blue blood, model PL600, android wounded.' So Daniel is hurt as well. A SWAT officer next to me says 'I got a clean shot, man.' Everyone in this apartment is bleeding something, and the only one who wants to talk is the machine they sent.", "tag": "clue"}
+{"t": 1796297261.1706605, "kind": "thaw", "pids": [20025]}
+{"t": 1796297261.2208366, "kind": "do", "script": "wait 2500", "run": 0.0}
+{"t": 1796297263.7552826, "kind": "freeze", "pids": [20025]}
+{"t": 1796297270.5922418, "kind": "thaw", "pids": [20025]}
+{"t": 1796297270.6424112, "kind": "do", "script": "wait 2500", "run": 0.0}
+{"t": 1796297273.1732826, "kind": "freeze", "pids": [20025]}
+{"t": 1796297280.404949, "kind": "thaw", "pids": [20025]}
+{"t": 1796297280.4553592, "kind": "do", "script": "wait 2000", "run": 0.3}
+{"t": 1796297282.7845235, "kind": "freeze", "pids": [20025]}
+{"t": 1796297290.858847, "kind": "thaw", "pids": [20025]}
+{"t": 1796297290.9089997, "kind": "do", "script": "RB; wait 800", "run": 0.2}
+{"t": 1796297292.0287306, "kind": "freeze", "pids": [20025]}
+{"t": 1796297298.909273, "kind": "thaw", "pids": [20025]}
+{"t": 1796297298.9594207, "kind": "do", "script": "L 290 1500 1.0; wait 300", "run": 0.3}
+{"t": 1796297301.0894904, "kind": "freeze", "pids": [20025]}
+{"t": 1796297308.5567298, "kind": "thaw", "pids": [20025]}
+{"t": 1796297308.6068883, "kind": "do", "script": "L 345 1800 1.0; wait 300", "run": 0.3}
+{"t": 1796297311.037159, "kind": "freeze", "pids": [20025]}
+{"t": 1796297322.394656, "kind": "thaw", "pids": [20025]}
+{"t": 1796297322.4448252, "kind": "do", "script": "L 285 1200 1.0; L 0 1200 1.0; wait 300", "run": 0.3}
+{"t": 1796297325.4767694, "kind": "freeze", "pids": [20025]}
+{"t": 1796297335.9120333, "kind": "thaw", "pids": [20025]}
+{"t": 1796297335.9621794, "kind": "do", "script": "RB; wait 700", "run": 0.2}
+{"t": 1796297336.9831436, "kind": "freeze", "pids": [20025]}
+{"t": 1796297351.8317673, "kind": "thaw", "pids": [20025]}
+{"t": 1796297351.8819427, "kind": "do", "script": "L 180 3000 1.0; wait 300", "run": 0.3}
+{"t": 1796297355.5139065, "kind": "freeze", "pids": [20025]}
+{"t": 1796297364.323078, "kind": "thaw", "pids": [20025]}
+{"t": 1796297364.3732398, "kind": "do", "script": "L 300 1200 1.0; L 0 2500 1.0; wait 300", "run": 0.3}
+{"t": 1796297368.706119, "kind": "freeze", "pids": [20025]}
+{"t": 1796297375.9580572, "kind": "thaw", "pids": [20025]}
+{"t": 1796297376.008235, "kind": "do", "script": "L 0 3000 1.0; wait 300", "run": 0.3}
+{"t": 1796297379.6395175, "kind": "freeze", "pids": [20025]}
+{"t": 1796297388.6586668, "kind": "thaw", "pids": [20025]}
+{"t": 1796297388.7088318, "kind": "do", "script": "L 20 2500 1.0; wait 300; hold RT; wait 1000", "run": 0.0}
+{"t": 1796297392.5397136, "kind": "freeze", "pids": [20025]}
+{"t": 1796297405.752197, "kind": "thaw", "pids": [20025]}
+{"t": 1796297405.8023593, "kind": "do", "script": "release RT; wait 500", "run": 0.2}
+{"t": 1796297406.533514, "kind": "freeze", "pids": [20025]}
+{"t": 1796297425.5686889, "kind": "thaw", "pids": [20025]}
+{"t": 1796297425.6189425, "kind": "do", "script": "RB; wait 800", "run": 0.2}
+{"t": 1796297426.7415903, "kind": "freeze", "pids": [20025]}
+{"t": 1796297444.575414, "kind": "thaw", "pids": [20025]}
+{"t": 1796297444.6266737, "kind": "do", "script": "L 330 1500 1.0; L 10 3000 1.0; wait 300", "run": 0.3}
+{"t": 1796297449.7587247, "kind": "freeze", "pids": [20025]}
+{"t": 1796297459.5170965, "kind": "thaw", "pids": [20025]}
+{"t": 1796297459.5672414, "kind": "do", "script": "L 30 1500 1.0; wait 300", "run": 0.3}
+{"t": 1796297461.6986327, "kind": "freeze", "pids": [20025]}
+{"t": 1796297467.3594496, "kind": "thaw", "pids": [20025]}
+{"t": 1796297467.4096246, "kind": "do", "script": "RB; wait 600; hold RT; wait 900", "run": 0.0}
+{"t": 1796297469.0294034, "kind": "freeze", "pids": [20025]}
+{"t": 1796297532.5003314, "kind": "thaw", "pids": [20025]}
+{"t": 1796297532.5504978, "kind": "do", "script": "release RT; wait 300", "run": 0.2}
+{"t": 1796297533.081934, "kind": "freeze", "pids": [20025]}
+{"t": 1796297540.4045374, "kind": "thaw", "pids": [20025]}
+{"t": 1796297540.4547007, "kind": "do", "script": "L 40 3000 1.0; wait 300", "run": 0.3}
+{"t": 1796297544.0864964, "kind": "freeze", "pids": [20025]}
+{"t": 1796297556.4264243, "kind": "thaw", "pids": [20025]}
+{"t": 1796297556.4766061, "kind": "do", "script": "L 320 1200 1.0; L 0 2500 1.0; wait 300", "run": 0.3}
+{"t": 1796297560.8076887, "kind": "freeze", "pids": [20025]}
+{"t": 1796297568.2635834, "kind": "thaw", "pids": [20025]}
+{"t": 1796297568.3137383, "kind": "do", "script": "L 95 3000 1.0; wait 300", "run": 0.3}
+{"t": 1796297571.945852, "kind": "freeze", "pids": [20025]}
+{"t": 1796297578.1993678, "kind": "thaw", "pids": [20025]}
+{"t": 1796297578.2495298, "kind": "do", "script": "L 180 800 1.0; L 90 2500 1.0; wait 300", "run": 0.3}
+{"t": 1796297582.1823153, "kind": "freeze", "pids": [20025]}
+{"t": 1796297592.863352, "kind": "thaw", "pids": [20025]}
+{"t": 1796297592.9135242, "kind": "do", "script": "L 250 2500 1.0; wait 300", "run": 0.3}
+{"t": 1796297596.0460365, "kind": "freeze", "pids": [20025]}
+{"t": 1796297603.04881, "kind": "thaw", "pids": [20025]}
+{"t": 1796297603.0990756, "kind": "do", "script": "L 5 3000 1.0; wait 300", "run": 0.3}
+{"t": 1796297606.7319393, "kind": "freeze", "pids": [20025]}
+{"t": 1796297615.8336546, "kind": "thaw", "pids": [20025]}
+{"t": 1796297615.883832, "kind": "do", "script": "L 110 1200 1.0; L 60 2000 1.0; wait 300", "run": 0.3}
+{"t": 1796297619.7161746, "kind": "freeze", "pids": [20025]}
+{"t": 1796297633.3933394, "kind": "thaw", "pids": [20025]}
+{"t": 1796297633.4434893, "kind": "do", "script": "L 270 2500 1.0; wait 300", "run": 0.3}
+{"t": 1796297636.5790489, "kind": "freeze", "pids": [20025]}
+{"t": 1796297645.2726014, "kind": "thaw", "pids": [20025]}
+{"t": 1796297645.322853, "kind": "do", "script": "L 270 1500 1.0; L 0 2500 1.0; wait 300", "run": 0.3}
+{"t": 1796297649.954929, "kind": "freeze", "pids": [20025]}
+{"t": 1796297661.2909713, "kind": "thaw", "pids": [20025]}
+{"t": 1796297661.3412192, "kind": "do", "script": "L 260 2200 1.0; wait 300", "run": 0.3}
+{"t": 1796297664.1748726, "kind": "freeze", "pids": [20025]}
+{"t": 1796297688.6498408, "kind": "thaw", "pids": [20025]}
+{"t": 1796297688.7007413, "kind": "do", "script": "L 80 2200 1.0; wait 300", "run": 0.3}
+{"t": 1796297691.5321643, "kind": "freeze", "pids": [20025]}
+{"t": 1796297700.9820032, "kind": "thaw", "pids": [20025]}
+{"t": 1796297701.0321743, "kind": "do", "script": "L 95 1800 1.0; L 20 2500 1.0; wait 300", "run": 0.3}
+{"t": 1796297705.962359, "kind": "freeze", "pids": [20025]}
+{"t": 1796297714.8061984, "kind": "thaw", "pids": [20025]}
+{"t": 1796297714.856346, "kind": "do", "script": "L 95 2500 1.0; wait 300", "run": 0.3}
+{"t": 1796297717.9849923, "kind": "freeze", "pids": [20025]}
+{"t": 1796297727.3771102, "kind": "thaw", "pids": [20025]}
+{"t": 1796297727.4295313, "kind": "do", "script": "L 22 1800 1.0; wait 300", "run": 0.3}
+{"t": 1796297729.862133, "kind": "freeze", "pids": [20025]}
+{"t": 1796297738.781388, "kind": "thaw", "pids": [20025]}
+{"t": 1796297738.8316083, "kind": "do", "script": "L 125 1800 1.0; wait 300", "run": 0.3}
+{"t": 1796297741.2641199, "kind": "freeze", "pids": [20025]}
+{"t": 1796297748.8732934, "kind": "thaw", "pids": [20025]}
+{"t": 1796297748.923495, "kind": "do", "script": "L 90 1800 1.0; wait 300", "run": 0.3}
+{"t": 1796297751.3521855, "kind": "freeze", "pids": [20025]}
+{"t": 1796297763.7122478, "kind": "thaw", "pids": [20025]}
+{"t": 1796297763.7624488, "kind": "do", "script": "RB; wait 800", "run": 0.2}
+{"t": 1796297764.883229, "kind": "freeze", "pids": [20025]}
+{"t": 1796297772.654508, "kind": "thaw", "pids": [20025]}
+{"t": 1796297772.7047088, "kind": "do", "script": "wait 6000", "run": 0.0}
+{"t": 1796297778.736612, "kind": "freeze", "pids": [20025]}
+{"t": 1796297788.4718664, "kind": "say", "text": "Honest admission: I spent several real minutes lost in this apartment. Camera cuts kept reversing my sense of direction, and I walked circles between the entrance, Emma's room and the piano while the odds ticked down from 59 to 56. The door was the one I'd found first; I just had to come at it straight on. A SWAT officer sneers 'You gonna talk to it or what?' Yes. I am. GO OUTSIDE.", "tag": "reaction"}
+{"t": 1796297788.5606394, "kind": "thaw", "pids": [20025]}
+{"t": 1796297788.6108067, "kind": "do", "script": "R up 500; wait 5000", "run": 0.0}
+{"t": 1796297794.1443217, "kind": "freeze", "pids": [20025]}
+{"t": 1796297803.0477278, "kind": "thaw", "pids": [20025]}
+{"t": 1796297803.0978882, "kind": "do", "script": "wait 3500", "run": 0.0}
+{"t": 1796297806.6346772, "kind": "freeze", "pids": [20025]}
+{"t": 1796297813.6617079, "kind": "thaw", "pids": [20025]}
+{"t": 1796297813.7145326, "kind": "do", "script": "wait 3000", "run": 0.0}
+{"t": 1796297816.7498002, "kind": "freeze", "pids": [20025]}
+{"t": 1796297823.3433, "kind": "thaw", "pids": [20025]}
+{"t": 1796297823.3934836, "kind": "do", "script": "wait 3000", "run": 0.0}
+{"t": 1796297826.422341, "kind": "freeze", "pids": [20025]}
+{"t": 1796297833.2665586, "kind": "thaw", "pids": [20025]}
+{"t": 1796297833.3167186, "kind": "do", "script": "wait 2500", "run": 0.0}
+{"t": 1796297835.845318, "kind": "freeze", "pids": [20025]}
+{"t": 1796297841.8985434, "kind": "thaw", "pids": [20025]}
+{"t": 1796297841.9486783, "kind": "do", "script": "wait 3000", "run": 0.0}
+{"t": 1796297844.982548, "kind": "freeze", "pids": [20025]}
+{"t": 1796297851.198051, "kind": "thaw", "pids": [20025]}
+{"t": 1796297851.2482078, "kind": "do", "script": "wait 2500", "run": 0.0}
+{"t": 1796297853.7773895, "kind": "freeze", "pids": [20025]}
+{"t": 1796297862.3450623, "kind": "say", "text": "First words on the terrace. The only option is NAME, there because Allen told me who he was and I saw the video. I'd rather open with 'Daniel' than with 'the deviant'. Saying someone's name is the smallest possible act of seeing them.", "tag": "choice"}
+{"t": 1796297862.4345615, "kind": "thaw", "pids": [20025]}
+{"t": 1796297862.4848063, "kind": "do", "script": "A; wait 5000", "run": 0.0}
+{"t": 1796297867.6060207, "kind": "freeze", "pids": [20025]}
+{"t": 1796297876.9328976, "kind": "thaw", "pids": [20025]}
+{"t": 1796297876.984736, "kind": "do", "script": "A:250; wait 3000", "run": 0.0}
+{"t": 1796297880.2642522, "kind": "freeze", "pids": [20025]}
+{"t": 1796297889.211334, "kind": "thaw", "pids": [20025]}
+{"t": 1796297889.2618287, "kind": "do", "script": "wait 3000", "run": 0.0}
+{"t": 1796297892.2934818, "kind": "freeze", "pids": [20025]}
+{"t": 1796297899.2253575, "kind": "thaw", "pids": [20025]}
+{"t": 1796297899.2755625, "kind": "do", "script": "wait 2500", "run": 0.0}
+{"t": 1796297901.8039908, "kind": "freeze", "pids": [20025]}
+{"t": 1796297909.322834, "kind": "thaw", "pids": [20025]}
+{"t": 1796297909.3729963, "kind": "do", "script": "wait 2500", "run": 0.0}
+{"t": 1796297911.9050076, "kind": "freeze", "pids": [20025]}
+{"t": 1796297919.041039, "kind": "thaw", "pids": [20025]}
+{"t": 1796297919.0911956, "kind": "do", "script": "wait 2500", "run": 0.0}
+{"t": 1796297921.6221938, "kind": "freeze", "pids": [20025]}
+{"t": 1796297937.3924315, "kind": "thaw", "pids": [20025]}
+{"t": 1796297937.4426432, "kind": "do", "script": "L 170 2000 0.8; wait 300", "run": 0.3}
+{"t": 1796297940.0754952, "kind": "freeze", "pids": [20025]}
+{"t": 1796297947.336777, "kind": "thaw", "pids": [20025]}
+{"t": 1796297947.3869908, "kind": "do", "script": "L 185 2500 0.8; wait 300", "run": 0.3}
+{"t": 1796297950.5201936, "kind": "freeze", "pids": [20025]}
+{"t": 1796297958.4006674, "kind": "thaw", "pids": [20025]}
+{"t": 1796297958.4511802, "kind": "do", "script": "L 150 3500 1.0; wait 300", "run": 0.3}
+{"t": 1796297962.5819302, "kind": "freeze", "pids": [20025]}
+{"t": 1796297974.0362098, "kind": "say", "text": "First real negotiation choice: CALM, RELEASE HOSTAGE, REASSURE DANIEL, EMPATHIZE. Asking for the hostage first is asking for the one thing he's holding onto, before I've given him any reason to let go. 'Calm down' rarely calms anyone. I'm picking EMPATHIZE: start where he is, which is hurt and terrified, not where I want him to be.", "tag": "choice"}
+{"t": 1796297974.128493, "kind": "thaw", "pids": [20025]}
+{"t": 1796297974.1786277, "kind": "do", "script": "A:250; wait 3500", "run": 0.0}
+{"t": 1796297977.9589937, "kind": "freeze", "pids": [20025]}
+{"t": 1796297986.574452, "kind": "thaw", "pids": [20025]}
+{"t": 1796297986.624733, "kind": "do", "script": "L 155 3000 1.0; wait 300", "run": 0.3}
+{"t": 1796297990.259738, "kind": "freeze", "pids": [20025]}
+{"t": 1796297998.7532308, "kind": "thaw", "pids": [20025]}
+{"t": 1796297998.8034096, "kind": "do", "script": "L 150 3000 1.0; wait 300", "run": 0.3}
+{"t": 1796298002.435269, "kind": "freeze", "pids": [20025]}
+{"t": 1796298011.6634548, "kind": "thaw", "pids": [20025]}
+{"t": 1796298011.7137682, "kind": "do", "script": "L 120 3000 1.0; wait 300", "run": 0.3}
+{"t": 1796298015.3527606, "kind": "freeze", "pids": [20025]}
+{"t": 1796298022.5494065, "kind": "thaw", "pids": [20025]}
+{"t": 1796298022.5996447, "kind": "do", "script": "hold RT; wait 1000", "run": 0.0}
+{"t": 1796298023.628684, "kind": "freeze", "pids": [20025]}
+{"t": 1796298084.9542043, "kind": "thaw", "pids": [20025]}
+{"t": 1796298085.0044386, "kind": "do", "script": "RB:150; wait 600", "run": 0.2}
+{"t": 1796298085.9863117, "kind": "freeze", "pids": [20025]}
+{"t": 1796298099.892143, "kind": "say", "text": "Dialogue wheel: [EMMA AND YOU] (unlocked by evidence), REALISTIC, BLAMING, DEFECTIVE. The unlocked one exists because I bothered to look around Emma's room. Calling him DEFECTIVE would be the 'machine' answer and BLAMING would just escalate. Daniel isn't malfunctioning in some abstract way: he was close to this little girl and believed he was being replaced. I'm asking about that, Emma and him.", "tag": "choice"}
+{"t": 1796298099.9854486, "kind": "thaw", "pids": [20025]}
+{"t": 1796298100.0356076, "kind": "do", "script": "Y:250; wait 300", "run": 6.0}
+{"t": 1796298106.616207, "kind": "freeze", "pids": [20025]}
+{"t": 1796298114.985438, "kind": "say", "text": "Odds 36% -> 39%, 'DEVIANT STABILIZING'. Daniel: 'She lied to me...' I'm glad I spent the time in Emma's room. The only real leverage I have is that I took his relationship with her seriously.", "tag": "reaction"}
+{"t": 1796298115.0732794, "kind": "thaw", "pids": [20025]}
+{"t": 1796298115.1234694, "kind": "do", "script": "L up 2500 0.6; wait 300", "run": 1.5}
+{"t": 1796298119.453574, "kind": "freeze", "pids": [20025]}
+{"t": 1796298129.598247, "kind": "say", "text": "46% now. 'I thought she loved me...' That isn't malfunction talk. Daniel is heartbroken, and whatever the game calls it, it lands that way.", "tag": "feeling"}
+{"t": 1796298129.6916025, "kind": "thaw", "pids": [20025]}
+{"t": 1796298129.741756, "kind": "do", "script": "L 30 2500 0.7; wait 300", "run": 1.0}
+{"t": 1796298133.5726476, "kind": "freeze", "pids": [20025]}
+{"t": 1796298140.7650275, "kind": "thaw", "pids": [20025]}
+{"t": 1796298140.8153043, "kind": "do", "script": "L 105 2500 0.7; wait 300", "run": 1.0}
+{"t": 1796298144.64763, "kind": "freeze", "pids": [20025]}
+{"t": 1796298155.325481, "kind": "thaw", "pids": [20025]}
+{"t": 1796298155.3756347, "kind": "do", "script": "L 100 4000 1.0; wait 300", "run": 0.8}
+{"t": 1796298160.5053048, "kind": "freeze", "pids": [20025]}
+{"t": 1796298169.26091, "kind": "say", "text": "New wheel: REALISTIC / BLAMING / SYMPATHETIC / DEFECTIVE. Daniel just said Emma is 'just like all the other humans'. I'm picking SYMPATHETIC. Being technically correct ('realistic') at someone who feels betrayed doesn't help them, and 'defective' is how humans already talk about him.", "tag": "choice"}
+{"t": 1796298169.352471, "kind": "thaw", "pids": [20025]}
+{"t": 1796298169.4026542, "kind": "do", "script": "B:250; wait 300", "run": 7.0}
+{"t": 1796298176.9855552, "kind": "freeze", "pids": [20025]}
+{"t": 1796298186.0592716, "kind": "say", "text": "Even the SYMPATHETIC line ends with Connor saying Daniel's emotions are 'just errors in your software'. That's Connor's programming, not my phrasing, and it's a bit chilling. Connor can only be kind within his job description.", "tag": "feeling"}
+{"t": 1796298186.1653292, "kind": "thaw", "pids": [20025]}
+{"t": 1796298186.2155726, "kind": "do", "script": "L 140 3000 1.0; wait 300", "run": 0.8}
+{"t": 1796298190.3469322, "kind": "freeze", "pids": [20025]}
+{"t": 1796298197.923011, "kind": "thaw", "pids": [20025]}
+{"t": 1796298197.9732034, "kind": "do", "script": "L 0 1500 1.0; L 90 2500 1.0; wait 300", "run": 0.5}
+{"t": 1796298202.8057733, "kind": "freeze", "pids": [20025]}
+{"t": 1796298210.1666744, "kind": "thaw", "pids": [20025]}
+{"t": 1796298210.216834, "kind": "do", "script": "L 150 2500 1.0; wait 300", "run": 0.6}
+{"t": 1796298213.6476812, "kind": "freeze", "pids": [20025]}
+{"t": 1796298221.1577003, "kind": "thaw", "pids": [20025]}
+{"t": 1796298221.2082179, "kind": "do", "script": "L 165 5000 1.0; wait 300", "run": 0.5}
+{"t": 1796298227.0392773, "kind": "freeze", "pids": [20025]}
+{"t": 1796298235.6654687, "kind": "thaw", "pids": [20025]}
+{"t": 1796298235.715622, "kind": "do", "script": "L 185 3000 1.0; wait 300", "run": 0.8}
+{"t": 1796298239.8462353, "kind": "freeze", "pids": [20025]}
+{"t": 1796298248.92735, "kind": "say", "text": "Reached the wounded officer. A dialogue wheel is up (REALISTIC / BLAMING / TALK TO HOSTAGE / DEFECTIVE), but there's an EXAMINE prompt on the cop and I want to check on him first. He's still alive and bleeding out on the tiles.", "tag": "choice"}
+{"t": 1796298249.0288358, "kind": "thaw", "pids": [20025]}
+{"t": 1796298249.0790088, "kind": "do", "script": "R down 400; wait 300", "run": 3.0}
+{"t": 1796298252.8084044, "kind": "freeze", "pids": [20025]}
+{"t": 1796298259.2699082, "kind": "thaw", "pids": [20025]}
+{"t": 1796298259.3201022, "kind": "do", "script": "", "run": 2.5}
+{"t": 1796298261.8503444, "kind": "freeze", "pids": [20025]}
+{"t": 1796298268.5657384, "kind": "thaw", "pids": [20025]}
+{"t": 1796298268.615899, "kind": "do", "script": "", "run": 3.0}
+{"t": 1796298271.6468065, "kind": "freeze", "pids": [20025]}
+{"t": 1796298279.9692943, "kind": "thaw", "pids": [20025]}
+{"t": 1796298280.0196695, "kind": "do", "script": "", "run": 3.0}
+{"t": 1796298283.049356, "kind": "freeze", "pids": [20025]}
+{"t": 1796298291.3794591, "kind": "say", "text": "Connor: the officer will die without a hospital. Daniel shrugs it off: humans die eventually, so why does this one matter. That's what being treated as disposable does to a mind. He now values humans the way they valued him.", "tag": "reaction"}
+{"t": 1796298291.4682965, "kind": "thaw", "pids": [20025]}
+{"t": 1796298291.5185165, "kind": "do", "script": "", "run": 3.0}
+{"t": 1796298294.5507402, "kind": "freeze", "pids": [20025]}
+{"t": 1796298301.4446084, "kind": "thaw", "pids": [20025]}
+{"t": 1796298301.4947772, "kind": "do", "script": "", "run": 3.0}
+{"t": 1796298304.5244794, "kind": "freeze", "pids": [20025]}
+{"t": 1796298312.1688013, "kind": "thaw", "pids": [20025]}
+{"t": 1796298312.219091, "kind": "do", "script": "", "run": 1.5}
+{"t": 1796298313.7503989, "kind": "freeze", "pids": [20025]}
+{"t": 1796298320.8016064, "kind": "thaw", "pids": [20025]}
+{"t": 1796298320.8517716, "kind": "do", "script": "", "run": 1.2}
+{"t": 1796298322.0818453, "kind": "freeze", "pids": [20025]}
+{"t": 1796298328.7440104, "kind": "thaw", "pids": [20025]}
+{"t": 1796298328.7941604, "kind": "do", "script": "", "run": 1.5}
+{"t": 1796298330.3261027, "kind": "freeze", "pids": [20025]}
+{"t": 1796298342.2722418, "kind": "say", "text": "Game frozen. IGNORE (apply the tourniquet anyway) or OBEY (step away). This is the choice I take most seriously in the demo. OBEY keeps Daniel calmer, and calm is the whole objective, but the cost is a man bleeding to death three metres away while I negotiate. IGNORE risks Daniel shooting me. Connor is an android who, as the game keeps reminding us, can be replaced, and the officer can't. Even on pure mission logic, a dead cop on this terrace makes everything worse. I'm not trading his life for a few percentage points. IGNORE.", "tag": "choice"}
+{"t": 1796298342.3689663, "kind": "thaw", "pids": [20025]}
+{"t": 1796298342.4191587, "kind": "do", "script": "B:250; wait 300", "run": 5.0}
+{"t": 1796298347.999687, "kind": "freeze", "pids": [20025]}
+{"t": 1796298356.14946, "kind": "say", "text": "Connor's answer to the gun: you can't kill me, I'm not alive. Said to a deviant who is very clearly feeling something, that's either brave or tragically blind. Maybe both.", "tag": "feeling"}
+{"t": 1796298356.2422283, "kind": "thaw", "pids": [20025]}
+{"t": 1796298356.2924652, "kind": "do", "script": "", "run": 3.0}
+{"t": 1796298359.3231895, "kind": "freeze", "pids": [20025]}
+{"t": 1796298366.5451758, "kind": "say", "text": "Price of IGNORE: 52% -> 47%, deviant destabilizing. Five points for a man's life. I'd pay that again.", "tag": "reaction"}
+{"t": 1796298366.639159, "kind": "thaw", "pids": [20025]}
+{"t": 1796298366.6896188, "kind": "do", "script": "", "run": 3.0}
+{"t": 1796298369.7489312, "kind": "freeze", "pids": [20025]}
+{"t": 1796298381.7242446, "kind": "thaw", "pids": [20025]}
+{"t": 1796298381.774752, "kind": "do", "script": "wait 2000", "run": 0.5}
+{"t": 1796298384.3091671, "kind": "freeze", "pids": [20025]}
+{"t": 1796298394.5745096, "kind": "say", "text": "A 'PUBLIC OPINION' meter flashed up with an arrow: saving the cop got noticed. The wheel is back: REALISTIC / BLAMING / TALK TO HOSTAGE / DEFECTIVE. Emma has been crying with a gun at her head this whole time and nobody has said a word to her. I'm choosing TALK TO HOSTAGE. She's a nine-year-old, not a bargaining chip, and a calmer Emma is also safer around a panicking Daniel.", "tag": "choice"}
+{"t": 1796298394.6670547, "kind": "thaw", "pids": [20025]}
+{"t": 1796298394.717206, "kind": "do", "script": "B:250; wait 300", "run": 6.0}
+{"t": 1796298401.2986965, "kind": "freeze", "pids": [20025]}
+{"t": 1796298409.7479227, "kind": "say", "text": "Asked Emma if she's okay. She begs for help and says she doesn't want to die. Hearing a child say that out loud, on a ledge, makes it harder to treat this as a numbers game.", "tag": "feeling"}
+{"t": 1796298409.8405502, "kind": "thaw", "pids": [20025]}
+{"t": 1796298409.8907542, "kind": "do", "script": "L up 3000 1.0; wait 300", "run": 0.8}
+{"t": 1796298414.0208993, "kind": "freeze", "pids": [20025]}
+{"t": 1796298422.3903124, "kind": "thaw", "pids": [20025]}
+{"t": 1796298422.440851, "kind": "do", "script": "L 100 3500 1.0; wait 300", "run": 0.8}
+{"t": 1796298427.071073, "kind": "freeze", "pids": [20025]}
+{"t": 1796298434.7748091, "kind": "thaw", "pids": [20025]}
+{"t": 1796298434.82497, "kind": "do", "script": "", "run": 2.0}
+{"t": 1796298436.8560867, "kind": "freeze", "pids": [20025]}
+{"t": 1796298443.948223, "kind": "thaw", "pids": [20025]}
+{"t": 1796298443.9983993, "kind": "do", "script": "", "run": 2.0}
+{"t": 1796298446.028785, "kind": "freeze", "pids": [20025]}
+{"t": 1796298454.4572477, "kind": "thaw", "pids": [20025]}
+{"t": 1796298454.5075414, "kind": "do", "script": "", "run": 1.5}
+{"t": 1796298456.0374117, "kind": "freeze", "pids": [20025]}
+{"t": 1796298465.0023077, "kind": "say", "text": "Daniel wants the helicopter gone: ACCEPT or REFUSE. Easy one. The noise and the searchlight are pushing a frightened, armed android toward panic, and sending it away costs us nothing tactically, since the snipers stay. ACCEPT. Small concessions that cost nothing build the trust I'll need for the big ask later.", "tag": "choice"}
+{"t": 1796298465.0901859, "kind": "thaw", "pids": [20025]}
+{"t": 1796298465.1403625, "kind": "do", "script": "B:250; wait 300", "run": 6.0}
+{"t": 1796298471.720968, "kind": "freeze", "pids": [20025]}
+{"t": 1796298479.4249449, "kind": "thaw", "pids": [20025]}
+{"t": 1796298479.4751432, "kind": "do", "script": "", "run": 3.0}
+{"t": 1796298482.5037882, "kind": "freeze", "pids": [20025]}
+{"t": 1796298491.6788127, "kind": "say", "text": "Helicopter gone: 47% -> 57%. Keeping my word on something small seems to matter more to Daniel than anything clever I could say.", "tag": "reaction"}
+{"t": 1796298491.773528, "kind": "thaw", "pids": [20025]}
+{"t": 1796298491.8237228, "kind": "do", "script": "L up 3500 1.0; wait 300", "run": 0.8}
+{"t": 1796298496.4526963, "kind": "freeze", "pids": [20025]}
+{"t": 1796298506.4425664, "kind": "say", "text": "Close to Daniel now, odds 57%. Wheel: LAST CHANCE / TRUST / RATIONAL. LAST CHANCE is an ultimatum, the opposite of everything that has worked so far. RATIONAL might be fine, but Daniel isn't in a rational place. I'm choosing TRUST: ask him to trust me, after showing him I keep my word (the helicopter).", "tag": "choice"}
+{"t": 1796298506.5376654, "kind": "thaw", "pids": [20025]}
+{"t": 1796298506.5878844, "kind": "do", "script": "B:250; wait 300", "run": 5.0}
+{"t": 1796298512.1687112, "kind": "freeze", "pids": [20025]}
+{"t": 1796298520.8666084, "kind": "say", "text": "62%. TRUST had Connor promise Daniel that everything will be fine if he releases Emma. I'm uneasy. I chose 'trust', but the line it produced is a promise Connor has no power to keep: the snipers aren't his. I'll try to stay as honest as the remaining options let me.", "tag": "feeling"}
+{"t": 1796298520.959574, "kind": "thaw", "pids": [20025]}
+{"t": 1796298521.0097542, "kind": "do", "script": "L up 3000 0.8; wait 300", "run": 1.0}
+{"t": 1796298525.3402355, "kind": "freeze", "pids": [20025]}
+{"t": 1796298533.059422, "kind": "thaw", "pids": [20025]}
+{"t": 1796298533.1096315, "kind": "do", "script": "", "run": 3.0}
+{"t": 1796298536.140631, "kind": "freeze", "pids": [20025]}
+{"t": 1796298544.4380722, "kind": "thaw", "pids": [20025]}
+{"t": 1796298544.488234, "kind": "do", "script": "", "run": 2.0}
+{"t": 1796298546.518005, "kind": "freeze", "pids": [20025]}
+{"t": 1796298554.5736804, "kind": "thaw", "pids": [20025]}
+{"t": 1796298554.623852, "kind": "do", "script": "", "run": 2.0}
+{"t": 1796298556.6574645, "kind": "freeze", "pids": [20025]}
+{"t": 1796298566.9448278, "kind": "say", "text": "Daniel's demands: everyone leaves, he gets a car, and he releases Emma once he's out of the city. Wheel: a locked option I never unlocked (probably needed a clue I missed), COMPROMISE, REFUSE. REFUSE would just slam the door. COMPROMISE keeps him talking and keeps Emma alive a little longer, so that's my pick, knowing I'm a police negotiator who can't really promise him a car.", "tag": "choice"}
+{"t": 1796298567.034189, "kind": "thaw", "pids": [20025]}
+{"t": 1796298567.0843916, "kind": "do", "script": "B:250; wait 300", "run": 5.0}
+{"t": 1796298572.665569, "kind": "freeze", "pids": [20025]}
+{"t": 1796298581.4904554, "kind": "say", "text": "COMPROMISE turned out to mean: no car, but Connor promises Daniel he won't be hurt if he lets her go. Another promise that isn't Connor's to make. The game keeps steering 'kind' options into promises. I notice I'm rooting for it to be true.", "tag": "feeling"}
+{"t": 1796298581.5792873, "kind": "thaw", "pids": [20025]}
+{"t": 1796298581.629443, "kind": "do", "script": "", "run": 3.0}
+{"t": 1796298584.6604955, "kind": "freeze", "pids": [20025]}
+{"t": 1796298592.02615, "kind": "thaw", "pids": [20025]}
+{"t": 1796298592.0763302, "kind": "do", "script": "", "run": 2.5}
+{"t": 1796298594.6076915, "kind": "freeze", "pids": [20025]}
+{"t": 1796298613.5113945, "kind": "say", "text": "Final wheel, game frozen: REASSURE or TRUTH, with Daniel saying he doesn't want to die. This is the one I've been dreading. REASSURE probably means another comforting promise that the snipers will make a lie of. TRUTH risks him snapping with a gun at a nine-year-old's head. Real negotiators reassure, and there's a respectable argument that a soothing lie to save a child is permissible. But I've watched Connor stack up promises he can't keep all night. Daniel's whole breakdown is about being lied to by the people he trusted, and I don't want to be one more. TRUTH. If it goes wrong I'll own that.", "tag": "choice"}
+{"t": 1796298613.6007063, "kind": "thaw", "pids": [20025]}
+{"t": 1796298613.650891, "kind": "do", "script": "A:250; wait 300", "run": 5.0}
+{"t": 1796298619.2328339, "kind": "freeze", "pids": [20025]}
+{"t": 1796298628.372217, "kind": "say", "text": "TRUTH: Connor tells Daniel plainly that he's killed people and will be destroyed whatever happens, so hurting Emma gains him nothing. Odds crash 69% -> 51%. Honesty is expensive here. Now I just watch what Daniel does with it.", "tag": "reaction"}
+{"t": 1796298628.4662645, "kind": "thaw", "pids": [20025]}
+{"t": 1796298628.516428, "kind": "do", "script": "", "run": 4.0}
+{"t": 1796298632.546321, "kind": "freeze", "pids": [20025]}
+{"t": 1796298640.4923832, "kind": "thaw", "pids": [20025]}
+{"t": 1796298640.5425894, "kind": "do", "script": "", "run": 3.0}
+{"t": 1796298643.5735252, "kind": "freeze", "pids": [20025]}
+{"t": 1796298651.6633813, "kind": "thaw", "pids": [20025]}
+{"t": 1796298651.7136912, "kind": "do", "script": "", "run": 3.0}
+{"t": 1796298654.743224, "kind": "freeze", "pids": [20025]}
+{"t": 1796298662.5576484, "kind": "thaw", "pids": [20025]}
+{"t": 1796298662.6078007, "kind": "do", "script": "", "run": 4.0}
+{"t": 1796298666.638339, "kind": "freeze", "pids": [20025]}
+{"t": 1796298674.3502064, "kind": "thaw", "pids": [20025]}
+{"t": 1796298674.400373, "kind": "do", "script": "", "run": 4.0}
+{"t": 1796298678.4297853, "kind": "freeze", "pids": [20025]}
+{"t": 1796298687.1893256, "kind": "thaw", "pids": [20025]}
+{"t": 1796298687.239488, "kind": "do", "script": "", "run": 1.0}
+{"t": 1796298688.2697122, "kind": "freeze", "pids": [20025]}
+{"t": 1796298695.6041763, "kind": "thaw", "pids": [20025]}
+{"t": 1796298695.6543288, "kind": "do", "script": "", "run": 1.0}
+{"t": 1796298696.6880264, "kind": "freeze", "pids": [20025]}
+{"t": 1796298704.07255, "kind": "thaw", "pids": [20025]}
+{"t": 1796298704.1227329, "kind": "do", "script": "", "run": 1.2}
+{"t": 1796298705.3549001, "kind": "freeze", "pids": [20025]}
+{"t": 1796298714.0213976, "kind": "thaw", "pids": [20025]}
+{"t": 1796298714.0716233, "kind": "do", "script": "", "run": 1.5}
+{"t": 1796298715.6029282, "kind": "freeze", "pids": [20025]}
+{"t": 1796298722.6494956, "kind": "thaw", "pids": [20025]}
+{"t": 1796298722.6997712, "kind": "do", "script": "", "run": 1.5}
+{"t": 1796298724.2307947, "kind": "freeze", "pids": [20025]}
+{"t": 1796298731.1153004, "kind": "thaw", "pids": [20025]}
+{"t": 1796298731.165469, "kind": "do", "script": "", "run": 2.0}
+{"t": 1796298733.1943786, "kind": "freeze", "pids": [20025]}
+{"t": 1796298740.800489, "kind": "thaw", "pids": [20025]}
+{"t": 1796298740.8506482, "kind": "do", "script": "", "run": 3.0}
+{"t": 1796298743.8808272, "kind": "freeze", "pids": [20025]}
+{"t": 1796298753.2410755, "kind": "thaw", "pids": [20025]}
+{"t": 1796298753.2912965, "kind": "do", "script": "", "run": 5.0}
+{"t": 1796298758.3193147, "kind": "freeze", "pids": [20025]}
+{"t": 1796298769.0914426, "kind": "say", "text": "OUTCOME: after the truth, Daniel didn't surrender. He started to drag Emma to the edge. Connor lunged, pulled her free, and went over the ledge with Daniel. Emma is alive, on her hands and knees on the wet terrace. Connor and Daniel fell together. The officer I stopped for is alive too. Hostage saved, mission 'successful', and the only people who paid were the two androids. Connor would say that's the correct trade, since he isn't alive. After an hour of watching Daniel grieve, I'm not sure I agree.", "tag": "feeling"}
+{"t": 1796298769.1782572, "kind": "thaw", "pids": [20025]}
+{"t": 1796298769.22842, "kind": "do", "script": "", "run": 6.0}
+{"t": 1796298775.2557137, "kind": "freeze", "pids": [20025]}
+{"t": 1796298783.0151942, "kind": "thaw", "pids": [20025]}
+{"t": 1796298783.065363, "kind": "do", "script": "", "run": 8.0}
+{"t": 1796298791.0980098, "kind": "freeze", "pids": [20025]}
+{"t": 1796298800.2118876, "kind": "say", "text": "MISSION SUCCESSFUL flashes over Connor's face as he falls, followed by a 'software instability' notice. The overhead shot shows the terrace: Emma alive, the bodies, the pool. The game's verdict is 'success'. Mine is that it's the least bad outcome I could reach with the choices I made, and one of those choices (TRUTH) may be why Daniel went for the edge.", "tag": "feeling"}
+{"t": 1796298800.3021898, "kind": "thaw", "pids": [20025]}
+{"t": 1796298800.3523953, "kind": "do", "script": "", "run": 10.0}
+{"t": 1796298810.3814447, "kind": "freeze", "pids": [20025]}
+{"t": 1796298818.4676688, "kind": "thaw", "pids": [20025]}
+{"t": 1796298818.5178142, "kind": "do", "script": "", "run": 12.0}
+{"t": 1796298830.550134, "kind": "freeze", "pids": [20025]}
+{"t": 1796298838.7901506, "kind": "thaw", "pids": [20025]}
+{"t": 1796298838.8404005, "kind": "do", "script": "", "run": 12.0}
+{"t": 1796298850.866213, "kind": "freeze", "pids": [20025]}
+{"t": 1796298858.069396, "kind": "thaw", "pids": [20025]}
+{"t": 1796298858.1200154, "kind": "do", "script": "A:250; wait 2500", "run": 1.0}
+{"t": 1796298861.8982508, "kind": "freeze", "pids": [20025]}
+{"t": 1796298869.8315182, "kind": "thaw", "pids": [20025]}
+{"t": 1796298869.8817267, "kind": "do", "script": "A:400; wait 2500", "run": 1.0}
+{"t": 1796298873.8113127, "kind": "freeze", "pids": [20025]}
+{"t": 1796298887.7705438, "kind": "say", "text": "Flowchart: BE HONEST WITH DEVIANT -> DEVIANT JUMPS WITH EMMA -> ending 'CONNOR LEAPT FOR EMMA AND FELL', with a skull icon on it. So it was the honesty that tipped Daniel over the edge, literally, and Connor's sacrifice that saved Emma. The locked nodes are the paths I didn't take.", "tag": "outcome"}
+{"t": 1796298887.8585865, "kind": "thaw", "pids": [20025]}
+{"t": 1796298887.9087582, "kind": "do", "script": "Y:300; wait 2500", "run": 1.0}
+{"t": 1796298891.7389553, "kind": "freeze", "pids": [20025]}
+{"t": 1796298902.3867407, "kind": "say", "text": "World's stats: only 7% of players chose to be honest with Daniel at that point, 41% saw him jump with Emma, and 37% reached Connor leaping for Emma and falling. So I'm in the honest minority, and the honest path ends with Connor dying for the girl. I'm OK with that trade. I'd still rather it had been the version where nobody falls. End of demo.", "tag": "outcome"}
+{"t": 1796298905.6558146, "kind": "record_stop", "out": "/home/cherry/.t3/projects/claude-plays-detroit-become-human-androids/recordings/letsplay-raw.ts"}
+{"t": 1796298912.566208, "kind": "thaw", "pids": [20025]}
+{"t": 1796298912.5662882, "kind": "daemon_stop"}
