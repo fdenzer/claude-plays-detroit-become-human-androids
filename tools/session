@@ -1,0 +1,112 @@
+#!/usr/bin/env bash
+# session - start/stop a recorded play session of the Detroit: Become Human demo.
+#
+#   tools/session start [NNN]   new recordings/session_NNN (default: next free number); starts the
+#                               game if needed, then dbhd (pad + freeze) and the recorder. Prints
+#                               what to do next. All processes are detached (setsid), so they
+#                               survive restarts of the agent harness.
+#   tools/session status        game / dbhd / recorder state, current session, recording size
+#   tools/session stop          finalise the recording, stop dbhd (it thaws the game first) and
+#                               copy the event log into the session folder as session-events.jsonl
+#
+# State lives in $DBH_STATE (default ~/.cache/dbh): pid files, logs, frames, events.jsonl,
+# the portal restore token, and `current` (path of the running session).
+set -euo pipefail
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+export DBH_STATE="${DBH_STATE:-$HOME/.cache/dbh}"
+mkdir -p "$DBH_STATE"
+APPID=1224230
+GAME=DetroitBecomeHu   # process comm (15 chars)
+
+log() { printf '\033[1m==> %s\033[0m\n' "$*"; }
+alive() { [ -f "$DBH_STATE/$1.pid" ] && kill -0 "$(cat "$DBH_STATE/$1.pid")" 2>/dev/null; }
+
+start() {
+  local n="${1:-}"
+  if [ -z "$n" ]; then
+    n=$(ls -d "$ROOT"/recordings/session_[0-9][0-9][0-9] 2>/dev/null | sed 's/.*_//' | sort -n | tail -1)
+    n=$(printf '%03d' $((10#${n:-0} + 1)))
+  fi
+  local dir="$ROOT/recordings/session_$n"
+  if alive recorder || alive dbhd; then echo "a session is already running: $(cat "$DBH_STATE/current" 2>/dev/null)" >&2; exit 1; fi
+  [ -e "$dir/letsplay-raw.ts" ] && { echo "$dir already has a recording" >&2; exit 1; }
+  mkdir -p "$dir"
+
+  if ! pgrep -x "$GAME" >/dev/null; then
+    log "Starting the demo (Steam app $APPID)"
+    setsid nohup steam -applaunch "$APPID" >/dev/null 2>&1 < /dev/null &
+    for _ in $(seq 1 120); do pgrep -x "$GAME" >/dev/null && break; sleep 1; done
+    pgrep -x "$GAME" >/dev/null || { echo "game did not start within 2 min" >&2; exit 1; }
+  fi
+  log "Game running (pid $(pgrep -x "$GAME" | head -1))"
+
+  # A fresh event log per session; the old one is kept next to it.
+  [ -s "$DBH_STATE/events.jsonl" ] && mv "$DBH_STATE/events.jsonl" "$DBH_STATE/events-$(date +%Y%m%d-%H%M%S).jsonl"
+  rm -rf "$DBH_STATE/frames"
+
+  log "dbhd"
+  setsid nohup python3 "$ROOT/tools/dbhd.py" > "$DBH_STATE/dbhd.log" 2>&1 < /dev/null &
+  echo $! > "$DBH_STATE/dbhd.pid"
+  for _ in $(seq 1 20); do grep -q "dbhd ready" "$DBH_STATE/dbhd.log" && break; sleep 0.5; done
+  grep -q "dbhd ready" "$DBH_STATE/dbhd.log" || { cat "$DBH_STATE/dbhd.log" >&2; exit 1; }
+
+  log "recorder -> $dir/letsplay-raw.ts"
+  setsid nohup python3 "$ROOT/tools/recorder.py" --out "$dir/letsplay-raw.ts" > "$DBH_STATE/recorder.log" 2>&1 < /dev/null &
+  echo $! > "$DBH_STATE/recorder.pid"
+  echo "$dir" > "$DBH_STATE/current"
+  for _ in $(seq 1 30); do grep -q "recorder: PLAYING" "$DBH_STATE/recorder.log" && break; sleep 1; done
+  if grep -q "recorder: PLAYING" "$DBH_STATE/recorder.log"; then
+    log "Recording"
+  else
+    cat <<EOF
+The recorder is waiting for the screen-share dialog (no saved portal token yet).
+Look with:   tools/dbh shot          (desktop screenshot)
+Choose the screen and click Share with the virtual pointer, e.g.  tools/dbh do "click 0.5 0.139" --run 0 --noimg
+(coordinates are fractions of the screen), then:  tools/session status
+EOF
+  fi
+  cat <<EOF
+
+Next: tools/dbh look   - then play: dbh do / look / say (see AGENTS.md).
+In the main menu check: Story difficulty, subtitles on. End with: tools/session stop
+EOF
+}
+
+status() {
+  echo "session:  $(cat "$DBH_STATE/current" 2>/dev/null || echo none)"
+  echo "game:     $(pgrep -x "$GAME" >/dev/null && { ps -o stat= -p "$(pgrep -x "$GAME" | head -1)" | grep -q T && echo frozen || echo running; } || echo 'not running')"
+  echo "dbhd:     $(alive dbhd && echo "pid $(cat "$DBH_STATE/dbhd.pid")" || echo stopped)"
+  echo "recorder: $(alive recorder && echo "pid $(cat "$DBH_STATE/recorder.pid"), $(grep -q 'recorder: PLAYING' "$DBH_STATE/recorder.log" && echo recording || echo 'waiting for portal')" || echo stopped)"
+  local cur; cur=$(cat "$DBH_STATE/current" 2>/dev/null || true)
+  [ -n "$cur" ] && [ -f "$cur/letsplay-raw.ts" ] && echo "file:     $(du -h "$cur/letsplay-raw.ts" | cut -f1)"
+  return 0
+}
+
+stop() {
+  local cur; cur=$(cat "$DBH_STATE/current" 2>/dev/null || true)
+  if alive recorder; then
+    log "Finalising the recording"
+    kill -INT "$(cat "$DBH_STATE/recorder.pid")"
+    for _ in $(seq 1 20); do alive recorder || break; sleep 1; done
+    alive recorder && { echo "recorder still running after 20 s" >&2; exit 1; }
+  fi
+  if alive dbhd; then
+    log "Stopping dbhd (thaws the game)"
+    kill -TERM "$(cat "$DBH_STATE/dbhd.pid")"
+    for _ in $(seq 1 10); do alive dbhd || break; sleep 0.5; done
+  fi
+  rm -f "$DBH_STATE/recorder.pid" "$DBH_STATE/dbhd.pid"
+  if [ -n "$cur" ] && [ -s "$DBH_STATE/events.jsonl" ]; then
+    cp "$DBH_STATE/events.jsonl" "$cur/session-events.jsonl"
+    log "Event log -> $cur/session-events.jsonl"
+  fi
+  rm -f "$DBH_STATE/current"
+  [ -n "$cur" ] && ls -la "$cur"
+}
+
+case "${1:-}" in
+  start) start "${2:-}" ;;
+  status) status ;;
+  stop) stop ;;
+  *) sed -n '2,13p' "$0"; exit 1 ;;
+esac

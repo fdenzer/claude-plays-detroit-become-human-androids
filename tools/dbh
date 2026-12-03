@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
 """dbh - the model-facing CLI for Claude-plays-Detroit.
 
-  dbh do "A; L up 1500" --run 2      thaw, act, let it run 2 s, freeze, save a look image
-  dbh look [--sheet N] [--crop x,y,w,h]   newest frame (and/or a contact sheet of the last run)
+  dbh do "A; L up 1500" --run 2      thaw, act, let it run 2 s, freeze; then show what happened:
+                                     newest frame, a keyframe sheet (frames where the picture
+                                     changed, up to --sheet N, default 9) and a strip of every
+                                     subtitle line shown during the run (see dbhframes.py)
+  dbh look [--sheet N] [--crop x,y,w,h] [--at S]   the same for the last run again; --at S picks
+                                     the frame S seconds into the last run, full size
   dbh say "commentary" [--tag choice]     log commentary (becomes transcript + subtitles)
   dbh freeze | thaw | ping | help
   dbh shot                           desktop screenshot via spectacle (when the recorder is off)
@@ -16,6 +20,8 @@ import sys
 import time
 
 from PIL import Image
+
+import dbhframes
 
 STATE_DIR = os.environ.get("DBH_STATE", os.path.expanduser("~/.cache/dbh"))
 SOCK = os.path.join(os.environ.get("XDG_RUNTIME_DIR", "/tmp"), "dbhd.sock")
@@ -63,22 +69,23 @@ def save_look(img, tag):
     return p
 
 
-def look(width=1280, crop=None, sheet=0, t0=None, t1=None):
+def look(width=1280, crop=None, sheet=9, t0=None, t1=None, subs=True, at=None):
     paths = []
-    if sheet and t0 is not None:
-        fr = frames_between(t0, t1)
-        if fr:
-            n = min(sheet, len(fr))
-            pick = [fr[round(i * (len(fr) - 1) / max(1, n - 1))] for i in range(n)] if n > 1 else [fr[-1]]
-            cols = 3 if n > 4 else 2 if n > 1 else 1
-            rows = (n + cols - 1) // cols
-            cw, ch = 640, 360
-            canvas = Image.new("RGB", (cols * cw, rows * ch))
-            for i, (t, p) in enumerate(pick):
-                im = Image.open(p).resize((cw, ch))
-                canvas.paste(im, ((i % cols) * cw, (i // cols) * ch))
-            paths.append(save_look(canvas, "sheet"))
-    t, p = newest_frame()
+    fr = frames_between(t0, t1) if t0 is not None else []
+    if fr and (sheet or subs):
+        kf = dbhframes.keyframes(fr, sheet) if sheet else []
+        lines, dropped = dbhframes.subtitle_lines(fr) if subs else ([], 0)
+        print(f"run window: {len(fr)} frames, {len(kf)} keyframes, {len(lines)} subtitle lines"
+              + (f" ({dropped} more dropped: use a shorter --run)" if dropped else ""))
+        if len(kf) > 1:
+            paths.append(save_look(dbhframes.sheet_image(kf, fr[0][0]), "sheet"))
+        if lines:
+            paths.append(save_look(dbhframes.strip_image(lines, fr[0][0]), "subs"))
+    if at is not None and fr:
+        t, p = min(fr, key=lambda f: abs(f[0] - (fr[0][0] + at)))
+        print(f"frame at +{t - fr[0][0]:.1f}s")
+    else:
+        t, p = newest_frame()
     if p is None:
         print("no frames yet (is the recorder running?)", file=sys.stderr)
         return paths
@@ -103,7 +110,9 @@ def main():
     ap.add_argument("--run", type=float, default=1.0, help="seconds to let the game run after the script")
     ap.add_argument("--live", action="store_true", help="do not freeze afterwards")
     ap.add_argument("--nothaw", action="store_true")
-    ap.add_argument("--sheet", type=int, default=0, help="contact sheet with N frames from the run window")
+    ap.add_argument("--sheet", type=int, default=9, help="keyframe sheet with up to N frames (0: none)")
+    ap.add_argument("--nosubs", action="store_true", help="no subtitle strip")
+    ap.add_argument("--at", type=float, help="look: the frame S seconds into the last run")
     ap.add_argument("--crop", help="x,y,w,h fractions")
     ap.add_argument("--width", type=int, default=1280)
     ap.add_argument("--tag")
@@ -120,11 +129,11 @@ def main():
         print(f"did: {r['done']}  ran {r['t1'] - r['t0']:.1f}s  frozen={r['frozen']}")
         if not a.noimg:
             time.sleep(0.4)  # let the last pre-freeze frame land in the ring
-            for p in look(a.width, crop, a.sheet, r["t0"], r["t1"] + 0.4):
+            for p in look(a.width, crop, a.sheet, r["t0"], r["t1"] + 0.4, not a.nosubs):
                 print(p)
     elif a.cmd == "look":
         lr = json.load(open(LAST_RUN)) if os.path.exists(LAST_RUN) else {}
-        for p in look(a.width, crop, a.sheet, lr.get("t0"), (lr.get("t1") or 0) + 0.4):
+        for p in look(a.width, crop, a.sheet, lr.get("t0"), (lr.get("t1") or 0) + 0.4, not a.nosubs, a.at):
             print(p)
     elif a.cmd == "say":
         print(call({"cmd": "say", "text": a.arg, "tag": a.tag}))

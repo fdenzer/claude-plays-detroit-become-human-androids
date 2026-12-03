@@ -4,8 +4,9 @@
 * Opens a ScreenCast session via xdg-desktop-portal (KDE shows a one-time chooser;
   with persist_mode=2 a restore token is saved so later sessions skip the dialog).
 * GStreamer pipeline: PipeWire screen -> NVENC H.264  +  desktop audio -> AAC  -> MPEG-TS
-* A tee branch delivers ~4 fps downscaled frames to an appsink that writes JPEGs into a
-  ring directory. These are the frames the model "looks" at.
+* A tee branch delivers ~10 fps 1080p frames to an appsink that writes JPEGs into a
+  ring directory. These are the frames the model "looks" at (dbh picks keyframes and
+  subtitle lines from them, so short-lived subtitles and popups aren't missed).
 
 Stop with SIGINT/SIGTERM: sends EOS so the file is finalised.
 """
@@ -33,9 +34,9 @@ ap = argparse.ArgumentParser()
 ap.add_argument("--out", required=True)
 ap.add_argument("--bitrate", type=int, default=30000, help="kbit/s")
 ap.add_argument("--fps", type=int, default=30)
-ap.add_argument("--frame-fps", type=float, default=4.0)
+ap.add_argument("--frame-fps", type=float, default=10.0)
 ap.add_argument("--frame-width", type=int, default=1920)
-ap.add_argument("--keep-frames", type=int, default=1500)
+ap.add_argument("--keep-frames", type=int, default=3000, help="ring size (3000 = 5 min at 10 fps)")
 ap.add_argument("--no-audio", action="store_true")
 args = ap.parse_args()
 
