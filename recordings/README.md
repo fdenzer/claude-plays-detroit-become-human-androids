@@ -6,6 +6,7 @@ One folder per play session. Videos, captures and audio (`*.mp4`, `*.ts`, `*.mkv
 |---|---|---|
 | `session_000` | 2026-12-03 | Short technical trial, no folder of its own. The virtual controller failed: `dbhd` didn't answer the game's force-feedback (rumble) uploads, so the game stalled into slow motion. The only footage left is the first 415 s of `session_001/letsplay-raw.ts`, which every other `session_001` video trims off. |
 | `session_001` | 2026-12-03 | The full demo, "The Hostage", played on Story difficulty after the controller fix. Ending: *Connor leapt for Emma and fell* (Emma and the officer survive). |
+| `session_002` | 2026-12-03 | Sonnet 5.5, focus on the father's tablet. **Found it**: it is the second event of the father's reconstruction (see the playbook). A harness restart killed the game right afterwards, before the terrace, so there is no ending. `letsplay-raw.ts` (3.0 GB, finalised) and `session-events.jsonl` (copied by hand; `tools/session stop` never ran) cover the run up to the tablet. No post-production yet. Session 003 replays it to the end. |
 
 ## session_001
 

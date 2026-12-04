@@ -1,0 +1,417 @@
+{"t": 1796328630.6636555, "kind": "daemon_start"}
+{"t": 1796328641.1618652, "kind": "record_start", "out": "/home/cherry/.t3/projects/claude-plays-detroit-become-human-androids/recordings/session_002/letsplay-raw.ts"}
+{"t": 1796328649.9266777, "kind": "thaw", "pids": [14796]}
+{"t": 1796328649.9771078, "kind": "do", "script": "", "run": 10.0}
+{"t": 1796328660.006041, "kind": "freeze", "pids": [14796]}
+{"t": 1796328664.9705763, "kind": "say", "text": "Session 002: the focus is the father's tablet. In session 001 I gave up on it after wandering; this time I will scan the reconstruction fully, then scrub to where it lands on the floor.", "tag": "thought"}
+{"t": 1796328665.0675719, "kind": "thaw", "pids": [14796]}
+{"t": 1796328665.1177638, "kind": "do", "script": "DDOWN:200; DDOWN:200; DDOWN:200; A:300", "run": 2.0}
+{"t": 1796328668.0526402, "kind": "freeze", "pids": [14796]}
+{"t": 1796328672.9666567, "kind": "thaw", "pids": [14796]}
+{"t": 1796328673.0179126, "kind": "do", "script": "wait 100", "run": 12.0}
+{"t": 1796328685.1460252, "kind": "freeze", "pids": [14796]}
+{"t": 1796328689.8131394, "kind": "thaw", "pids": [14796]}
+{"t": 1796328689.8633113, "kind": "do", "script": "wait 100", "run": 15.0}
+{"t": 1796328704.9920745, "kind": "freeze", "pids": [14796]}
+{"t": 1796328709.6168764, "kind": "thaw", "pids": [14796]}
+{"t": 1796328709.6672277, "kind": "do", "script": "wait 100", "run": 10.0}
+{"t": 1796328719.7967782, "kind": "freeze", "pids": [14796]}
+{"t": 1796328725.2635853, "kind": "say", "text": "I'm in the elevator with control. First priority is the investigation, then the reconstruction of the father's death and the tablet.", "tag": "thought"}
+{"t": 1796328725.3531303, "kind": "thaw", "pids": [14796]}
+{"t": 1796328725.4033017, "kind": "do", "script": "L up 2500", "run": 3.0}
+{"t": 1796328730.9343455, "kind": "freeze", "pids": [14796]}
+{"t": 1796328735.257534, "kind": "thaw", "pids": [14796]}
+{"t": 1796328735.307891, "kind": "do", "script": "L up 1500; L ur 1500", "run": 1.0}
+{"t": 1796328739.3374763, "kind": "freeze", "pids": [14796]}
+{"t": 1796328744.3443973, "kind": "thaw", "pids": [14796]}
+{"t": 1796328744.394557, "kind": "do", "script": "L right 700", "run": 1.0}
+{"t": 1796328746.1247687, "kind": "freeze", "pids": [14796]}
+{"t": 1796328750.902775, "kind": "thaw", "pids": [14796]}
+{"t": 1796328750.953357, "kind": "do", "script": "L up 2500", "run": 1.0}
+{"t": 1796328754.481396, "kind": "freeze", "pids": [14796]}
+{"t": 1796328758.494928, "kind": "thaw", "pids": [14796]}
+{"t": 1796328758.545113, "kind": "do", "script": "wait 100", "run": 12.0}
+{"t": 1796328770.6735454, "kind": "freeze", "pids": [14796]}
+{"t": 1796328774.8875563, "kind": "thaw", "pids": [14796]}
+{"t": 1796328774.9377072, "kind": "do", "script": "wait 100", "run": 10.0}
+{"t": 1796328785.066723, "kind": "freeze", "pids": [14796]}
+{"t": 1796328790.439619, "kind": "thaw", "pids": [14796]}
+{"t": 1796328790.489867, "kind": "do", "script": "L up 2500", "run": 0.5}
+{"t": 1796328793.5180063, "kind": "freeze", "pids": [14796]}
+{"t": 1796328797.7323077, "kind": "thaw", "pids": [14796]}
+{"t": 1796328797.7825177, "kind": "do", "script": "L up 2000", "run": 0.5}
+{"t": 1796328800.3103657, "kind": "freeze", "pids": [14796]}
+{"t": 1796328804.4603338, "kind": "thaw", "pids": [14796]}
+{"t": 1796328804.5105214, "kind": "do", "script": "L up 3000", "run": 1.0}
+{"t": 1796328808.5396848, "kind": "freeze", "pids": [14796]}
+{"t": 1796328813.400723, "kind": "thaw", "pids": [14796]}
+{"t": 1796328813.450935, "kind": "do", "script": "L ur 1500", "run": 0.5}
+{"t": 1796328815.478705, "kind": "freeze", "pids": [14796]}
+{"t": 1796328820.012987, "kind": "thaw", "pids": [14796]}
+{"t": 1796328820.0632882, "kind": "do", "script": "RT:600", "run": 0.3}
+{"t": 1796328820.991725, "kind": "freeze", "pids": [14796]}
+{"t": 1796328827.7891793, "kind": "thaw", "pids": [14796]}
+{"t": 1796328827.8393614, "kind": "do", "script": "wait 100", "run": 1.0}
+{"t": 1796328828.9686189, "kind": "freeze", "pids": [14796]}
+{"t": 1796328833.854763, "kind": "thaw", "pids": [14796]}
+{"t": 1796328833.904933, "kind": "do", "script": "L right 1500", "run": 0.5}
+{"t": 1796328835.9345312, "kind": "freeze", "pids": [14796]}
+{"t": 1796328840.2098038, "kind": "thaw", "pids": [14796]}
+{"t": 1796328840.259997, "kind": "do", "script": "L right 3000", "run": 0.5}
+{"t": 1796328843.7901638, "kind": "freeze", "pids": [14796]}
+{"t": 1796328848.4235358, "kind": "thaw", "pids": [14796]}
+{"t": 1796328848.4741096, "kind": "do", "script": "RT:1500", "run": 0.2}
+{"t": 1796328850.2163424, "kind": "freeze", "pids": [14796]}
+{"t": 1796328853.314049, "kind": "thaw", "pids": [14796]}
+{"t": 1796328853.3642306, "kind": "do", "script": "hold RT; wait 1200", "run": 0.0}
+{"t": 1796328854.593954, "kind": "freeze", "pids": [14796]}
+{"t": 1796328859.331374, "kind": "thaw", "pids": [14796]}
+{"t": 1796328859.3818834, "kind": "do", "script": "release RT; L up 2500", "run": 0.5}
+{"t": 1796328862.4115477, "kind": "freeze", "pids": [14796]}
+{"t": 1796328866.4418018, "kind": "thaw", "pids": [14796]}
+{"t": 1796328866.4919975, "kind": "do", "script": "L up 2500", "run": 0.5}
+{"t": 1796328869.5228643, "kind": "freeze", "pids": [14796]}
+{"t": 1796328873.7255542, "kind": "thaw", "pids": [14796]}
+{"t": 1796328873.7757688, "kind": "do", "script": "L ur 2500", "run": 0.5}
+{"t": 1796328876.8039496, "kind": "freeze", "pids": [14796]}
+{"t": 1796328881.5763705, "kind": "thaw", "pids": [14796]}
+{"t": 1796328881.6276057, "kind": "do", "script": "L up 2500", "run": 0.5}
+{"t": 1796328884.6560283, "kind": "freeze", "pids": [14796]}
+{"t": 1796328888.8314595, "kind": "thaw", "pids": [14796]}
+{"t": 1796328888.8817346, "kind": "do", "script": "hold RT; wait 1300", "run": 0.0}
+{"t": 1796328890.2109008, "kind": "freeze", "pids": [14796]}
+{"t": 1796328894.2243366, "kind": "thaw", "pids": [14796]}
+{"t": 1796328894.2744985, "kind": "do", "script": "release RT; L ur 1200", "run": 0.3}
+{"t": 1796328895.802601, "kind": "freeze", "pids": [14796]}
+{"t": 1796328900.2255626, "kind": "thaw", "pids": [14796]}
+{"t": 1796328900.2757876, "kind": "do", "script": "A:300", "run": 3.0}
+{"t": 1796328903.606323, "kind": "freeze", "pids": [14796]}
+{"t": 1796328907.583622, "kind": "thaw", "pids": [14796]}
+{"t": 1796328907.6337595, "kind": "do", "script": "wait 100", "run": 6.0}
+{"t": 1796328913.7682135, "kind": "freeze", "pids": [14796]}
+{"t": 1796328917.5495398, "kind": "thaw", "pids": [14796]}
+{"t": 1796328917.5997198, "kind": "do", "script": "wait 100", "run": 6.0}
+{"t": 1796328923.7291274, "kind": "freeze", "pids": [14796]}
+{"t": 1796328927.5757854, "kind": "thaw", "pids": [14796]}
+{"t": 1796328927.626224, "kind": "do", "script": "wait 100", "run": 8.0}
+{"t": 1796328935.7563791, "kind": "freeze", "pids": [14796]}
+{"t": 1796328941.477407, "kind": "say", "text": "Allen's question wheel. I ask for the deviant's name first: whoever is on that balcony deserves to be addressed as someone, not a model number.", "tag": "choice"}
+{"t": 1796328941.5694249, "kind": "thaw", "pids": [14796]}
+{"t": 1796328941.6195986, "kind": "do", "script": "Y:300", "run": 5.0}
+{"t": 1796328946.9481826, "kind": "freeze", "pids": [14796]}
+{"t": 1796328950.9850624, "kind": "thaw", "pids": [14796]}
+{"t": 1796328951.0352361, "kind": "do", "script": "wait 100", "run": 6.0}
+{"t": 1796328957.165676, "kind": "freeze", "pids": [14796]}
+{"t": 1796328962.4850104, "kind": "say", "text": "Allen has no name for him. So I ask about the emotional shock: if I know what broke him, I know what to say.", "tag": "choice"}
+{"t": 1796328962.5746026, "kind": "thaw", "pids": [14796]}
+{"t": 1796328962.6248796, "kind": "do", "script": "B:300", "run": 6.0}
+{"t": 1796328968.9530885, "kind": "freeze", "pids": [14796]}
+{"t": 1796328972.734719, "kind": "thaw", "pids": [14796]}
+{"t": 1796328972.7849138, "kind": "do", "script": "wait 100", "run": 6.0}
+{"t": 1796328978.9142685, "kind": "freeze", "pids": [14796]}
+{"t": 1796328982.8685243, "kind": "thaw", "pids": [14796]}
+{"t": 1796328982.9186933, "kind": "do", "script": "wait 100", "run": 6.0}
+{"t": 1796328989.0473936, "kind": "freeze", "pids": [14796]}
+{"t": 1796328994.3322873, "kind": "thaw", "pids": [14796]}
+{"t": 1796328994.382463, "kind": "do", "script": "hold RT; wait 1300", "run": 0.0}
+{"t": 1796328995.711803, "kind": "freeze", "pids": [14796]}
+{"t": 1796329001.6650012, "kind": "thaw", "pids": [14796]}
+{"t": 1796329001.7151585, "kind": "do", "script": "release RT; L left 1200", "run": 0.3}
+{"t": 1796329003.2456603, "kind": "freeze", "pids": [14796]}
+{"t": 1796329007.2220726, "kind": "thaw", "pids": [14796]}
+{"t": 1796329007.2722464, "kind": "do", "script": "L up 1000", "run": 0.3}
+{"t": 1796329008.6028905, "kind": "freeze", "pids": [14796]}
+{"t": 1796329014.6356199, "kind": "thaw", "pids": [14796]}
+{"t": 1796329014.6857946, "kind": "do", "script": "L up 1500", "run": 0.3}
+{"t": 1796329016.5147762, "kind": "freeze", "pids": [14796]}
+{"t": 1796329020.860866, "kind": "thaw", "pids": [14796]}
+{"t": 1796329020.911029, "kind": "do", "script": "L right 1200", "run": 0.3}
+{"t": 1796329022.4418576, "kind": "freeze", "pids": [14796]}
+{"t": 1796329027.0300937, "kind": "thaw", "pids": [14796]}
+{"t": 1796329027.0802965, "kind": "do", "script": "R 270 700 1.0", "run": 3.0}
+{"t": 1796329030.8093748, "kind": "freeze", "pids": [14796]}
+{"t": 1796329038.858211, "kind": "thaw", "pids": [14796]}
+{"t": 1796329038.9083958, "kind": "do", "script": "wait 1500", "run": 0.0}
+{"t": 1796329040.437224, "kind": "freeze", "pids": [14796]}
+{"t": 1796329045.3523293, "kind": "thaw", "pids": [14796]}
+{"t": 1796329045.4025266, "kind": "do", "script": "R 150 400 0.5", "run": 0.3}
+{"t": 1796329046.1301465, "kind": "freeze", "pids": [14796]}
+{"t": 1796329051.738734, "kind": "thaw", "pids": [14796]}
+{"t": 1796329051.7889428, "kind": "do", "script": "R 150 300 0.5", "run": 0.3}
+{"t": 1796329052.4167845, "kind": "freeze", "pids": [14796]}
+{"t": 1796329056.5948865, "kind": "thaw", "pids": [14796]}
+{"t": 1796329056.6450734, "kind": "do", "script": "R 140 700 0.5", "run": 0.3}
+{"t": 1796329057.6719897, "kind": "freeze", "pids": [14796]}
+{"t": 1796329062.3106658, "kind": "thaw", "pids": [14796]}
+{"t": 1796329062.361074, "kind": "do", "script": "R 110 350 0.4", "run": 0.3}
+{"t": 1796329063.0404007, "kind": "freeze", "pids": [14796]}
+{"t": 1796329070.3129156, "kind": "thaw", "pids": [14796]}
+{"t": 1796329070.3631086, "kind": "do", "script": "R 105 600 0.9", "run": 0.3}
+{"t": 1796329071.2913055, "kind": "freeze", "pids": [14796]}
+{"t": 1796329076.8289778, "kind": "thaw", "pids": [14796]}
+{"t": 1796329076.8791392, "kind": "do", "script": "R 270 380 0.9", "run": 0.5}
+{"t": 1796329077.7872741, "kind": "freeze", "pids": [14796]}
+{"t": 1796329083.5259886, "kind": "thaw", "pids": [14796]}
+{"t": 1796329083.576174, "kind": "do", "script": "R 90 220 0.9", "run": 0.5}
+{"t": 1796329084.3253613, "kind": "freeze", "pids": [14796]}
+{"t": 1796329088.9226408, "kind": "thaw", "pids": [14796]}
+{"t": 1796329088.9728734, "kind": "do", "script": "R 270 90 0.9", "run": 1.5}
+{"t": 1796329090.5910096, "kind": "freeze", "pids": [14796]}
+{"t": 1796329095.3272498, "kind": "thaw", "pids": [14796]}
+{"t": 1796329095.377415, "kind": "do", "script": "wait 2000", "run": 0.0}
+{"t": 1796329097.4044623, "kind": "freeze", "pids": [14796]}
+{"t": 1796329101.8615716, "kind": "thaw", "pids": [14796]}
+{"t": 1796329101.9117262, "kind": "do", "script": "A:400", "run": 1.5}
+{"t": 1796329103.8395739, "kind": "freeze", "pids": [14796]}
+{"t": 1796329110.011426, "kind": "thaw", "pids": [14796]}
+{"t": 1796329110.0616825, "kind": "do", "script": "R 180 120 0.5; wait 300; R 0 120 0.5", "run": 1.0}
+{"t": 1796329111.6299539, "kind": "freeze", "pids": [14796]}
+{"t": 1796329118.3958433, "kind": "thaw", "pids": [14796]}
+{"t": 1796329118.4459894, "kind": "do", "script": "R 180 60 0.5", "run": 1.0}
+{"t": 1796329119.5375812, "kind": "freeze", "pids": [14796]}
+{"t": 1796329130.0974865, "kind": "thaw", "pids": [14796]}
+{"t": 1796329130.1476684, "kind": "do", "script": "wait 3500", "run": 0.0}
+{"t": 1796329133.6772234, "kind": "freeze", "pids": [14796]}
+{"t": 1796329139.6606705, "kind": "thaw", "pids": [14796]}
+{"t": 1796329139.7108307, "kind": "do", "script": "A:2500", "run": 0.5}
+{"t": 1796329142.7377741, "kind": "freeze", "pids": [14796]}
+{"t": 1796329150.985908, "kind": "thaw", "pids": [14796]}
+{"t": 1796329151.036092, "kind": "do", "script": "R 0 250 0.3; wait 300; R 180 250 0.3; wait 300; R 90 200 0.3; wait 300; R 270 200 0.3", "run": 1.0}
+{"t": 1796329153.8652272, "kind": "freeze", "pids": [14796]}
+{"t": 1796329164.8822365, "kind": "thaw", "pids": [14796]}
+{"t": 1796329164.932423, "kind": "do", "script": "RT:1200", "run": 0.5}
+{"t": 1796329166.661103, "kind": "freeze", "pids": [14796]}
+{"t": 1796329174.4666097, "kind": "thaw", "pids": [14796]}
+{"t": 1796329174.5167572, "kind": "do", "script": "X:500; wait 800; Y:500; wait 800", "run": 0.5}
+{"t": 1796329177.6459281, "kind": "freeze", "pids": [14796]}
+{"t": 1796329185.255675, "kind": "say", "text": "The gun case scan mode: I lined the shell casing up under the crosshair but the counter never moved, in several tries. Leaving it, since the tablet is the point.", "tag": "thought"}
+{"t": 1796329185.3515666, "kind": "thaw", "pids": [14796]}
+{"t": 1796329185.4017637, "kind": "do", "script": "B:400", "run": 2.0}
+{"t": 1796329187.8297958, "kind": "freeze", "pids": [14796]}
+{"t": 1796329196.8447204, "kind": "thaw", "pids": [14796]}
+{"t": 1796329196.8949192, "kind": "do", "script": "R 0 400 0.6; R 180 700 0.6", "run": 1.0}
+{"t": 1796329199.0221784, "kind": "freeze", "pids": [14796]}
+{"t": 1796329203.5606596, "kind": "thaw", "pids": [14796]}
+{"t": 1796329203.610839, "kind": "do", "script": "Y:2500", "run": 1.0}
+{"t": 1796329207.1375782, "kind": "freeze", "pids": [14796]}
+{"t": 1796329213.6866648, "kind": "say", "text": "Found the trick: the scan counts only on highlighted hotspots. The ammo box showed HOLD Y TO ANALYZE; the shell casing did not. The coloured lines from the crosshair point to the next clue.", "tag": "clue"}
+{"t": 1796329213.780938, "kind": "thaw", "pids": [14796]}
+{"t": 1796329213.8311634, "kind": "do", "script": "R 340 500 0.6", "run": 1.0}
+{"t": 1796329215.3581808, "kind": "freeze", "pids": [14796]}
+{"t": 1796329219.7877188, "kind": "thaw", "pids": [14796]}
+{"t": 1796329219.8379054, "kind": "do", "script": "R 330 700 0.6", "run": 1.0}
+{"t": 1796329221.5652504, "kind": "freeze", "pids": [14796]}
+{"t": 1796329225.8913286, "kind": "thaw", "pids": [14796]}
+{"t": 1796329225.9414809, "kind": "do", "script": "R 270 350 0.6", "run": 1.0}
+{"t": 1796329227.3202922, "kind": "freeze", "pids": [14796]}
+{"t": 1796329231.0993254, "kind": "thaw", "pids": [14796]}
+{"t": 1796329231.1495109, "kind": "do", "script": "Y:3000", "run": 2.0}
+{"t": 1796329236.1775146, "kind": "freeze", "pids": [14796]}
+{"t": 1796329241.9638386, "kind": "say", "text": "Both gun-case clues scanned: the case held a MS053-type pistol slot, now empty. A RECONSTRUCT prompt on X unlocked. This is the same flow I need for the father's scene.", "tag": "clue"}
+{"t": 1796329242.0574095, "kind": "thaw", "pids": [14796]}
+{"t": 1796329242.107576, "kind": "do", "script": "X:2500", "run": 3.0}
+{"t": 1796329247.636466, "kind": "freeze", "pids": [14796]}
+{"t": 1796329253.0863078, "kind": "thaw", "pids": [14796]}
+{"t": 1796329253.1364555, "kind": "do", "script": "RT:1500", "run": 0.5}
+{"t": 1796329255.1652591, "kind": "freeze", "pids": [14796]}
+{"t": 1796329259.1873016, "kind": "thaw", "pids": [14796]}
+{"t": 1796329259.2375443, "kind": "do", "script": "RT:1800", "run": 0.5}
+{"t": 1796329261.5659592, "kind": "freeze", "pids": [14796]}
+{"t": 1796329266.0672135, "kind": "thaw", "pids": [14796]}
+{"t": 1796329266.1173813, "kind": "do", "script": "RT:900", "run": 0.5}
+{"t": 1796329267.5450432, "kind": "freeze", "pids": [14796]}
+{"t": 1796329272.331751, "kind": "thaw", "pids": [14796]}
+{"t": 1796329272.382024, "kind": "do", "script": "Y:2400", "run": 2.0}
+{"t": 1796329276.810844, "kind": "freeze", "pids": [14796]}
+{"t": 1796329282.7739742, "kind": "say", "text": "Gun-case reconstruction complete: Daniel took the father's gun. This dry run taught me the loop for the tablet scene: scrub with RT to the yellow event window, find the Y prompt, hold Y.", "tag": "clue"}
+{"t": 1796329282.877326, "kind": "thaw", "pids": [14796]}
+{"t": 1796329282.927536, "kind": "do", "script": "B:400", "run": 3.0}
+{"t": 1796329286.357569, "kind": "freeze", "pids": [14796]}
+{"t": 1796329291.2477174, "kind": "thaw", "pids": [14796]}
+{"t": 1796329291.297957, "kind": "do", "script": "L up 2500", "run": 0.5}
+{"t": 1796329294.3273299, "kind": "freeze", "pids": [14796]}
+{"t": 1796329298.6021187, "kind": "thaw", "pids": [14796]}
+{"t": 1796329298.6527607, "kind": "do", "script": "L ul 2500", "run": 0.5}
+{"t": 1796329301.6823673, "kind": "freeze", "pids": [14796]}
+{"t": 1796329306.5093539, "kind": "thaw", "pids": [14796]}
+{"t": 1796329306.5596564, "kind": "do", "script": "hold RT; wait 1300", "run": 0.0}
+{"t": 1796329307.8868558, "kind": "freeze", "pids": [14796]}
+{"t": 1796329312.1410477, "kind": "thaw", "pids": [14796]}
+{"t": 1796329312.1913311, "kind": "do", "script": "release RT; L up 2500", "run": 0.5}
+{"t": 1796329315.2202497, "kind": "freeze", "pids": [14796]}
+{"t": 1796329320.3212698, "kind": "thaw", "pids": [14796]}
+{"t": 1796329320.3714411, "kind": "do", "script": "L ur 1500; L up 2000", "run": 0.5}
+{"t": 1796329324.400618, "kind": "freeze", "pids": [14796]}
+{"t": 1796329329.7943754, "kind": "thaw", "pids": [14796]}
+{"t": 1796329329.844537, "kind": "do", "script": "L left 2200", "run": 0.5}
+{"t": 1796329332.5738847, "kind": "freeze", "pids": [14796]}
+{"t": 1796329337.2899656, "kind": "thaw", "pids": [14796]}
+{"t": 1796329337.3401456, "kind": "do", "script": "L ur 800", "run": 0.3}
+{"t": 1796329338.4690142, "kind": "freeze", "pids": [14796]}
+{"t": 1796329342.7225733, "kind": "thaw", "pids": [14796]}
+{"t": 1796329342.772876, "kind": "do", "script": "L right 1500", "run": 0.3}
+{"t": 1796329344.604042, "kind": "freeze", "pids": [14796]}
+{"t": 1796329348.7975166, "kind": "thaw", "pids": [14796]}
+{"t": 1796329348.8476763, "kind": "do", "script": "L dl 900", "run": 0.3}
+{"t": 1796329350.0771143, "kind": "freeze", "pids": [14796]}
+{"t": 1796329354.623951, "kind": "thaw", "pids": [14796]}
+{"t": 1796329354.6741285, "kind": "do", "script": "L up 600", "run": 0.3}
+{"t": 1796329355.6035554, "kind": "freeze", "pids": [14796]}
+{"t": 1796329360.5687544, "kind": "thaw", "pids": [14796]}
+{"t": 1796329360.6189182, "kind": "do", "script": "L ul 500", "run": 0.3}
+{"t": 1796329361.4460516, "kind": "freeze", "pids": [14796]}
+{"t": 1796329366.3944776, "kind": "say", "text": "At John Phillips' body. This is the scene where the tablet should be. I will scan every clue before touching the reconstruction timeline.", "tag": "thought"}
+{"t": 1796329366.485544, "kind": "thaw", "pids": [14796]}
+{"t": 1796329366.535734, "kind": "do", "script": "R 270 700 1.0", "run": 4.0}
+{"t": 1796329371.2644777, "kind": "freeze", "pids": [14796]}
+{"t": 1796329378.494967, "kind": "thaw", "pids": [14796]}
+{"t": 1796329378.5451458, "kind": "do", "script": "R 320 450 0.7", "run": 1.0}
+{"t": 1796329380.0281131, "kind": "freeze", "pids": [14796]}
+{"t": 1796329384.0334437, "kind": "thaw", "pids": [14796]}
+{"t": 1796329384.0836143, "kind": "do", "script": "R 320 250 0.6", "run": 1.0}
+{"t": 1796329385.3614094, "kind": "freeze", "pids": [14796]}
+{"t": 1796329389.3569975, "kind": "thaw", "pids": [14796]}
+{"t": 1796329389.4071662, "kind": "do", "script": "Y:3000", "run": 2.0}
+{"t": 1796329394.4351594, "kind": "freeze", "pids": [14796]}
+{"t": 1796329399.6875796, "kind": "thaw", "pids": [14796]}
+{"t": 1796329399.7377577, "kind": "do", "script": "R 60 160 0.5", "run": 0.7}
+{"t": 1796329400.6274104, "kind": "freeze", "pids": [14796]}
+{"t": 1796329405.4323893, "kind": "thaw", "pids": [14796]}
+{"t": 1796329405.4825451, "kind": "do", "script": "R 50 350 0.6", "run": 0.7}
+{"t": 1796329406.563451, "kind": "freeze", "pids": [14796]}
+{"t": 1796329410.8844273, "kind": "thaw", "pids": [14796]}
+{"t": 1796329410.9346006, "kind": "do", "script": "R 45 280 0.5", "run": 0.7}
+{"t": 1796329411.9427853, "kind": "freeze", "pids": [14796]}
+{"t": 1796329417.765342, "kind": "thaw", "pids": [14796]}
+{"t": 1796329417.815507, "kind": "do", "script": "R 45 220 0.9", "run": 0.8}
+{"t": 1796329418.864838, "kind": "freeze", "pids": [14796]}
+{"t": 1796329427.0187669, "kind": "thaw", "pids": [14796]}
+{"t": 1796329427.0689816, "kind": "do", "script": "R 0 130 0.9", "run": 0.8}
+{"t": 1796329428.027214, "kind": "freeze", "pids": [14796]}
+{"t": 1796329431.5883157, "kind": "thaw", "pids": [14796]}
+{"t": 1796329431.6385305, "kind": "do", "script": "Y:3000", "run": 2.0}
+{"t": 1796329436.6670644, "kind": "freeze", "pids": [14796]}
+{"t": 1796329442.5449657, "kind": "say", "text": "Two of four body clues scanned: the wound and the eye. Two more to find on the father.", "tag": "clue"}
+{"t": 1796329442.6393824, "kind": "thaw", "pids": [14796]}
+{"t": 1796329442.6896403, "kind": "do", "script": "R 250 450 0.9", "run": 0.8}
+{"t": 1796329443.9686759, "kind": "freeze", "pids": [14796]}
+{"t": 1796329448.6580806, "kind": "thaw", "pids": [14796]}
+{"t": 1796329448.7082396, "kind": "do", "script": "R 190 330 0.9", "run": 0.8}
+{"t": 1796329449.868272, "kind": "freeze", "pids": [14796]}
+{"t": 1796329453.7837167, "kind": "thaw", "pids": [14796]}
+{"t": 1796329453.8339024, "kind": "do", "script": "Y:3000", "run": 2.0}
+{"t": 1796329458.8617134, "kind": "freeze", "pids": [14796]}
+{"t": 1796329465.2540176, "kind": "thaw", "pids": [14796]}
+{"t": 1796329465.304183, "kind": "do", "script": "R 80 140 0.9", "run": 0.8}
+{"t": 1796329466.2726707, "kind": "freeze", "pids": [14796]}
+{"t": 1796329471.5276423, "kind": "thaw", "pids": [14796]}
+{"t": 1796329471.5778358, "kind": "do", "script": "R 172 450 0.9", "run": 0.8}
+{"t": 1796329472.8573067, "kind": "freeze", "pids": [14796]}
+{"t": 1796329478.3523505, "kind": "thaw", "pids": [14796]}
+{"t": 1796329478.4026206, "kind": "do", "script": "R 5 150 0.9", "run": 0.8}
+{"t": 1796329479.379867, "kind": "freeze", "pids": [14796]}
+{"t": 1796329484.0501575, "kind": "thaw", "pids": [14796]}
+{"t": 1796329484.100342, "kind": "do", "script": "R 155 110 0.9", "run": 0.8}
+{"t": 1796329485.0374098, "kind": "freeze", "pids": [14796]}
+{"t": 1796329488.689714, "kind": "thaw", "pids": [14796]}
+{"t": 1796329488.7398815, "kind": "do", "script": "Y:3000", "run": 3.0}
+{"t": 1796329494.7680788, "kind": "freeze", "pids": [14796]}
+{"t": 1796329500.35533, "kind": "say", "text": "All four clues on John Phillips scanned: the lung wound, shoulder bruise and the rest. He was shot with a .355 bullet. Now the reconstruction; this is where the tablet falls. I will study the whole timeline.", "tag": "clue"}
+{"t": 1796329500.446099, "kind": "thaw", "pids": [14796]}
+{"t": 1796329500.4962637, "kind": "do", "script": "X:2500", "run": 3.0}
+{"t": 1796329506.0242386, "kind": "freeze", "pids": [14796]}
+{"t": 1796329517.5643668, "kind": "thaw", "pids": [14796]}
+{"t": 1796329517.61463, "kind": "do", "script": "RT:3000", "run": 0.5}
+{"t": 1796329521.1432226, "kind": "freeze", "pids": [14796]}
+{"t": 1796329528.7284844, "kind": "thaw", "pids": [14796]}
+{"t": 1796329528.7786248, "kind": "do", "script": "RT:1100", "run": 0.3}
+{"t": 1796329530.2080574, "kind": "freeze", "pids": [14796]}
+{"t": 1796329534.3052785, "kind": "thaw", "pids": [14796]}
+{"t": 1796329534.355529, "kind": "do", "script": "RT:1000", "run": 0.3}
+{"t": 1796329535.683312, "kind": "freeze", "pids": [14796]}
+{"t": 1796329545.7019444, "kind": "say", "text": "At 30:533 there is a Y prompt on the father's hands. I will not press it yet: in session 001 that only told me he held something. The tablet should land on the floor in a corner a moment later, so I scrub on and look around first.", "tag": "thought"}
+{"t": 1796329545.8045235, "kind": "thaw", "pids": [14796]}
+{"t": 1796329545.8547049, "kind": "do", "script": "RT:300", "run": 0.3}
+{"t": 1796329546.483813, "kind": "freeze", "pids": [14796]}
+{"t": 1796329552.3984692, "kind": "thaw", "pids": [14796]}
+{"t": 1796329552.4486272, "kind": "do", "script": "LT:450", "run": 0.3}
+{"t": 1796329553.226325, "kind": "freeze", "pids": [14796]}
+{"t": 1796329560.7245064, "kind": "thaw", "pids": [14796]}
+{"t": 1796329560.774755, "kind": "do", "script": "RT:900", "run": 0.3}
+{"t": 1796329562.002604, "kind": "freeze", "pids": [14796]}
+{"t": 1796329574.8676662, "kind": "thaw", "pids": [14796]}
+{"t": 1796329574.9179356, "kind": "do", "script": "LT:2200", "run": 0.2}
+{"t": 1796329577.3461273, "kind": "freeze", "pids": [14796]}
+{"t": 1796329587.2063181, "kind": "thaw", "pids": [14796]}
+{"t": 1796329587.25656, "kind": "do", "script": "LT:1400", "run": 0.2}
+{"t": 1796329588.8846064, "kind": "freeze", "pids": [14796]}
+{"t": 1796329598.705978, "kind": "thaw", "pids": [14796]}
+{"t": 1796329598.756193, "kind": "do", "script": "RT:1000", "run": 0.2}
+{"t": 1796329599.9834204, "kind": "freeze", "pids": [14796]}
+{"t": 1796329608.7149687, "kind": "thaw", "pids": [14796]}
+{"t": 1796329608.7651813, "kind": "do", "script": "LT:2100", "run": 0.2}
+{"t": 1796329611.093279, "kind": "freeze", "pids": [14796]}
+{"t": 1796329618.0129762, "kind": "thaw", "pids": [14796]}
+{"t": 1796329618.0631466, "kind": "do", "script": "R 0 700 0.8", "run": 0.5}
+{"t": 1796329619.2932181, "kind": "freeze", "pids": [14796]}
+{"t": 1796329626.024187, "kind": "thaw", "pids": [14796]}
+{"t": 1796329626.0743513, "kind": "do", "script": "R 200 500 0.7", "run": 0.5}
+{"t": 1796329627.1054728, "kind": "freeze", "pids": [14796]}
+{"t": 1796329636.3561845, "kind": "thaw", "pids": [14796]}
+{"t": 1796329636.4064395, "kind": "do", "script": "R 0 480 0.7", "run": 0.5}
+{"t": 1796329637.4168644, "kind": "freeze", "pids": [14796]}
+{"t": 1796329645.1290622, "kind": "thaw", "pids": [14796]}
+{"t": 1796329645.179253, "kind": "do", "script": "R 200 200 0.7", "run": 0.5}
+{"t": 1796329645.9102452, "kind": "freeze", "pids": [14796]}
+{"t": 1796329651.983188, "kind": "thaw", "pids": [14796]}
+{"t": 1796329652.0335767, "kind": "do", "script": "R 215 350 0.9", "run": 0.5}
+{"t": 1796329652.9119751, "kind": "freeze", "pids": [14796]}
+{"t": 1796329663.795601, "kind": "say", "text": "Rethinking the timeline: the Y prompt on the father's hands disappears near 26:3, so the tablet probably drops there when he jumps up. Scrubbing to about 25 to look for it landing in a corner.", "tag": "thought"}
+{"t": 1796329663.8979487, "kind": "thaw", "pids": [14796]}
+{"t": 1796329663.948168, "kind": "do", "script": "RT:3700", "run": 0.2}
+{"t": 1796329667.8783906, "kind": "freeze", "pids": [14796]}
+{"t": 1796329676.904208, "kind": "thaw", "pids": [14796]}
+{"t": 1796329676.954511, "kind": "do", "script": "RT:350", "run": 0.1}
+{"t": 1796329677.434215, "kind": "freeze", "pids": [14796]}
+{"t": 1796329696.2535772, "kind": "thaw", "pids": [14796]}
+{"t": 1796329696.303761, "kind": "do", "script": "LT:60", "run": 0.1}
+{"t": 1796329696.4924881, "kind": "freeze", "pids": [14796]}
+{"t": 1796329704.9026368, "kind": "thaw", "pids": [14796]}
+{"t": 1796329704.952855, "kind": "do", "script": "RT:420", "run": 0.1}
+{"t": 1796329705.501211, "kind": "freeze", "pids": [14796]}
+{"t": 1796329715.4201713, "kind": "thaw", "pids": [14796]}
+{"t": 1796329715.4703562, "kind": "do", "script": "R 0 2000 0.5", "run": 0.2}
+{"t": 1796329717.7005956, "kind": "freeze", "pids": [14796]}
+{"t": 1796329733.1265063, "kind": "say", "text": "The Y marker in the yellow window is anchored low, near the father's foot and the floor. I have the camera on it at 28:806, inside the window. Trying the analysis here.", "tag": "thought"}
+{"t": 1796329733.2178192, "kind": "thaw", "pids": [14796]}
+{"t": 1796329733.2680218, "kind": "do", "script": "Y:2600", "run": 3.0}
+{"t": 1796329738.8960514, "kind": "freeze", "pids": [14796]}
+{"t": 1796329747.6563478, "kind": "say", "text": "Analysing the held item gave 'Father was holding something' and the counter went to 1/2. The game now says: rewind to search for a new clue, and new yellow ticks appeared at the early end of the timeline. That's where the tablet should land on the floor.", "tag": "clue"}
+{"t": 1796329753.9928308, "kind": "thaw", "pids": [14796]}
+{"t": 1796329754.0429885, "kind": "do", "script": "LT:3800", "run": 0.2}
+{"t": 1796329758.0710006, "kind": "freeze", "pids": [14796]}
+{"t": 1796329765.9293048, "kind": "thaw", "pids": [14796]}
+{"t": 1796329765.9795096, "kind": "do", "script": "R 180 1200 0.5", "run": 0.2}
+{"t": 1796329767.4112875, "kind": "freeze", "pids": [14796]}
+{"t": 1796329773.2514207, "kind": "thaw", "pids": [14796]}
+{"t": 1796329773.3016233, "kind": "do", "script": "R 180 350 0.5", "run": 0.3}
+{"t": 1796329773.9790366, "kind": "freeze", "pids": [14796]}
+{"t": 1796329781.4544492, "kind": "thaw", "pids": [14796]}
+{"t": 1796329781.5046177, "kind": "do", "script": "R 170 170 0.5", "run": 0.4}
+{"t": 1796329782.1029048, "kind": "freeze", "pids": [14796]}
+{"t": 1796329786.7215238, "kind": "thaw", "pids": [14796]}
+{"t": 1796329786.77171, "kind": "do", "script": "R 165 450 0.7", "run": 0.4}
+{"t": 1796329787.6506739, "kind": "freeze", "pids": [14796]}
+{"t": 1796329793.2229066, "kind": "thaw", "pids": [14796]}
+{"t": 1796329793.2730782, "kind": "do", "script": "R 20 110 0.7", "run": 0.4}
+{"t": 1796329793.8110418, "kind": "freeze", "pids": [14796]}
+{"t": 1796329799.5012147, "kind": "thaw", "pids": [14796]}
+{"t": 1796329799.5514026, "kind": "do", "script": "Y:2600", "run": 3.0}
+{"t": 1796329805.180347, "kind": "freeze", "pids": [14796]}
+{"t": 1796329821.3945625, "kind": "say", "text": "Found it. After the first analysis, the timeline showed a second set of yellow ticks at the early end. At 05:688, with the camera turned left to the object by the back wall, the Y prompt appeared and RECONSTRUCT COMPLETED came up at 2/2. The tablet had landed on the floor in that corner. The trick was both the timestamp and the camera direction.", "tag": "clue"}
+{"t": 1796329821.4876585, "kind": "thaw", "pids": [14796]}
+{"t": 1796329821.537856, "kind": "do", "script": "B:400", "run": 4.0}
+{"t": 1796329825.9699304, "kind": "freeze", "pids": [14796]}
+{"t": 1796329978.0144625, "kind": "record_stop", "out": "/home/cherry/.t3/projects/claude-plays-detroit-become-human-androids/recordings/session_002/letsplay-raw.ts"}
+{"t": 1796329978.0420153, "kind": "thaw", "pids": [14796]}
+{"t": 1796329978.0421069, "kind": "daemon_stop"}

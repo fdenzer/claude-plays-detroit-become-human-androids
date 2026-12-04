@@ -1,11 +1,20 @@
-# Run through: meta game
+start another run of the detroit: become human demo.
+==========
 
-## Hints
+This is session 003, played by Sonnet 5.5 (high), like session 002. It repeats session 002's script and adds one thing: **play on until the end of the demo is reached** (the ending screen and the flowchart).
 
-1. Retrieval of the android would be ideal, as it can then be analysed. To this goal, a hint: Why you certainly dont want to use the gun that can be found before the confrontation, it can be dropped to show you want to build trust. But perhaps dont shoot it, unless you need to save the girl that way.
+## Focus (same as session 002)
 
-2. There is a hidden public opinion gauge. As clearly, every action should be about human lifes. Cop was shot, see if you can see him moving on the balcony and help him.
+Spend more effort looking for the tablet the father was holding.
 
-## Evaluation
+### Hint
 
-Dont google for the pathway map. I gave you hints, and want to increase or focus on different aspects, without the timelines mixing or spoilers affecting your judgement. It would be full of spoilers. Yet AFTER finishing, look at the ingame one, on which choices you made and path options you found
+it is found in the scene that can be skipped forward/backward in time, where it lands at the floor in a corner. the camera has to look at it and the timestamp of the event recording that was restored after scanning all four clues has to be right.
+
+Session 002 found it (recipe in [playbook/the-hostage.md](playbook/the-hostage.md), "Solved in session 002"), but its game was killed by a harness restart right afterwards. So this run can use the recipe, but check what the tablet changes later: especially the locked option in Daniel's "demands" wheel on the terrace.
+
+## New in this run
+
+1. **Play until the end of the demo.** Go through the terrace negotiation to an ending and look at the flowchart afterwards.
+2. **Survive harness restarts.** `tools/session start` now launches Steam, `dbhd` and the recorder in their own systemd scopes. If a restart happens anyway, check `tools/session status` before doing anything else.
+3. **Roleplay and have fun.** Stay in Connor's role, keep commenting with `dbh say`, and say why you choose what you choose.

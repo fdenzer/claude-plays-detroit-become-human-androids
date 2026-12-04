@@ -16,7 +16,7 @@ The user starts a run with a message like "start another run of the detroit: bec
    - the instructions, which carry the goals and hints for this run
    - [playbook/the-hostage.md](playbook/the-hostage.md): controls, clue locations and what earlier runs missed
    - the previous `recordings/session_NNN/transcript.md`
-2. **Launch:** run `tools/session start`. It creates the next `recordings/session_NNN/` and starts the demo through Steam if it isn't running. Then it starts `dbhd` (virtual pad, freeze/thaw) and the recorder, all detached so harness restarts can't kill them.
+2. **Launch** in the main project folder (`~/.t3/projects/claude-plays-detroit-become-human-androids`), **never in a T3/git worktree**. Videos are gitignored, so their only copy is on disk, and a worktree's folder can be deleted with everything in it. A worktree gains nothing anyway: there is only one game, one GPU and one pad. `tools/session start` refuses to run in a worktree. Create the run's branch in the main folder if one is wanted. Then run `tools/session start`. It creates the next `recordings/session_NNN/` and starts the demo through Steam if it isn't running. Then it starts `dbhd` (virtual pad, freeze/thaw) and the recorder. Steam, `dbhd` and the recorder each run in their **own systemd scope** (`systemd-run --user --scope`), so a harness restart can't kill them (see the gotcha below; `setsid` alone is not enough).
    - If no portal token is saved, KDE shows a screen-share dialog. Look at it with `tools/dbh shot` and confirm it with the virtual pointer (`tools/dbh do "click X Y" --run 0 --noimg`, coordinates as fractions of the screen). The token is then saved, so later runs skip the dialog.
 3. **Main menu:** check Story difficulty and subtitles on, then start "The Hostage". The menu flow was not logged in session 001; find it by looking.
 4. **Play** with the loop below. Follow the instructions' focus, and keep commenting with `dbh say`: every choice, every clue, and how it feels.
@@ -68,10 +68,23 @@ This PC is also the voice PC (Whisper, Ollama, 172.16.0.123). **Never run speech
 - **Quoting game dialogue.** Commentary must not quote game dialogue at length. Paraphrase it and record rewordings in `commentary-overrides.json` (keyed by say index), never by editing `session-events.jsonl`.
 
 **Long jobs and hosting**
-- **T3 Code restarts kill background shell jobs.** For long encodes (~12 min at 4K) use `setsid nohup … &` with a done-marker file, then wait on the marker.
+- **T3 Code restarts kill everything in the agent's systemd unit, `setsid` or not.** `setsid nohup … &` only leaves the process group, not the cgroup. In session 002 a restart at 21:32:58 took Steam, the game, `dbhd` and the recorder down mid-level, and the game could not be resumed (the recording was finalised cleanly, but `tools/session stop` never ran). Start long-lived things in their own scope: `systemd-run --user --scope --quiet --unit=<name> <command> &`. `tools/session start` does this. For long encodes (~12 min at 4K) do the same and add a done-marker file, then wait on the marker.
+- **After a restart, check before acting.** `tools/session status`, then `~/.cache/dbh/dbhd.log` and `journalctl --user --since <time>`. If the game is gone, the demo has no mid-level save: replay the level in a new session folder. Copy `~/.cache/dbh/events.jsonl` into the lost session's folder as `session-events.jsonl` (the next `start` moves it away) and `tools/session stop` has to be skipped.
 - **Hosting is on the Mac mini.** Public sites belong on the Mac mini (`ssh anoc@athenes-mac-mini.local`, 24/7, shared Cloudflare tunnel `mainz-dashboard`), not this PC. This PC's own Cloudflare tunnel stalled on about 1 in 10 range requests. Test locally first: `gameplay-web` (podman quadlet, Caddy) serves `~/.local/share/gameplay-site/www` on `127.0.0.1:8090`.
 - **Mac mini deploy.** Copy with `scp`, not rsync: macOS' openrsync doesn't speak this PC's rsync protocol. The server, LaunchAgent `de.mainz.gameplay` (:8098), tunnel route and status page entry live in the Mac mini's status repo `~/git/abfahrtzeiten-muell-wetter-und-wetterstation` (`infra/gameplay.sh`; read its CLAUDE.md). That repo is deployed from the MacBook by fast-forward pushes, so don't commit there from the Mac mini: hand over a patch.
 - **HTML5 audio tracks.** Only Safari can switch audio tracks inside one MP4. That's why `site/index.html` plays the commentary as a separate `commentary.m4a`, kept in sync with the video by JS, with independent volume sliders.
+
+## Logbook
+
+One row per session. Update it at the end of each run; the details belong in `recordings/session_NNN/transcript.md` and [recordings/README.md](recordings/README.md).
+
+| Session | Model | Instructions / focus | What happened |
+|---|---|---|---|
+| 000 | – | Controller trial | Failed: `dbhd` didn't answer force-feedback uploads, the game ran in slow motion. |
+| 001 | Opus 5.5 (high) | Free play of the whole demo | Ending *Connor leapt for Emma and fell*. Missed the father's tablet and one locked terrace option. |
+| 002 | Sonnet 5.5 (high) | `session_002_instructions.md`: look harder for the father's tablet | **Tablet found** (it is the second event of the father's reconstruction; recipe in the playbook). A harness restart then killed the game, `dbhd` and the recorder before the terrace. The 3.0 GB clip up to the tablet is in `recordings/session_002/`. |
+| 003 | Sonnet 5.5 (high) | `session_003_instructions.md`: session 002's script (the tablet) **plus play until the end of the demo is reached**, flowchart included | In progress. Same model as session 002. The launcher now survives restarts. |
+| 004 | (planned) | `session_004_instructions.md`: the "meta game" run, with hints about retrieving the android and a hidden public-opinion gauge | Not started. This file was `session_003_instructions.md` until session 003 was re-planned. |
 
 ## Conventions
 

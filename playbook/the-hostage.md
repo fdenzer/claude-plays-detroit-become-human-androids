@@ -52,6 +52,27 @@ How it fits what session 001 saw:
 - Expect a clue notification once it registers. The subtitle strip and keyframe sheet in `dbh do` catch such popups.
 - **Afterwards**, check whether new dialogue options open on the terrace, especially the locked one in the demands wheel.
 
+### Solved in session 002: how the tablet is found
+
+The tablet is the **second event** of the father's reconstruction. The `EVENTS ANALYZED` counter starts at `0/1` and only becomes `n/2` after the first event is analysed.
+
+1. **Analyse the body first.** Stand at the body until the `ANALYZE` prompt shows (right stick down). There are four hotspots (`0/4`). Hold `Y` on each one. The coloured lines from the crosshair point at the unscanned ones. Then hold `X` to `RECONSTRUCT`.
+2. **Scrub to the yellow window.** The timeline runs from `00:000` to about `30:533`, and the yellow ticks sit at the far right (about 27–30). `RT` scrubs about 6 s of timeline per second of hold. Around 28:806 the father sits looking at something in his lap, and a `Y` prompt anchors on it.
+3. **Hold `Y` there.** The game says *Father was holding something*, the counter becomes `1/2`, and a tutorial says *Rewind to search for a new clue*. **New yellow ticks appear at the left end** of the timeline (about 0–7 s).
+4. **Rewind with `LT` to the left window**, for example `05:688`. The father now lies on the floor.
+5. **Turn the camera with the right stick.** Push left to rotate. A `Y` bracket shows up at the screen edge, and moves toward the centre as the camera turns. The tablet is on the floor by the back wall near the upturned table, left of the body from this angle. Centre it, then hold `Y` (`Y:2600`).
+6. The counter becomes `2/2`, the lock icon opens, `RECONSTRUCT COMPLETED` shows and `B` leaves the scene (*Information found*).
+
+Both the timestamp (inside the yellow window) and the camera direction have to be right: out of view, the `Y` prompt does not appear at all.
+
+### Controls for the scan mode (learned in session 002)
+
+- **Right stick moves the view, the crosshair stays in the centre.** Small pushes (magnitude under about 0.5, under about 150 ms) fall into the dead zone. For corrections use `R <angle> 100–200 0.9`. Pushing up tilts the view up (the scene moves down).
+- **Only highlighted hotspots count.** A shell casing sat dead centre in the crosshair for minutes with no effect. The prompt `HOLD Y TO ANALYZE` only appears over a real hotspot. Follow the orange/blue lines from the crosshair.
+- **`B` does not exit while the counter is locked** (padlock icon). Finish all clues first.
+- Hold `Y` about 2.5–3 s. A bar shows SYNC → COLLECTING → PROCESSING.
+- The optional **gun case** in the parents' bedroom (`ANALYZE`, `0/2`) is a safe place to learn this. Its clues are the ammo box and the empty gun slot, and its reconstruction (`RT` to the Y marker at 03:228) gives *Deviant took the father's gun* and about +3 % odds.
+
 ## Terrace (negotiation): what session 001 chose
 
 NAME → EMPATHIZE → [EMMA AND YOU] → SYMPATHETIC → examined and saved the wounded officer (IGNORE Daniel's threat, −5 %) → talked to Emma → ACCEPT sending the helicopter away (+10 %) → TRUST → COMPROMISE → TRUTH. Odds went 36 → 69 %, then the final TRUTH dropped them to 51 %.
