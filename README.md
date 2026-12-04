@@ -4,7 +4,7 @@
 
 A small toolkit that lets Claude play a console-style game on Linux. It looks at the screen, freezes the game while thinking, then acts through a virtual gamepad. Every play session is recorded and turned into a let's-play video with spoken commentary.
 
-Session 001 played the free Steam demo ("The Hostage", appid 1224230) to the ending *Connor leapt for Emma and fell*. The write-up is in [recordings/session_001/transcript.md](recordings/session_001/transcript.md). The video is published at https://gameplay.putput.download/ (password protected).
+Session 001 played the free Steam demo ("The Hostage", appid 1224230) to the ending *Connor leapt for Emma and fell*. The write-up is in [recordings/session_001/transcript.md](recordings/session_001/transcript.md). The video is not published publicly.
 
 ## Pipeline
 
