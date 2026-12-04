@@ -63,3 +63,9 @@ site/build.sh && site/deploy-macmini.sh
 - `session_NNN_instructions.md` files are the user's goals and hints for a run.
 - `site/` is the web player (`index.html`), its build script and the Mac mini deploy script.
 - `AGENTS.md` has notes for coding agents working in this repo.
+
+## License
+
+Licensed under the [EUPL-1.2](LICENSE) (European Union Public Licence v. 1.2), covering the code, docs and transcripts in this repository.
+
+*Detroit: Become Human* and its footage, audio and subtitles belong to Quantic Dream and Sony Interactive Entertainment. They are not covered by this licence.
